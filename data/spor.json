@@ -1,0 +1,965 @@
+{
+  "kolay": [
+    {
+      "harf": "A",
+      "soru": "Koşu, atlama ve atma branşlarını kapsayan temel olimpiyat sporuna ne ad verilir?",
+      "dogru_cevap": "Atletizm",
+      "secenekler": [
+        "Atletizm",
+        "Atıcılık",
+        "Binicilik",
+        "Okçuluk"
+      ]
+    },
+    {
+      "harf": "B",
+      "soru": "Beşer kişilik iki takımın topu potadan geçirerek sayı bulmaya çalıştığı spor hangisidir?",
+      "dogru_cevap": "Basketbol",
+      "secenekler": [
+        "Basketbol",
+        "Beyzbol",
+        "Badminton",
+        "Boks"
+      ]
+    },
+    {
+      "harf": "C",
+      "soru": "Esneklik, denge ve akrobatik hareketlere dayanan olimpik salon sporunun adı nedir?",
+      "dogru_cevap": "Cimnastik",
+      "secenekler": [
+        "Cimnastik",
+        "Cirit",
+        "Curling",
+        "Crossfit"
+      ]
+    },
+    {
+      "harf": "Ç",
+      "soru": "Futbolda bir oyuncunun rakibini vücut veya ayak hareketiyle geçmesine ne denir?",
+      "dogru_cevap": "Çalım",
+      "secenekler": [
+        "Çalım",
+        "Çelme",
+        "Çift vuruş",
+        "Çizgi atışı"
+      ]
+    },
+    {
+      "harf": "D",
+      "soru": "Futbolda doksan dakikalık maçın iki yarısı arasında verilen on beş dakikalık araya ne denir?",
+      "dogru_cevap": "Devre arası",
+      "secenekler": [
+        "Devre arası",
+        "Duraklama",
+        "Deplasman",
+        "Degaj"
+      ]
+    },
+    {
+      "harf": "E",
+      "soru": "Kılıç, flöre ve epe adlı silahlarla yapılan olimpik savunma ve saldırı sporu hangisidir?",
+      "dogru_cevap": "Eskrim",
+      "secenekler": [
+        "Eskrim",
+        "Egzersiz",
+        "Engelli koşu",
+        "Kürek"
+      ]
+    },
+    {
+      "harf": "F",
+      "soru": "On birer kişilik iki takım arasında topla oynanan, dünyanın en popüler sporu hangisidir?",
+      "dogru_cevap": "Futbol",
+      "secenekler": [
+        "Futbol",
+        "Futsal",
+        "Ragbi",
+        "Hentbol"
+      ]
+    },
+    {
+      "harf": "G",
+      "soru": "İki sporcunun minderde rakibinin sırtını yere getirmeye çalıştığı ata sporumuz hangisidir?",
+      "dogru_cevap": "Güreş",
+      "secenekler": [
+        "Güreş",
+        "Golf",
+        "Gülle atma",
+        "Gösteri pateni"
+      ]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "Türkçede başında bulunmayan bu harfi içeren; dağlara tırmanma sporuna verilen ad nedir?",
+      "dogru_cevap": "Dağcılık",
+      "secenekler": [
+        "Dağcılık",
+        "Yağlı güreş",
+        "Ağırlık kaldırma",
+        "Doğada yürüyüş"
+      ]
+    },
+    {
+      "harf": "H",
+      "soru": "Naim Süleymanoğlu’nun olimpiyat şampiyonlukları kazandığı ağırlık kaldırma sporu hangisidir?",
+      "dogru_cevap": "Halter",
+      "secenekler": [
+        "Halter",
+        "Hentbol",
+        "Hokey",
+        "Hava dalışı"
+      ]
+    },
+    {
+      "harf": "I",
+      "soru": "Sporcuların maç veya antrenman öncesinde sakatlanmamak için yaptıkları hazırlık hareketlerine ne denir?",
+      "dogru_cevap": "Isınma",
+      "secenekler": [
+        "Isınma",
+        "Iska",
+        "İdman",
+        "İvmelenme"
+      ]
+    },
+    {
+      "harf": "İ",
+      "soru": "Futbolda doksan dakikalık sürenin kırk beş dakikalık ikinci bölümüne ne ad verilir?",
+      "dogru_cevap": "İkinci yarı",
+      "secenekler": [
+        "İkinci yarı",
+        "İkili mücadele",
+        "İlk on bir",
+        "İç saha"
+      ]
+    },
+    {
+      "harf": "J",
+      "soru": "Japonya kökenli, rakibi dengesini bozarak mindere düşürmeye dayalı savunma sporu hangisidir?",
+      "dogru_cevap": "Judo",
+      "secenekler": [
+        "Judo",
+        "Jiu-jitsu",
+        "Jimnastik",
+        "Cirit"
+      ]
+    },
+    {
+      "harf": "K",
+      "soru": "Futbolda topun çizgiyi geçmesiyle gol sayılan, fileli dikdörtgen yapıya ne denir?",
+      "dogru_cevap": "Kale",
+      "secenekler": [
+        "Kale",
+        "Korner",
+        "Kanat",
+        "Kulübe"
+      ]
+    },
+    {
+      "harf": "L",
+      "soru": "Takımların sezon boyunca birbirleriyle puan usulü karşılaştıkları yarışma düzenine ne ad verilir?",
+      "dogru_cevap": "Lig",
+      "secenekler": [
+        "Lig",
+        "Loca",
+        "Kulvar",
+        "Kupa"
+      ]
+    },
+    {
+      "harf": "M",
+      "soru": "Yaklaşık kırk iki kilometre uzunluğundaki en uzun olimpik yol koşusunun adı nedir?",
+      "dogru_cevap": "Maraton",
+      "secenekler": [
+        "Maraton",
+        "Modern pentatlon",
+        "Masa tenisi",
+        "Motokros"
+      ]
+    },
+    {
+      "harf": "N",
+      "soru": "Boksta rakibin darbesiyle yere düşüp on saniye içinde ayağa kalkamama durumuna ne denir?",
+      "dogru_cevap": "Nakavt",
+      "secenekler": [
+        "Nakavt",
+        "Nizami vuruş",
+        "Noktadan atış",
+        "Net sayı"
+      ]
+    },
+    {
+      "harf": "O",
+      "soru": "Dört yılda bir düzenlenen, beş halkalı bayrağıyla tanınan en büyük çoklu spor organizasyonu nedir?",
+      "dogru_cevap": "Olimpiyat Oyunları",
+      "secenekler": [
+        "Olimpiyat Oyunları",
+        "Orta saha",
+        "Ofsayt",
+        "Okçuluk Kupası"
+      ]
+    },
+    {
+      "harf": "Ö",
+      "soru": "Turnuvalarda ana tabloya kalabilmek için önceden oynanan seçme turlarına ne ad verilir?",
+      "dogru_cevap": "Ön eleme",
+      "secenekler": [
+        "Ön eleme",
+        "Özel maç",
+        "Ödül töreni",
+        "Ölü top"
+      ]
+    },
+    {
+      "harf": "P",
+      "soru": "Futbolda ceza sahası içindeki kural ihlali sonucunda on bir metreden yapılan atışa ne denir?",
+      "dogru_cevap": "Penaltı",
+      "secenekler": [
+        "Penaltı",
+        "Pas",
+        "Plase",
+        "Pres"
+      ]
+    },
+    {
+      "harf": "R",
+      "soru": "Tenis, masa tenisi ve badmintonda topa vurmak için kullanılan saplı aracın adı nedir?",
+      "dogru_cevap": "Raket",
+      "secenekler": [
+        "Raket",
+        "Ring",
+        "Röveşata",
+        "Raund"
+      ]
+    },
+    {
+      "harf": "S",
+      "soru": "Futbolda hakemin ciddi kural ihlalinde oyuncuyu uyarmak için gösterdiği kart hangisidir?",
+      "dogru_cevap": "Sarı kart",
+      "secenekler": [
+        "Sarı kart",
+        "Serbest vuruş",
+        "Santra",
+        "Smaç"
+      ]
+    },
+    {
+      "harf": "Ş",
+      "soru": "Avrupa kulüp futbolunun en prestijli kupa turnuvasının yaygın adı nedir?",
+      "dogru_cevap": "Şampiyonlar Ligi",
+      "secenekler": [
+        "Şampiyonlar Ligi",
+        "Şeref tribünü",
+        "Şut antrenmanı",
+        "Şehir Kupası"
+      ]
+    },
+    {
+      "harf": "T",
+      "soru": "İki kişi veya çiftler arasında file üzerinden sarı topla ve raketle oynanan spor hangisidir?",
+      "dogru_cevap": "Tenis",
+      "secenekler": [
+        "Tenis",
+        "Tekvando",
+        "Triatlon",
+        "Trap atışı"
+      ]
+    },
+    {
+      "harf": "U",
+      "soru": "Beraberlikle biten eleme maçlarında galibi belirlemek için oynanan ek bölüme ne ad verilir?",
+      "dogru_cevap": "Uzatma devresi",
+      "secenekler": [
+        "Uzatma devresi",
+        "Uzun atlama",
+        "Uçan kafa",
+        "Ulusal kupa"
+      ]
+    },
+    {
+      "harf": "Ü",
+      "soru": "Basketbolda yay gerisinden yapılan başarılı şutun takıma kazandırdığı sayı türü nedir?",
+      "dogru_cevap": "Üçlük",
+      "secenekler": [
+        "Üçlük",
+        "Üst direk",
+        "Üç adım",
+        "Üst tur"
+      ]
+    },
+    {
+      "harf": "V",
+      "soru": "Altışar kişilik iki takımın yüksek bir file üzerinden topu elle aşırarak oynadığı spor hangisidir?",
+      "dogru_cevap": "Voleybol",
+      "secenekler": [
+        "Voleybol",
+        "Sutopu",
+        "Vücut geliştirme",
+        "Velodrom"
+      ]
+    },
+    {
+      "harf": "Y",
+      "soru": "Havuzda serbest, sırtüstü, kurbağalama ve kelebek stilleriyle yapılan olimpik spor nedir?",
+      "dogru_cevap": "Yüzme",
+      "secenekler": [
+        "Yüzme",
+        "Yelken",
+        "Yüksek atlama",
+        "Yürüyüş"
+      ]
+    },
+    {
+      "harf": "Z",
+      "soru": "Yarış sporlarında bir sporcunun veya aracın parkuru tamamladığı süreyi ölçen kavrama ne denir?",
+      "dogru_cevap": "Zaman",
+      "secenekler": [
+        "Zaman",
+        "Zemin",
+        "Zirve",
+        "Zıplama"
+      ]
+    }
+  ],
+  "orta": [
+    {
+      "harf": "A",
+      "soru": "Futbol ve basketbolda sayı veya gol öncesinde arkadaşına son pası veren oyuncunun yaptığı katkıya ne denir?",
+      "dogru_cevap": "Asist",
+      "secenekler": [
+        "Asist",
+        "Avantaj",
+        "Aut",
+        "Açılış vuruşu"
+      ]
+    },
+    {
+      "harf": "B",
+      "soru": "Kaz tüyü veya plastikten yapılmış tüylü topa raketle vurularak oynanan olimpik spor hangisidir?",
+      "dogru_cevap": "Badminton",
+      "secenekler": [
+        "Badminton",
+        "Beyzbol",
+        "Biatlon",
+        "Bocce"
+      ]
+    },
+    {
+      "harf": "C",
+      "soru": "Atletizmde ucu sivri uzun bir mızrağı en uzağa fırlatmaya dayanan atma branşı hangisidir?",
+      "dogru_cevap": "Cirit atma",
+      "secenekler": [
+        "Cirit atma",
+        "Çekiç atma",
+        "Disk atma",
+        "Gülle atma"
+      ]
+    },
+    {
+      "harf": "Ç",
+      "soru": "Eleme usulü turnuvalarda son sekiz takımın yarı finale çıkmak için oynadığı tura ne ad verilir?",
+      "dogru_cevap": "Çeyrek final",
+      "secenekler": [
+        "Çeyrek final",
+        "Çift maç",
+        "Çapraz eşleşme",
+        "Çıkış serisi"
+      ]
+    },
+    {
+      "harf": "D",
+      "soru": "Bir takımın kendi stadı dışında, rakip takımın sahasında oynadığı maça ne ad verilir?",
+      "dogru_cevap": "Deplasman",
+      "secenekler": [
+        "Deplasman",
+        "Derbi",
+        "Devre",
+        "Dostluk maçı"
+      ]
+    },
+    {
+      "harf": "E",
+      "soru": "Atletizmde piste yerleştirilen engellerin üzerinden atlayarak koşulan yarış türüne ne denir?",
+      "dogru_cevap": "Engelli koşu",
+      "secenekler": [
+        "Engelli koşu",
+        "Eskrim",
+        "Estafet",
+        "Erken çıkış"
+      ]
+    },
+    {
+      "harf": "F",
+      "soru": "Beşer kişilik takımlarla sert zeminde oynanan, FIFA onaylı salon futboluna ne ad verilir?",
+      "dogru_cevap": "Futsal",
+      "secenekler": [
+        "Futsal",
+        "Frikik",
+        "Flöre",
+        "Finiş"
+      ]
+    },
+    {
+      "harf": "G",
+      "soru": "Çim sahada sopalarla küçük beyaz topu en az vuruşla deliklere sokmaya dayanan spor nedir?",
+      "dogru_cevap": "Golf",
+      "secenekler": [
+        "Golf",
+        "Gülle atma",
+        "Güreş",
+        "Gösteri uçuşu"
+      ]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "Başında bu harf bulunmadığından içinde geçen; Edirne Kırkpınar’da kispet giyilerek yapılan geleneksel güreş türü nedir?",
+      "dogru_cevap": "Yağlı güreş",
+      "secenekler": [
+        "Yağlı güreş",
+        "Dağ bisikleti",
+        "Soğuk dalış",
+        "Ağır sıklet"
+      ]
+    },
+    {
+      "harf": "H",
+      "soru": "Yedişer kişilik iki takımın elle paslaşarak kaleye gol atmaya çalıştığı salon sporu hangisidir?",
+      "dogru_cevap": "Hentbol",
+      "secenekler": [
+        "Hentbol",
+        "Halter",
+        "Hokey",
+        "Halka"
+      ]
+    },
+    {
+      "harf": "I",
+      "soru": "Beyzbol veya futbolda oyuncunun topa vurmak isterken boşa sallamasına halk arasında ne denir?",
+      "dogru_cevap": "Iska",
+      "secenekler": [
+        "Iska",
+        "Isınma",
+        "İhlal",
+        "İtiraz"
+      ]
+    },
+    {
+      "harf": "İ",
+      "soru": "Takımların maça başladıkları on bir kişilik as kadrosuna futbolda ne ad verilir?",
+      "dogru_cevap": "İlk on bir",
+      "secenekler": [
+        "İlk on bir",
+        "İç koridor",
+        "İkinci bölge",
+        "İkili sıkıştırma"
+      ]
+    },
+    {
+      "harf": "J",
+      "soru": "Brezilya ve Japonya kökenli, yer mücadelesi ve kilitleme teknikleriyle bilinen dövüş sporu nedir?",
+      "dogru_cevap": "Jiu-jitsu",
+      "secenekler": [
+        "Jiu-jitsu",
+        "Judo",
+        "Jokeylik",
+        "Jimnastik"
+      ]
+    },
+    {
+      "harf": "K",
+      "soru": "Futbolda savunmadan çıkan topun auta gitmesiyle hücum takımının köşe gönderinden yaptığı vuruş nedir?",
+      "dogru_cevap": "Korner",
+      "secenekler": [
+        "Korner",
+        "Kontratak",
+        "Kademe",
+        "Baraj"
+      ]
+    },
+    {
+      "harf": "L",
+      "soru": "Voleybolda farklı renkte forma giyen ve savunma ile servis karşılamada uzmanlaşmış oyuncuya ne denir?",
+      "dogru_cevap": "Libero",
+      "secenekler": [
+        "Libero",
+        "Lider",
+        "Smaçör",
+        "Pasör"
+      ]
+    },
+    {
+      "harf": "M",
+      "soru": "Eskrim, yüzme, binicilik ve koşu-atış etaplarından oluşan beş branşlı olimpik spor hangisidir?",
+      "dogru_cevap": "Modern pentatlon",
+      "secenekler": [
+        "Modern pentatlon",
+        "Maraton",
+        "Masa tenisi",
+        "Motokros"
+      ]
+    },
+    {
+      "harf": "N",
+      "soru": "Voleybol ve teniste topun maç sırasında filenin üst bandına çarpmasına hangi terimle işaret edilir?",
+      "dogru_cevap": "Net",
+      "secenekler": [
+        "Net",
+        "Nizami pas",
+        "Nokta vuruşu",
+        "Numaralı saha"
+      ]
+    },
+    {
+      "harf": "O",
+      "soru": "Futbolda pas atıldığı anda hücum oyuncusunun sondan ikinci rakip oyuncudan ileride olması kuralı nedir?",
+      "dogru_cevap": "Ofsayt",
+      "secenekler": [
+        "Ofsayt",
+        "Orta yuvarlak",
+        "Omuz şarjı",
+        "Oyun kurucu"
+      ]
+    },
+    {
+      "harf": "Ö",
+      "soru": "Futbolda duran toptan, yani faul, korner veya taçtan başlatılan pozisyonlara genel olarak ne denir?",
+      "dogru_cevap": "Ölü top",
+      "secenekler": [
+        "Ölü top",
+        "Ön alan",
+        "Özel idman",
+        "Öncü koşu"
+      ]
+    },
+    {
+      "harf": "P",
+      "soru": "Voleybolda smaçörlere hücum için topu parmak pasla hazırlayan oyun kurucu oyuncuya ne ad verilir?",
+      "dogru_cevap": "Pasör",
+      "secenekler": [
+        "Pasör",
+        "Pivot",
+        "Plaseci",
+        "Perdeleyici"
+      ]
+    },
+    {
+      "harf": "R",
+      "soru": "Futbolda oyuncunun sırtı kaleye dönükken havada makas hareketiyle topa vurmasına ne denir?",
+      "dogru_cevap": "Röveşata",
+      "secenekler": [
+        "Röveşata",
+        "Ribaunt",
+        "Ralli",
+        "Raund"
+      ]
+    },
+    {
+      "harf": "S",
+      "soru": "Voleybolda ve basketbolda topu yukarıdan sert biçimde rakip sahaya veya çembere vurmaya ne denir?",
+      "dogru_cevap": "Smaç",
+      "secenekler": [
+        "Smaç",
+        "Santra",
+        "Servis",
+        "Step"
+      ]
+    },
+    {
+      "harf": "Ş",
+      "soru": "Aynı sezonda hem ligi hem kupayı kazanan ya da ligi zirvede bitiren takıma verilen unvan nedir?",
+      "dogru_cevap": "Şampiyon",
+      "secenekler": [
+        "Şampiyon",
+        "Şutör",
+        "Şef hakem",
+        "Şeref sayısı"
+      ]
+    },
+    {
+      "harf": "T",
+      "soru": "Yüzme, bisiklet ve koşu etaplarının art arda durmaksızın tamamlandığı dayanıklılık sporu nedir?",
+      "dogru_cevap": "Triatlon",
+      "secenekler": [
+        "Triatlon",
+        "Tekvando",
+        "Tenis",
+        "Trap"
+      ]
+    },
+    {
+      "harf": "U",
+      "soru": "Atletizmde koşarak hız alıp kum havuzuna en ileri noktaya sıçramaya dayanan branş nedir?",
+      "dogru_cevap": "Uzun atlama",
+      "secenekler": [
+        "Uzun atlama",
+        "Uçurtma sörfü",
+        "Üç adım atlama",
+        "Ultramaraton"
+      ]
+    },
+    {
+      "harf": "Ü",
+      "soru": "Atletizmde sekme, adım ve sıçrama aşamalarıyla kum havuzuna yapılan atlama branşı hangisidir?",
+      "dogru_cevap": "Üç adım atlama",
+      "secenekler": [
+        "Üç adım atlama",
+        "Üstten servis",
+        "Üçlü averaj",
+        "Ülke puanı"
+      ]
+    },
+    {
+      "harf": "V",
+      "soru": "Pist bisikleti yarışlarının yapıldığı, kenarları eğimli oval spor alanına ne ad verilir?",
+      "dogru_cevap": "Velodrom",
+      "secenekler": [
+        "Velodrom",
+        "Viraj",
+        "Vole",
+        "Vuruş halkası"
+      ]
+    },
+    {
+      "harf": "Y",
+      "soru": "Rüzgâr gücünden yararlanarak teknelerle su üzerinde yapılan olimpik spor dalı hangisidir?",
+      "dogru_cevap": "Yelken",
+      "secenekler": [
+        "Yelken",
+        "Yüzme",
+        "Yamaç paraşütü",
+        "Yarı maraton"
+      ]
+    },
+    {
+      "harf": "Z",
+      "soru": "Teniste toprak, çim ve sert olarak üçe ayrılan kort yüzeyine verilen genel ad nedir?",
+      "dogru_cevap": "Zemin",
+      "secenekler": [
+        "Zemin",
+        "Zamanlama",
+        "Zirve yarışı",
+        "Zorunlu hareket"
+      ]
+    }
+  ],
+  "zor": [
+    {
+      "harf": "A",
+      "soru": "Kayakta kapılar arasından yüksek hızla inişe dayanan, slalom ve süper-G gibi yarışları kapsayan disiplin nedir?",
+      "dogru_cevap": "Alp disiplini",
+      "secenekler": [
+        "Alp disiplini",
+        "Artistik patinaj",
+        "Açık su yüzme",
+        "Atlama kulesi"
+      ]
+    },
+    {
+      "harf": "B",
+      "soru": "Kış Olimpiyatları’nda kayaklı koşu ile tüfekli atıcılığı birleştiren spor dalı hangisidir?",
+      "dogru_cevap": "Biatlon",
+      "secenekler": [
+        "Biatlon",
+        "Bobsled",
+        "Bocce",
+        "Buz dansı"
+      ]
+    },
+    {
+      "harf": "C",
+      "soru": "Buz üzerinde granit taşların fırçalarla yönlendirilerek hedef daireye kaydırıldığı olimpik kış sporu nedir?",
+      "dogru_cevap": "Curling",
+      "secenekler": [
+        "Curling",
+        "Cross-country",
+        "Cirit",
+        "Canoe slalom"
+      ]
+    },
+    {
+      "harf": "Ç",
+      "soru": "Atletizmde tel bir kabloya bağlı metal küreyi kendi etrafında dönerek fırlatma branşına ne ad verilir?",
+      "dogru_cevap": "Çekiç atma",
+      "secenekler": [
+        "Çekiç atma",
+        "Çim hokeyi",
+        "Çift kürek",
+        "Çapraz kayak"
+      ]
+    },
+    {
+      "harf": "D",
+      "soru": "Atletizmde iki günde toplam on farklı branşta puan toplanarak yarışılan çoklu müsabaka hangisidir?",
+      "dogru_cevap": "Dekatlon",
+      "secenekler": [
+        "Dekatlon",
+        "Disk atma",
+        "Duatlon",
+        "Dikey atlama"
+      ]
+    },
+    {
+      "harf": "E",
+      "soru": "Eskrimde tüm vücudun geçerli hedef sayıldığı ve yalnızca dürtüşle sayı alınan silah türü hangisidir?",
+      "dogru_cevap": "Epe",
+      "secenekler": [
+        "Epe",
+        "Flöre",
+        "Kılıç",
+        "Estafet"
+      ]
+    },
+    {
+      "harf": "F",
+      "soru": "Eskrimde yalnızca gövdenin geçerli hedef sayıldığı, esnek ve hafif silah türü hangisidir?",
+      "dogru_cevap": "Flöre",
+      "secenekler": [
+        "Flöre",
+        "Fodepar",
+        "Frikik",
+        "Finiş"
+      ]
+    },
+    {
+      "harf": "G",
+      "soru": "Atletizmde ağır metal küreyi omuz hizasından iterek en uzağa atmaya dayanan branşın adı nedir?",
+      "dogru_cevap": "Gülle atma",
+      "secenekler": [
+        "Gülle atma",
+        "Golf",
+        "Grekoromen",
+        "Grand Slam"
+      ]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "İçinde bu harfi barındıran; boks ve güreşte en yüksek kilo kategorisine verilen ad nedir?",
+      "dogru_cevap": "Ağır sıklet",
+      "secenekler": [
+        "Ağır sıklet",
+        "Dağ kayağı",
+        "Yağmur lastiği",
+        "Soğutma molası"
+      ]
+    },
+    {
+      "harf": "H",
+      "soru": "Atletizmde kadın sporcuların iki günde yedi farklı branşta yarıştığı çoklu müsabakaya ne ad verilir?",
+      "dogru_cevap": "Heptatlon",
+      "secenekler": [
+        "Heptatlon",
+        "Halter",
+        "Hentbol",
+        "Hava akrobasisi"
+      ]
+    },
+    {
+      "harf": "I",
+      "soru": "Motor sporlarında yarış öncesinde lastikleri ideal sıcaklığa getirmek için atılan tura ne ad verilir?",
+      "dogru_cevap": "Isınma turu",
+      "secenekler": [
+        "Isınma turu",
+        "Işık sinyali",
+        "İç çizgi",
+        "İlk sektör"
+      ]
+    },
+    {
+      "harf": "İ",
+      "soru": "Liglerde aynı puandaki iki takımın sıralamasını belirlerken kendi aralarındaki maçlara bakan kurala ne denir?",
+      "dogru_cevap": "İkili averaj",
+      "secenekler": [
+        "İkili averaj",
+        "İç koridor",
+        "İstasyon",
+        "İvmelenme"
+      ]
+    },
+    {
+      "harf": "J",
+      "soru": "At yarışlarında safkan yarış atlarına binen profesyonel binicilere ne ad verilir?",
+      "dogru_cevap": "Jokey",
+      "secenekler": [
+        "Jokey",
+        "Jüri",
+        "Judo ustası",
+        "Jimnastikçi"
+      ]
+    },
+    {
+      "harf": "K",
+      "soru": "Kürek ve su sporlarında tek kürekle veya çift taraflı kürekle dar teknede yapılan olimpik branş nedir?",
+      "dogru_cevap": "Kano",
+      "secenekler": [
+        "Kano",
+        "Körling",
+        "Kriket",
+        "Kros"
+      ]
+    },
+    {
+      "harf": "L",
+      "soru": "Kış Olimpiyatları’nda sporcunun kızağa sırtüstü uzanarak ayakları önde buz kanalından indiği branş nedir?",
+      "dogru_cevap": "Luge",
+      "secenekler": [
+        "Luge",
+        "Skeleton",
+        "Bobsled",
+        "Slalom"
+      ]
+    },
+    {
+      "harf": "M",
+      "soru": "Formula 1’de tek koltuklu açık tekerlekli yarış otomobillerine Fransızca kökenli hangi ad verilir?",
+      "dogru_cevap": "Monoposto",
+      "secenekler": [
+        "Monoposto",
+        "Motokros",
+        "Maraton",
+        "Manş"
+      ]
+    },
+    {
+      "harf": "N",
+      "soru": "Kış sporlarında kayakla atlama ile kayaklı koşuyu birleştiren olimpik disipline ne ad verilir?",
+      "dogru_cevap": "Nordik kombine",
+      "secenekler": [
+        "Nordik kombine",
+        "Nokta atışı",
+        "Nizami kulvar",
+        "Nötr bölge"
+      ]
+    },
+    {
+      "harf": "O",
+      "soru": "Basketbolda takımın hücum setlerini başlatan ve topu yönlendiren bir numaralı pozisyona ne ad verilir?",
+      "dogru_cevap": "Oyun kurucu",
+      "secenekler": [
+        "Oyun kurucu",
+        "Orta oyuncu",
+        "Ofansif ribaunt",
+        "Omuz presi"
+      ]
+    },
+    {
+      "harf": "Ö",
+      "soru": "Bisiklet yarışlarında ana grubun önüne geçerek rüzgârı göğüsleyen kaçış grubuna ne ad verilir?",
+      "dogru_cevap": "Öncü grup",
+      "secenekler": [
+        "Öncü grup",
+        "Ölü nokta",
+        "Özel etap",
+        "Ön eleme"
+      ]
+    },
+    {
+      "harf": "P",
+      "soru": "Basketbolda pota altında sırtı dönük oynayan uzun oyuncunun görev yaptığı beş numaralı pozisyon nedir?",
+      "dogru_cevap": "Pivot",
+      "secenekler": [
+        "Pivot",
+        "Pasör çaprazı",
+        "Plase",
+        "Peloton"
+      ]
+    },
+    {
+      "harf": "R",
+      "soru": "Basketbolda potadan veya çemberden seken topu havada kontrol etme hareketine ne ad verilir?",
+      "dogru_cevap": "Ribaunt",
+      "secenekler": [
+        "Ribaunt",
+        "Ralli",
+        "Röveşata",
+        "Rotasyon"
+      ]
+    },
+    {
+      "harf": "S",
+      "soru": "Kış Olimpiyatları’nda sporcunun kızağa yüzüstü ve başı önde uzanarak buz kanalından indiği branş nedir?",
+      "dogru_cevap": "Skeleton",
+      "secenekler": [
+        "Skeleton",
+        "Slalom",
+        "Sörf",
+        "Steeplechase"
+      ]
+    },
+    {
+      "harf": "Ş",
+      "soru": "Satrançta rakip şahın tehdit altına alınıp hiçbir kaçış hamlesinin kalmadığı oyun bitirici duruma ne denir?",
+      "dogru_cevap": "Şah mat",
+      "secenekler": [
+        "Şah mat",
+        "Şampiyona",
+        "Şut saati",
+        "Şerit ihlali"
+      ]
+    },
+    {
+      "harf": "T",
+      "soru": "Teniste set skoru altı-altıya geldiğinde seti kazanacak oyuncuyu belirleyen uzatma oyununa ne denir?",
+      "dogru_cevap": "Tie-break",
+      "secenekler": [
+        "Tie-break",
+        "Topspin",
+        "Triatlon",
+        "Touchdown"
+      ]
+    },
+    {
+      "harf": "U",
+      "soru": "Kırk iki kilometrelik standart maraton mesafesinden daha uzun mesafelerde koşulan yarışlara ne ad verilir?",
+      "dogru_cevap": "Ultramaraton",
+      "secenekler": [
+        "Ultramaraton",
+        "Uzun kulvar",
+        "Uçuş fazı",
+        "Usta seri"
+      ]
+    },
+    {
+      "harf": "Ü",
+      "soru": "Aynı puana sahip üç takımın kendi aralarındaki maçlarda topladığı puan ve gol farkı hesabına ne denir?",
+      "dogru_cevap": "Üçlü averaj",
+      "secenekler": [
+        "Üçlü averaj",
+        "Üst klasman",
+        "Üç saniye kuralı",
+        "Ülke kotası"
+      ]
+    },
+    {
+      "harf": "V",
+      "soru": "Futbol ve teniste top yere değmeden havadayken yapılan doğrudan vuruşa ne ad verilir?",
+      "dogru_cevap": "Vole",
+      "secenekler": [
+        "Vole",
+        "Velodrom",
+        "Viraj",
+        "Varyasyon"
+      ]
+    },
+    {
+      "harf": "Y",
+      "soru": "Atletizmde çıta üzerinden sırtüstü tekniğiyle geçilerek yapılan dikey sıçrama branşı hangisidir?",
+      "dogru_cevap": "Yüksek atlama",
+      "secenekler": [
+        "Yüksek atlama",
+        "Yelken",
+        "Yedi metre",
+        "Yarı final"
+      ]
+    },
+    {
+      "harf": "Z",
+      "soru": "Artistik cimnastik ve buz pateninde her sporcunun serisinde mutlaka göstermesi gereken teknik öğelere ne denir?",
+      "dogru_cevap": "Zorunlu hareket",
+      "secenekler": [
+        "Zorunlu hareket",
+        "Zaman farkı",
+        "Zemin serisi",
+        "Zirve tırmanışı"
+      ]
+    }
+  ]
+}

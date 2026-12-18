@@ -1,0 +1,277 @@
+/* Harf Yolu — NIGHT TO ISTANBUL teması.
+   Bu dosya yalnızca body.backdrop-istanbul AÇIKKEN uygulanır ve kendi kendine yeterlidir.
+   Buradaki hiçbir değişiklik Zeno temasını etkilemez. */
+/* Story mode — Zeno game-show format */
+body.backdrop-istanbul #storyScreen.story-screen{position:relative;overflow-x:clip;overflow-y:visible;min-height:100svh;padding:16px clamp(14px,4vw,48px) 84px;gap:10px;background:#121866}
+body.backdrop-istanbul #storyScreen.story-screen:before,body.backdrop-istanbul #storyScreen.story-screen:after{display:none}
+body.backdrop-istanbul .story-stage-backdrop{position:fixed;inset:0;z-index:0;pointer-events:none;background:
+  linear-gradient(150deg,transparent 0 43%,#7ce2ff16 47%,#7ce2ff08 53%,transparent 58%),
+  linear-gradient(162deg,transparent 0 51%,#66d8ff14 55%,transparent 61%),
+  linear-gradient(35deg,#2544bf59 0 18%,transparent 18.2%),
+  linear-gradient(145deg,#4f27d952 0 17%,transparent 17.2%),
+  linear-gradient(-35deg,#2544bf59 0 18%,transparent 18.2%),
+  linear-gradient(-145deg,#4f27d952 0 17%,transparent 17.2%),
+  radial-gradient(circle,#8ff2ff99 1.1px,transparent 2.1px) 18px 26px/148px 148px,
+  radial-gradient(circle,#ffffff78 1px,transparent 2px) 84px 92px/196px 196px,
+  radial-gradient(circle,#d39bff80 1.2px,transparent 2.2px) 46px 134px/224px 224px,
+  radial-gradient(ellipse 68% 48% at 50% 18%,#3038b875,transparent 72%),
+  linear-gradient(180deg,#202282 0%,#161d72 36%,#121a66 70%,#0b124d 100%)}
+
+body.backdrop-istanbul .story-hud{position:sticky;top:12px;z-index:15;width:min(100%,830px);padding:9px 14px 13px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;margin-bottom:6px;border:1.5px solid #2e56bd;border-radius:18px;background:linear-gradient(180deg,#0d174ef5 0%,#080f38fa 100%);box-shadow:0 12px 28px #040826bd,0 0 24px #21ebff21,inset 0 1px #7ab4ff40;overflow:hidden}
+body.backdrop-istanbul .story-back,body.backdrop-istanbul .story-hud-stats{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 14px;border:1px solid #3c6be08c;border-radius:12px;background:linear-gradient(180deg,#182c78eb,#101f5ceb);color:#eef4ff;font:700 11.5px "DM Sans",sans-serif;cursor:pointer;transition:border-color .2s,transform .2s,box-shadow .2s}
+body.backdrop-istanbul .story-back{justify-self:start}body.backdrop-istanbul .story-hud-stats{justify-self:end}
+body.backdrop-istanbul .story-back:hover,body.backdrop-istanbul .story-hud-stats:hover{border-color:#3df2c9cc;box-shadow:0 0 16px #28f0d24d;transform:translateY(-1px)}
+body.backdrop-istanbul .story-back svg{width:15px;height:15px;fill:none;stroke:#35f2ff;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
+body.backdrop-istanbul .story-hud-title{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center}
+body.backdrop-istanbul .story-hud-title h1{margin:0;line-height:1;display:flex;align-items:center;justify-content:center}
+body.backdrop-istanbul .story-hud-plain{display:none}
+body.backdrop-istanbul .story-hud-logo{width:clamp(138px,19vw,176px);height:auto;display:block;overflow:visible;filter:drop-shadow(0 4px 10px #060b33a6)}
+body.backdrop-istanbul .story-hud-logo text{font:900 33px/1 "Manrope","Segoe UI",sans-serif;letter-spacing:2px;paint-order:stroke fill;stroke-linejoin:round;stroke-linecap:round}
+body.backdrop-istanbul .story-logo-rim{fill:none;stroke:url(#storyTitleRim);stroke-width:10px}
+body.backdrop-istanbul .story-logo-casing{fill:#121b63;stroke:#121b63;stroke-width:6px}
+body.backdrop-istanbul .story-logo-face{fill:url(#storyTitleFill);stroke:#ffffff66;stroke-width:.7px}
+body.backdrop-istanbul .story-hud-title small{font:800 9px "DM Sans",sans-serif;letter-spacing:1.5px;color:#dce8ff}
+body.backdrop-istanbul .story-hud-stats span{color:#dce8ff;font-weight:700}body.backdrop-istanbul .story-hud-stats i{width:1px;height:12px;background:#4b74db66}body.backdrop-istanbul .story-hud-stats strong{color:#ffd44d;font:800 11.5px Manrope,sans-serif}
+body.backdrop-istanbul .story-hud-bar{position:absolute;left:0;right:0;bottom:0;height:3.5px;background:#16296b;overflow:hidden}
+body.backdrop-istanbul .story-hud-bar i{display:block;width:4%;height:100%;background:linear-gradient(90deg,#2cf2ff,#3bf7be 52%,#ffd44d);box-shadow:0 0 12px #2cf2ff;transition:width .5s ease}
+
+body.backdrop-istanbul .story-path{--story-swing:clamp(76px,21vw,176px);position:relative;z-index:1;width:min(100%,830px);display:flex;flex-direction:column;gap:0;padding:8px 0 38px}
+body.backdrop-istanbul .story-sky,body.backdrop-istanbul .story-road{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+body.backdrop-istanbul .story-sky{z-index:0}body.backdrop-istanbul .story-road{z-index:1}
+body.backdrop-istanbul .story-road path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+body.backdrop-istanbul .story-road-ribbon{display:none}
+body.backdrop-istanbul .story-road-aura{stroke:url(#storyRoadAuraGrad);stroke-width:40;opacity:.22}
+body.backdrop-istanbul .story-road-shadow{stroke:#07103de0;stroke-width:30}
+body.backdrop-istanbul .story-road-curb{stroke:url(#storyRoadCurbGrad);stroke-width:25;opacity:.95}
+body.backdrop-istanbul .story-road-base{stroke:url(#storyRoadBaseGrad);stroke-width:19}
+body.backdrop-istanbul .story-road-dash{stroke:#9ceeff7a;stroke-width:2.2;stroke-dasharray:5 12}
+body.backdrop-istanbul .story-road-lit-glow{stroke:#28f0d2;stroke-width:21;opacity:.34}
+body.backdrop-istanbul .story-road-lit{stroke:url(#storyRoadLit);stroke-width:8.5}
+
+body.backdrop-istanbul .story-stage{--stage:#26ebb4;position:relative;z-index:2;padding:22px 0}
+body.backdrop-istanbul .story-stage:before{content:"";position:absolute;inset:-36px -4vw;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 46% 70% at 76% 50%,color-mix(in srgb,var(--stage) 16%,transparent),transparent 72%)}
+body.backdrop-istanbul .story-stage:nth-of-type(even):before{background:radial-gradient(ellipse 46% 70% at 24% 50%,color-mix(in srgb,var(--stage) 16%,transparent),transparent 72%)}
+
+/* Signature Zeno protruding-squircle stage cards */
+body.backdrop-istanbul .story-landmark{position:absolute;top:50%;transform:translateY(-50%);width:clamp(168px,32%,244px);min-height:68px;padding:10px 13px 10px 40px;display:flex;align-items:center;border-radius:15px;border:1.5px solid color-mix(in srgb,var(--stage) 72%,#ffffff26);background:linear-gradient(135deg,color-mix(in srgb,var(--stage) 30%,#122368f2) 0%,color-mix(in srgb,var(--stage) 14%,#101d5cf5) 58%,#0d174ef7 100%);box-shadow:0 10px 24px -5px color-mix(in srgb,var(--stage) 48%,transparent),0 14px 26px #040826ad,inset 0 1px #ffffff42;text-align:left;pointer-events:none}
+body.backdrop-istanbul .story-landmark.right{right:0}body.backdrop-istanbul .story-landmark.left{left:18px}
+body.backdrop-istanbul .story-landmark-orb{position:absolute;left:-17px;top:50%;transform:translateY(-50%);width:46px;height:46px;display:grid;place-items:center;border-radius:13px;border:1.5px solid color-mix(in srgb,var(--stage) 52%,#fff);background:linear-gradient(160deg,color-mix(in srgb,var(--stage) 76%,#fff) 0%,var(--stage) 52%,color-mix(in srgb,var(--stage) 66%,#061338) 100%);box-shadow:0 8px 18px #040826a6,inset 0 2px 2px #ffffff8c;color:#fff}
+body.backdrop-istanbul .story-landmark-art{width:24px;height:24px;color:#fff;filter:drop-shadow(0 1px 2px #050b2e80)}
+body.backdrop-istanbul .story-landmark-art svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+body.backdrop-istanbul .story-landmark-orb b{position:absolute;right:-5px;bottom:-6px;min-width:20px;height:16px;padding:0 5px;display:inline-grid;place-items:center;border-radius:999px;border:1px solid #ffd978;background:linear-gradient(180deg,#1c2d7a,#0d174d);font:800 8.5px/1 Manrope,sans-serif;letter-spacing:.4px;color:#ffe694;box-shadow:0 3px 8px #0009}
+body.backdrop-istanbul .story-landmark-body{display:flex;flex-direction:column;gap:2px;min-width:0}
+body.backdrop-istanbul .story-landmark-pill{font:800 9.5px/1.15 "DM Sans",sans-serif;letter-spacing:.8px;text-transform:uppercase;color:color-mix(in srgb,var(--stage) 65%,#fff)}
+body.backdrop-istanbul .story-landmark-pill i{font-style:normal;opacity:.65}
+body.backdrop-istanbul .story-landmark-body strong{font:800 clamp(13.5px,1.6vw,15.5px)/1.2 Manrope,sans-serif;letter-spacing:-.2px;color:#fff}
+body.backdrop-istanbul .story-landmark-body em{font:500 10.5px/1.32 "DM Sans",sans-serif;font-style:normal;color:#cfe0ff;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+body.backdrop-istanbul .story-landmark.locked{opacity:.9}
+
+/* Zeno wheel & glossy OYNA dome chapter nodes */
+body.backdrop-istanbul .story-nodes{position:relative;display:flex;flex-direction:column;align-items:center;gap:16px}
+body.backdrop-istanbul .story-node{--x:0;position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;border:0;background:none;color:#f5f8ff;cursor:pointer;transform:translateX(calc(var(--x) * var(--story-swing)));font:inherit}
+body.backdrop-istanbul .story-node-ring{position:relative;padding:5px;border-radius:50%;background:radial-gradient(circle,#081242 62%,transparent 64%);transition:transform .22s cubic-bezier(.2,.8,.2,1)}
+body.backdrop-istanbul .story-node:hover .story-node-ring{transform:translateY(-4px) scale(1.06)}
+body.backdrop-istanbul .story-node-circle{position:relative;overflow:hidden;width:64px;height:64px;display:grid;place-items:center;border-radius:50%;border:2.2px solid #5795ff;background:radial-gradient(circle at 50% 24%,#3364de 0%,#1a3b9c 55%,#0e2266 100%);color:#f2f6ff;box-shadow:0 6px 0 #081242,0 14px 24px #040826ad,inset 0 2px 5px #9ec5ff66}
+body.backdrop-istanbul .story-node-circle:before{content:"";position:absolute;inset:6% 17% 54% 17%;border-radius:50%;background:linear-gradient(180deg,#ffffff66 0%,#ffffff14 60%,transparent 100%);pointer-events:none}
+body.backdrop-istanbul .story-node-circle b{position:relative;z-index:1;font:800 22px/1 Manrope,sans-serif;letter-spacing:-.5px;text-shadow:0 2px 4px #060e38a6}
+body.backdrop-istanbul .story-node-lock{position:absolute;right:-1px;bottom:1px;z-index:2;width:22px;height:22px;display:grid;place-items:center;border:1.5px solid #6ba4ff;border-radius:50%;background:linear-gradient(180deg,#1d3c99,#0d1e5c);box-shadow:0 4px 10px #0009}
+body.backdrop-istanbul .story-lock-svg{width:11.5px;height:11.5px;fill:none;stroke:#e6f0ff;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+body.backdrop-istanbul .story-node.open .story-node-circle{border-color:#7ce8ff;background:radial-gradient(circle at 50% 24%,#437df0 0%,#1f49b8 56%,#112a78 100%);box-shadow:0 6px 0 #081242,0 0 20px #35d8ff52,inset 0 2px 6px #c4e8ff80}
+body.backdrop-istanbul .story-node.done .story-node-circle{border-color:#9efff0;background:radial-gradient(circle at 50% 24%,#8affef 0%,#20d4bd 45%,#0b8780 100%);color:#fff;box-shadow:0 6px 0 #064d52,0 12px 24px #040826a6,0 0 24px #28f0d275,inset 0 3px 7px #ffffffb3}
+body.backdrop-istanbul .story-node.done .story-node-circle b{text-shadow:0 2px 4px #06524eb3}
+body.backdrop-istanbul .story-node.current .story-node-ring{background:linear-gradient(180deg,#e5aa52,#8f5419);box-shadow:0 8px 22px #0009,0 0 28px #f7bd4575}
+body.backdrop-istanbul .story-node.current .story-node-ring:before{content:"";position:absolute;inset:-6px;border:1.5px dashed #5ffae0cc;border-radius:50%;animation:istStoryOrbit 16s linear infinite}
+body.backdrop-istanbul .story-node.current .story-node-circle{border:2px solid #f7ca64;background:radial-gradient(circle at 50% 24%,#ffef99 0%,#f5b83b 38%,#d47d17 75%,#994c07 100%);color:#fff;box-shadow:inset 0 3px 8px #fff9c7b3,inset 0 -9px 15px #6e330499}
+body.backdrop-istanbul .story-node.current .story-node-circle:before{inset:5% 15% 53% 15%;background:linear-gradient(180deg,#fffce3cc 0%,#fff3b033 58%,transparent 100%)}
+body.backdrop-istanbul .story-node.current .story-node-circle b{color:#fff;text-shadow:0 2px 5px #783c05cc}
+body.backdrop-istanbul .story-node-caption{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border:1px solid #355ec9;border-radius:999px;background:linear-gradient(180deg,#12236bf2,#0b164df5);box-shadow:0 6px 14px #04082699}
+body.backdrop-istanbul .story-node-caption>i{width:6px;height:6px;border-radius:50%;background:#3bf7be;box-shadow:0 0 6px #3bf7be}
+body.backdrop-istanbul .story-node-caption.diff-normal>i{background:#ffd44d;box-shadow:0 0 6px #ffd44d}
+body.backdrop-istanbul .story-node-caption.diff-hard>i{background:#ff6ba8;box-shadow:0 0 6px #ff6ba8}
+body.backdrop-istanbul .story-node-caption strong{font:700 10.5px "DM Sans",sans-serif;letter-spacing:.2px;color:#f2f6ff}
+body.backdrop-istanbul .story-stars-row{display:inline-flex;gap:2px}
+body.backdrop-istanbul .story-stars-row svg{width:12px;height:12px;fill:#ffffff21;stroke:#9cb8ff75;stroke-width:1.5;stroke-linejoin:round}
+body.backdrop-istanbul .story-stars-row svg.lit{fill:#ffd44d;stroke:#fff2b8;filter:drop-shadow(0 0 5px #ffd44db3)}
+body.backdrop-istanbul .story-here{position:absolute;top:-24px;z-index:3;padding:3.5px 11px;border:1.5px solid #a6fff0;border-radius:999px;background:linear-gradient(180deg,#5ffae0 0%,#14b5a6 100%);color:#052e33;font:900 8.5px "DM Sans",sans-serif;font-style:normal;letter-spacing:1.3px;box-shadow:0 6px 16px #040826a6,0 0 18px #28f0d299;animation:istStoryBounce 1.8s ease-in-out infinite}
+body.backdrop-istanbul .story-here:after{content:"";position:absolute;left:50%;bottom:-4px;width:7px;height:7px;transform:translateX(-50%) rotate(45deg);background:#14b5a6}
+
+/* Signature Zeno protruding-squircle World & Finale cards (matching Home cards 1-to-1) */
+body.backdrop-istanbul .story-world{position:relative;z-index:3;align-self:center;width:min(100%,430px);margin:24px 0 14px 18px;padding:13px 16px 13px 46px;display:flex;align-items:center;justify-content:space-between;gap:12px;border:1.5px solid #3df2c9b3;border-radius:16px;background:linear-gradient(135deg,#0d6c6df2 0%,#0d425ff5 58%,#0e2c57f7 100%);box-shadow:0 10px 26px -4px #18f2c275,0 14px 28px #040826b3,inset 0 1px #a6ffec4d}
+body.backdrop-istanbul .story-world:first-of-type{margin-top:8px}
+body.backdrop-istanbul .story-world-crest{position:absolute;left:-18px;top:50%;transform:translateY(-50%);width:52px;height:52px;padding:11px;display:grid;place-items:center;border:1.5px solid #96ffe4;border-radius:14px;background:linear-gradient(160deg,#3bf7be 0%,#10b981 55%,#078765 100%);box-shadow:0 8px 18px #06594399,inset 0 2px 2px #ffffff8c;color:#fff}
+body.backdrop-istanbul .story-world-crest svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+body.backdrop-istanbul .story-world.world-media{border-color:#ff6ba8b3;background:linear-gradient(135deg,#63235cf2 0%,#3e1e58f5 58%,#251a52f7 100%);box-shadow:0 10px 26px -4px #ff3d8b70,0 14px 28px #040826b3,inset 0 1px #ffb8d845}
+body.backdrop-istanbul .story-world.world-media .story-world-crest{border-color:#ffb5d3;background:linear-gradient(160deg,#ff7aa8 0%,#ec3876 55%,#b81d54 100%);box-shadow:0 8px 18px #7a103899,inset 0 2px 2px #ffffff8c}
+body.backdrop-istanbul .story-world-copy{display:flex;flex-direction:column;gap:2px;text-align:left;min-width:0}
+body.backdrop-istanbul .story-world-kicker{font:800 10px/1.15 "DM Sans",sans-serif;letter-spacing:.9px;text-transform:uppercase;color:#f5f8ff}
+body.backdrop-istanbul .story-world-kicker i{font-style:normal;opacity:.6}
+body.backdrop-istanbul .story-world h2{margin:0;font:800 clamp(17px,2.3vw,20px)/1.15 Manrope,sans-serif;letter-spacing:-.3px;color:#fff}
+body.backdrop-istanbul .story-world p{margin:1px 0 0;font:500 11.5px/1.32 "DM Sans",sans-serif;color:#d8e6ff}
+body.backdrop-istanbul .story-world-star{flex:none;padding:6px 12px;border-radius:999px;border:1px solid #ffd97899;background:#09134299;font:800 11.5px Manrope,sans-serif;color:#ffd44d;white-space:nowrap}
+body.backdrop-istanbul .story-world.locked{opacity:.93}
+
+body.backdrop-istanbul .story-finale{position:relative;z-index:3;align-self:center;width:min(100%,430px);margin:28px 0 0 18px;padding:13px 16px 13px 46px;display:flex;align-items:center;justify-content:space-between;gap:12px;border:1.5px solid #f7c15bb3;border-radius:16px;background:linear-gradient(135deg,#63462af2 0%,#423045f5 58%,#28214cf7 100%);box-shadow:0 10px 26px -4px #f5b3356e,0 14px 28px #040826b3,inset 0 1px #ffe9b045}
+body.backdrop-istanbul .story-finale-emblem{position:absolute;left:-18px;top:50%;transform:translateY(-50%);width:52px;height:52px;padding:11px;display:grid;place-items:center;border:1.5px solid #ffeba8;border-radius:14px;background:linear-gradient(160deg,#ffdf73 0%,#e69d24 55%,#ad640c 100%);box-shadow:0 8px 18px #6e3c0699,inset 0 2px 2px #ffffff8c;color:#fff}
+body.backdrop-istanbul .story-finale-emblem svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+body.backdrop-istanbul .story-finale-copy{display:flex;flex-direction:column;gap:2px;text-align:left;min-width:0}
+body.backdrop-istanbul .story-finale-kicker{font:800 10px/1.15 "DM Sans",sans-serif;letter-spacing:.9px;color:#ffe494}
+body.backdrop-istanbul .story-finale strong{font:800 clamp(15px,2.1vw,18px)/1.18 Manrope,sans-serif;color:#fff}
+body.backdrop-istanbul .story-finale-copy small{font:500 11px/1.3 "DM Sans",sans-serif;color:#e3dcff}
+body.backdrop-istanbul .story-finale-tags{display:inline-flex;gap:6px;flex:none}
+body.backdrop-istanbul .story-finale-tags span{padding:5px 10px;border:1px solid #ffd97866;border-radius:999px;background:#0d143d80;font:700 10px "DM Sans",sans-serif;color:#fff3cc;white-space:nowrap}
+
+/* Zeno chapter launch sheet */
+body.backdrop-istanbul .story-sheet{position:fixed;z-index:40;inset:0;display:grid;place-items:center;padding:20px;background:rgba(5,8,30,.78);backdrop-filter:blur(10px);animation:istSheetFade .2s ease both}body.backdrop-istanbul .story-sheet.hidden{display:none}
+body.backdrop-istanbul .story-sheet-card{position:relative;width:min(100%,414px);max-height:calc(100svh - 40px);overflow:auto;display:flex;flex-direction:column;align-items:center;gap:8px;padding:26px 22px 20px;border:1.5px solid #3df2c999;border-radius:22px;background:radial-gradient(ellipse at 50% 0%,#28f0d229,transparent 58%),linear-gradient(165deg,#162570fa,#0c154afa);box-shadow:0 24px 60px #02051cd9,0 0 34px #18f2c240,inset 0 1px #9effeb40;text-align:center;animation:istSheetRise .28s cubic-bezier(.2,.8,.2,1) both}
+body.backdrop-istanbul .story-sheet-close{position:absolute;top:12px;right:12px;width:34px;height:34px;border:1px solid #4e79eb66;border-radius:50%;background:#182c7899;color:#eef4ff;cursor:pointer}body.backdrop-istanbul .story-sheet-close:hover{border-color:#3df2c9}
+body.backdrop-istanbul .story-sheet-emblem{width:62px;height:62px;padding:13px;border:1.5px solid #96ffe4;border-radius:16px;background:linear-gradient(160deg,#3bf7be 0%,#10b981 55%,#078765 100%);box-shadow:0 8px 20px #0659438c,inset 0 2px 2px #ffffff8c;color:#fff}
+body.backdrop-istanbul .story-sheet-emblem svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+body.backdrop-istanbul .story-sheet-card>small{font:800 9.5px "DM Sans",sans-serif;letter-spacing:1.6px;color:#5ffae0}
+body.backdrop-istanbul .story-sheet-card h2{margin:0;font:800 27px Manrope,sans-serif;color:#fff;letter-spacing:-.6px}
+body.backdrop-istanbul .story-sheet-meta{display:flex;align-items:center;gap:7px;flex-wrap:wrap;justify-content:center}body.backdrop-istanbul .story-sheet-meta>span{padding:4px 11px;border:1px solid #466fd966;border-radius:999px;background:#112061b3;font:700 10.5px "DM Sans",sans-serif;color:#dce8ff}body.backdrop-istanbul .story-sheet-meta .story-stars-row svg{width:15px;height:15px}
+body.backdrop-istanbul .story-sheet-card h3{align-self:flex-start;margin:10px 0 0;font:800 9.5px "DM Sans",sans-serif;letter-spacing:1.5px;color:#9cb8ff}
+body.backdrop-istanbul .story-goals{width:100%;margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:7px}
+body.backdrop-istanbul .story-goals li{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid #3c64c959;border-radius:13px;background:#0e1b57b3;text-align:left}
+body.backdrop-istanbul .story-goals li>span{width:24px;height:24px;flex:none;display:grid;place-items:center;border-radius:50%;background:#1b3185;color:#b8ceff;font:800 11px Manrope,sans-serif}
+body.backdrop-istanbul .story-goals li p{margin:0;font:600 11.5px "DM Sans",sans-serif;color:#edf3ff;line-height:1.35}body.backdrop-istanbul .story-goals li em{display:inline-block;margin-left:5px;padding:1px 7px;border-radius:99px;background:#ffd44d26;color:#ffe27a;font:700 8.5px "DM Sans",sans-serif;font-style:normal}
+body.backdrop-istanbul .story-goals li.done{border-color:#3df2c98c;background:#0d595eb3}body.backdrop-istanbul .story-goals li.done>span{background:#3bf7be;color:#053329}
+body.backdrop-istanbul .story-goals li.missed>span{background:#ff6ba83d;color:#ffb3d1}
+body.backdrop-istanbul .story-sheet-note{margin:4px 0 6px;font:500 10.5px/1.5 "DM Sans",sans-serif;color:#b8ccff}body.backdrop-istanbul .story-sheet-note b{color:#ffd44d}
+body.backdrop-istanbul .story-launch{width:100%;height:52px;padding:0 20px;display:flex;align-items:center;justify-content:space-between;border:2px solid #f7ca64;border-radius:14px;background:linear-gradient(180deg,#ffe885 0%,#f5b83b 48%,#cc7614 100%);color:#fff;text-shadow:0 1px 4px #703704cc;font:800 14px Manrope,sans-serif;cursor:pointer;box-shadow:0 10px 24px #040826a6,0 0 22px #f5b33559,inset 0 2px #fff9c7b3;transition:transform .18s,filter .18s}
+body.backdrop-istanbul .story-launch:hover:not(:disabled){transform:translateY(-2px);filter:brightness(1.06)}
+body.backdrop-istanbul .story-launch:disabled{border-color:#3856ab59;background:#162666;color:#7e94cc;text-shadow:none;box-shadow:none;cursor:not-allowed}
+body.backdrop-istanbul .story-result{width:min(100%,460px);margin:16px auto 0;display:flex;flex-direction:column;align-items:center;gap:8px;padding:18px;border:1px solid #e6c28040;border-radius:20px;background:linear-gradient(160deg,#1f2236eb,#121422eb);box-shadow:0 14px 36px #0007,inset 0 1px #ffffff1f;text-align:center}body.backdrop-istanbul .story-result.hidden{display:none}
+body.backdrop-istanbul .story-result>small{font:800 8px "DM Sans";letter-spacing:1.4px;color:#d9b36c}body.backdrop-istanbul .story-result>strong{font:800 20px Manrope;color:#fff0c9}body.backdrop-istanbul .story-result.failed>strong{color:#ffb0a0}
+body.backdrop-istanbul .story-result-stars{font-size:30px;letter-spacing:6px;color:#f0c46b;text-shadow:0 0 16px #ffb94caa}
+body.backdrop-istanbul .story-bonus{margin:2px 0 0;font:700 11px Manrope;color:#f0c675}
+body.backdrop-istanbul .story-result-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:6px}body.backdrop-istanbul .story-result-actions button{padding:10px 15px;border:1px solid #ffffff2b;border-radius:999px;background:#ffffff0f;color:#eef1ff;font:700 11px Manrope;cursor:pointer;transition:transform .2s,border-color .2s}body.backdrop-istanbul .story-result-actions button:hover{transform:translateY(-2px);border-color:#ffd27d}body.backdrop-istanbul .story-result-actions .primary{border-color:#ffe4a8;background:linear-gradient(100deg,#f3cd82,#d79a49);color:#261607;box-shadow:0 8px 22px #d79a4944}
+body.backdrop-istanbul #againButton.hidden{display:none}
+@keyframes istStoryBeacon{0%,100%{box-shadow:0 6px 0 #6f3b18,0 0 24px #f2be6860,inset 0 2px #fff}50%{box-shadow:0 6px 0 #6f3b18,0 0 40px #f2be68aa,inset 0 2px #fff}}
+@keyframes istStoryBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@media(max-width:560px){
+  body.backdrop-istanbul #storyScreen.story-screen{padding:12px 10px 68px}
+  body.backdrop-istanbul .story-hud{top:8px;padding:8px 10px 11px;border-radius:15px}
+  body.backdrop-istanbul .story-back,body.backdrop-istanbul .story-hud-stats{height:32px;padding:0 10px;font-size:10px}
+  body.backdrop-istanbul .story-hud-logo{width:128px}
+  body.backdrop-istanbul .story-hud-title small{font-size:7.5px}
+  body.backdrop-istanbul .story-path{--story-swing:clamp(60px,20vw,98px)}
+  body.backdrop-istanbul .story-road-aura{stroke-width:28}body.backdrop-istanbul .story-road-shadow{stroke-width:23}body.backdrop-istanbul .story-road-curb{stroke-width:19}body.backdrop-istanbul .story-road-base{stroke-width:14}
+  body.backdrop-istanbul .story-node-circle{width:54px;height:54px}body.backdrop-istanbul .story-node-circle b{font-size:18px}body.backdrop-istanbul .story-node-lock{width:19px;height:19px}
+  body.backdrop-istanbul .story-landmark{width:136px;min-height:54px;padding:8px 10px 8px 32px;border-radius:13px}
+  body.backdrop-istanbul .story-landmark.left{left:14px}body.backdrop-istanbul .story-landmark.right{right:0}
+  body.backdrop-istanbul .story-landmark-orb{width:36px;height:36px;left:-13px;border-radius:10px}
+  body.backdrop-istanbul .story-landmark-art{width:19px;height:19px}
+  body.backdrop-istanbul .story-landmark-orb b{min-width:17px;height:14px;font-size:7.5px;right:-4px;bottom:-5px}
+  body.backdrop-istanbul .story-landmark-pill{font-size:8px}
+  body.backdrop-istanbul .story-landmark-body em{display:none}
+  body.backdrop-istanbul .story-landmark-body strong{font-size:12.5px}
+  body.backdrop-istanbul .story-world,body.backdrop-istanbul .story-finale{width:calc(100% - 18px);margin-left:16px;padding:10px 12px 10px 38px;gap:8px}
+  body.backdrop-istanbul .story-world-crest,body.backdrop-istanbul .story-finale-emblem{width:42px;height:42px;left:-15px;padding:9px;border-radius:12px}
+  body.backdrop-istanbul .story-world h2{font-size:15.5px}body.backdrop-istanbul .story-world p,body.backdrop-istanbul .story-finale-copy small,body.backdrop-istanbul .story-finale-tags{display:none}
+  body.backdrop-istanbul .story-world-star{padding:5px 9px;font-size:10px}
+  body.backdrop-istanbul .story-sheet-card{padding:22px 16px 16px}
+}
+@media(prefers-reduced-motion:reduce){body.backdrop-istanbul .story-node.current .story-node-ring:before,body.backdrop-istanbul .story-node.current .story-node-circle,body.backdrop-istanbul .story-here,body.backdrop-istanbul .story-sheet,body.backdrop-istanbul .story-sheet-card{animation:none!important}}
+
+/* Story map scroll performance */
+body.backdrop-istanbul #storyScreen .story-path{position:relative;z-index:1}
+body.backdrop-istanbul .story-back,body.backdrop-istanbul .story-hud-stats,body.backdrop-istanbul .story-node-caption{backdrop-filter:none}
+body.backdrop-istanbul .story-road-lit-glow,body.backdrop-istanbul .story-landmark-art svg{filter:none}
+body.backdrop-istanbul .story-node.current .story-node-circle{animation:none}
+body.backdrop-istanbul .story-node.current .story-node-ring:after{content:"";position:absolute;inset:-8px;border-radius:50%;box-shadow:0 0 26px #f7bd45ad;opacity:.45;animation:istStoryPulse 2.4s ease-in-out infinite;pointer-events:none;will-change:opacity}
+@keyframes istStoryPulse{50%{opacity:1}}
+
+/* Istanbul görünümü */
+body.backdrop-istanbul #storyScreen.story-screen{background:#0c0d14}
+body.backdrop-istanbul #storyScreen.story-screen:before{content:"";display:block;position:fixed;inset:0;z-index:0;pointer-events:none;opacity:1;animation:none;background:linear-gradient(#04071638,#04071638),url('/assets/istanbul-night.svg') center bottom/cover no-repeat}
+body.backdrop-istanbul .story-stage-backdrop,body.backdrop-istanbul .story-sky{display:none!important}
+body.backdrop-istanbul .story-hud{top:34px;margin-top:22px;overflow:visible;border:1.5px solid var(--ist-gold);border-radius:12px 12px 16px 16px;background:var(--ist-box);box-shadow:0 14px 32px #000a,inset 0 1px #fff3d624}
+body.backdrop-istanbul .story-hud:before{content:"";position:absolute;left:50%;bottom:calc(100% - 1.5px);width:120px;height:34px;transform:translateX(-50%);background:var(--ist-crown) center bottom/contain no-repeat;pointer-events:none}
+body.backdrop-istanbul .story-hud-logo{display:none}
+body.backdrop-istanbul .story-hud-plain{display:inline;font:800 clamp(18px,2.4vw,22px)/1 Manrope,sans-serif;letter-spacing:.2px;background:linear-gradient(180deg,#fff8e6,#e7c27d);-webkit-background-clip:text;background-clip:text;color:transparent}
+body.backdrop-istanbul .story-hud-title small{color:#cbbba0}
+body.backdrop-istanbul .story-back,body.backdrop-istanbul .story-hud-stats{border:1px solid #e8c68636;border-radius:999px;background:#ffffff0d;color:#f5ede0;box-shadow:none}
+body.backdrop-istanbul .story-back:hover,body.backdrop-istanbul .story-hud-stats:hover{border-color:#e8c68699;box-shadow:none}
+body.backdrop-istanbul .story-back svg{stroke:#eac682}
+body.backdrop-istanbul .story-hud-stats span{color:#e7dfd0}
+body.backdrop-istanbul .story-hud-stats i{background:#ffffff26}
+body.backdrop-istanbul .story-hud-stats strong{color:#f0c97d}
+body.backdrop-istanbul .story-hud-bar{left:22px;right:22px;height:2.5px;background:#ffffff14}
+body.backdrop-istanbul .story-hud-bar i{background:linear-gradient(90deg,#c98943,#f0ca80,#fff1c9);box-shadow:none}
+body.backdrop-istanbul .story-road-aura{display:none}
+body.backdrop-istanbul .story-road-shadow{stroke:#04050bcc;stroke-width:34}
+body.backdrop-istanbul .story-road-curb{stroke:#d8b5784d;stroke-width:26;opacity:1}
+body.backdrop-istanbul .story-road-base{stroke:#1b1f33;stroke-width:20}
+body.backdrop-istanbul .story-road-dash{stroke:#e8d3a736;stroke-width:2;stroke-dasharray:4 12}
+body.backdrop-istanbul .story-road-lit-glow{stroke:#e7b664;stroke-width:16;opacity:.22}
+body.backdrop-istanbul .story-road-lit{stroke:url(#storyRoadLit);stroke-width:6.5}
+body.backdrop-istanbul .story-stage:before{display:none}
+body.backdrop-istanbul .story-world{width:min(100%,404px);margin:52px 0 14px;padding:18px 24px 16px;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center;border:1.5px solid var(--ist-gold);border-radius:12px 12px 14px 14px;background:var(--ist-box);box-shadow:0 18px 42px #000b,inset 0 1px #fff3d61f}
+body.backdrop-istanbul .story-world:first-of-type{margin-top:40px}
+body.backdrop-istanbul .story-world:before{content:"";position:absolute;left:50%;bottom:calc(100% - 1.5px);width:132px;height:37px;transform:translateX(-50%);background:var(--ist-crown) center bottom/contain no-repeat;pointer-events:none}
+body.backdrop-istanbul .story-world-crest{display:none}
+body.backdrop-istanbul .story-world-copy{align-items:center;text-align:center;gap:3px}
+body.backdrop-istanbul .story-world-kicker{color:#e6c27e;letter-spacing:1.6px;font-size:9px}
+body.backdrop-istanbul .story-world h2{color:#fbf2df;font-size:clamp(19px,2.5vw,23px)}
+body.backdrop-istanbul .story-world p{color:#c9bfae;font-size:11.5px;max-width:320px}
+body.backdrop-istanbul .story-world-star{margin-top:3px;border-color:#e6c27e59;background:#e6c27e17;color:#f5d593}
+body.backdrop-istanbul .story-landmark{width:clamp(146px,31%,224px);min-height:0;padding:12px 12px 12px;flex-direction:column;align-items:center;gap:6px;text-align:center;border:1.5px solid var(--ist-gold);border-radius:12px 12px 14px 14px;background:var(--ist-box);box-shadow:0 14px 30px #000a,inset 0 1px #fff3d61f}
+body.backdrop-istanbul .story-landmark:before{content:"";position:absolute;left:50%;bottom:calc(100% - 1.5px);width:96px;height:27px;transform:translateX(-50%);background:var(--ist-crown) center bottom/contain no-repeat;pointer-events:none}
+body.backdrop-istanbul .story-landmark.right{right:1%}
+body.backdrop-istanbul .story-landmark.left{left:1%}
+body.backdrop-istanbul .story-landmark-orb{position:relative;left:auto;top:auto;transform:none;width:58px;height:58px;border-radius:50%;border:1.5px solid #e7c37f80;background:radial-gradient(circle at 35% 25%,#282e4af2,#121524f5);box-shadow:0 10px 24px #000a,inset 0 1px #fff1cf33;color:#f0ca82}
+body.backdrop-istanbul .story-landmark-art{color:#f0ca82;filter:none}
+body.backdrop-istanbul .story-landmark-orb b{right:auto;bottom:-7px;border-color:#e7c37f8c;background:#171a2d;color:#f3d493}
+body.backdrop-istanbul .story-landmark-body{align-items:center;text-align:center;gap:3px}
+body.backdrop-istanbul .story-landmark-pill{padding:2px 9px;border:1px solid #e7c37f45;border-radius:999px;background:#141728d9;color:#e8c582;font-size:8.5px;letter-spacing:1.2px}
+body.backdrop-istanbul .story-landmark-body strong{color:#f7efe0;font-size:clamp(14px,1.8vw,17px);text-shadow:0 2px 10px #000c}
+body.backdrop-istanbul .story-landmark-body em{color:#c8bfae;max-width:204px}
+body.backdrop-istanbul .story-node-ring{background:none;box-shadow:none}
+body.backdrop-istanbul .story-node-circle{border:2px solid #dfb87059;background:radial-gradient(circle at 32% 24%,#343b57,#191d30 76%);color:#e8dfd0;box-shadow:0 6px 0 #0e101c,0 14px 24px #0009,inset 0 2px #ffffff24}
+body.backdrop-istanbul .story-node-circle:before{display:none}
+body.backdrop-istanbul .story-node-circle b{text-shadow:none}
+body.backdrop-istanbul .story-node-lock{border-color:#dfb87066;background:#181b2e}
+body.backdrop-istanbul .story-lock-svg{stroke:#e8d5b0}
+body.backdrop-istanbul .story-node.open .story-node-circle{border-color:#f0cf8e;background:radial-gradient(circle at 32% 24%,#434b6e,#20263f 76%);box-shadow:0 6px 0 #0e101c,0 0 18px #e8be7440}
+body.backdrop-istanbul .story-node.done .story-node-circle{border-color:#fff2cc;background:radial-gradient(circle at 32% 24%,#fff0c7,#dfaa57 56%,#9e652b);color:#261608;box-shadow:0 6px 0 #5e3816,0 14px 26px #0008,0 0 20px #e7b66452,inset 0 2px #fff}
+body.backdrop-istanbul .story-node.done .story-node-circle b{text-shadow:none}
+body.backdrop-istanbul .story-node.current .story-node-ring{background:none;box-shadow:none}
+body.backdrop-istanbul .story-node.current .story-node-ring:before{border-color:#ffe4a8cc}
+body.backdrop-istanbul .story-node.current .story-node-circle{border:2px solid #fff7de;background:radial-gradient(circle at 32% 22%,#fff7de,#f2c16b 54%,#b86b35);color:#261608;box-shadow:0 6px 0 #693b18,0 0 30px #f2be688c,inset 0 2px #fff}
+body.backdrop-istanbul .story-node.current .story-node-circle b{color:#261608;text-shadow:none}
+body.backdrop-istanbul .story-node-caption{border:1px solid #dfb87040;background:#141728eb;box-shadow:0 6px 14px #0008}
+body.backdrop-istanbul .story-node-caption strong{color:#f4ede0}
+body.backdrop-istanbul .story-here{border:1px solid #fff3cf;background:linear-gradient(180deg,#fff8de,#eaba61);color:#2a1909;box-shadow:0 6px 16px #0008,0 0 16px #eaba6180}
+body.backdrop-istanbul .story-here:after{background:#eaba61}
+body.backdrop-istanbul .story-finale{width:min(100%,390px);margin:56px 0 0;padding:14px 18px;border:1.5px solid var(--ist-gold);border-radius:12px 12px 14px 14px;background:var(--ist-box);box-shadow:0 16px 34px #000a,inset 0 1px #fff1cf24}
+body.backdrop-istanbul .story-finale:before{content:"";position:absolute;left:50%;bottom:calc(100% - 1.5px);width:120px;height:34px;transform:translateX(-50%);background:var(--ist-crown) center bottom/contain no-repeat;pointer-events:none}
+body.backdrop-istanbul .story-finale-emblem{position:relative;left:auto;top:auto;transform:none;width:44px;height:44px;padding:9px;border-radius:50%;border:1px solid #e7c37f73;background:#e8be741a;box-shadow:none;color:#f0ca82}
+body.backdrop-istanbul .story-finale-kicker{color:#e6c27e}
+body.backdrop-istanbul .story-finale strong{color:#fbf2df}
+body.backdrop-istanbul .story-finale-copy small{color:#c2b8a6}
+body.backdrop-istanbul .story-finale-tags span{border-color:#e7c37f40;background:#ffffff0a;color:#efe5d2}
+body.backdrop-istanbul .story-sheet-card{border:1px solid #e6c28055;background:radial-gradient(ellipse at 50% 0%,#e8be741f,transparent 55%),linear-gradient(165deg,#1d2033fa,#111320fa);box-shadow:0 30px 80px #000c,inset 0 1px #fff3da26}
+body.backdrop-istanbul .story-sheet-emblem{border-radius:50%;border:1px solid #e6c28052;background:#e8be7417;box-shadow:none;color:#ecc67e}
+body.backdrop-istanbul .story-sheet-card>small{color:#d6b06a}
+body.backdrop-istanbul .story-sheet-card h2{color:#f7eee0}
+body.backdrop-istanbul .story-sheet-meta>span{border-color:#ffffff1c;background:#ffffff08;color:#d8d2c5}
+body.backdrop-istanbul .story-goals li{border-color:#ffffff14;background:#ffffff06}
+body.backdrop-istanbul .story-goals li>span{background:#ffffff12;color:#b8b2a6}
+body.backdrop-istanbul .story-goals li.done{border-color:#e8be7455;background:#e8be7412}
+body.backdrop-istanbul .story-goals li.done>span{background:#e8be74;color:#261808}
+body.backdrop-istanbul .story-launch{border:1px solid #ffeabcaa;background:linear-gradient(100deg,#f3cd82,#d79a49);color:#261607;text-shadow:none;box-shadow:0 10px 26px #d79a493d,inset 0 1px #fff8}
+@media(max-width:560px){
+  body.backdrop-istanbul .story-road-shadow{stroke-width:25}
+  body.backdrop-istanbul .story-road-curb{stroke-width:20}
+  body.backdrop-istanbul .story-road-base{stroke-width:15}
+  body.backdrop-istanbul .story-landmark{width:124px;padding:10px 8px}
+  body.backdrop-istanbul .story-landmark:before{width:76px;height:22px}
+  body.backdrop-istanbul .story-landmark.left{left:1%}
+  body.backdrop-istanbul .story-landmark-orb{width:46px;height:46px}
+  body.backdrop-istanbul .story-world{width:100%;margin-left:0;padding:16px 16px 13px}
+  body.backdrop-istanbul .story-finale{width:100%;margin-left:0;padding:12px 14px}
+}
+
+@keyframes istStoryOrbit{to{transform:rotate(360deg)}}
+@keyframes istSheetFade{from{opacity:0}to{opacity:1}}
+@keyframes istSheetRise{from{opacity:0;transform:translateY(22px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}

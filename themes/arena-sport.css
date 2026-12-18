@@ -1,0 +1,197 @@
+/* Yarışma Arenası — SPOR (themes/arena-sport.css)
+   Gece stadyumu sahası + çift katmanlı camgöbeği/zümrüt LED skor panosu soru kartı ve saha şeritli cevap barları.
+   Yalnızca Spor yarışması ve sonuç ekranında uygulanır; diğer kategori ve temaları etkilemez. */
+body.theme-sport:has(#resultScreen:not(.hidden)){
+  background-color:#061420;
+  background-image:linear-gradient(180deg,rgba(5,16,28,.46) 0%,rgba(6,22,30,.62) 52%,rgba(4,14,20,.82) 100%),url('/assets/sport-arena.jpg');
+  background-position:center center;background-size:cover;background-attachment:fixed
+}
+body.theme-sport.in-game{
+  --accent:#48f7b8;--panel:rgba(6,20,32,.78);
+  background-color:#061420;
+  background-image:linear-gradient(90deg,rgba(4,14,24,.18),rgba(6,20,30,.28) 45%,rgba(4,14,24,.18)),linear-gradient(180deg,rgba(4,14,24,.24),rgba(6,20,28,.1) 48%,rgba(4,16,18,.42)),url('/assets/sport-arena.jpg');
+  background-position:center center;background-size:cover;background-attachment:fixed
+}
+body.theme-sport.in-game:before{
+  opacity:.16;
+  background-image:radial-gradient(circle,#b8fff0 0 1px,transparent 2px),radial-gradient(circle,#7ce8ff 0 1px,transparent 2px);
+  background-size:158px 158px,224px 224px;background-position:18px 22px,92px 80px;
+  animation:sportArenaMotes 48s linear infinite
+}
+body.theme-sport.in-game:after{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:1;
+  background:radial-gradient(ellipse at 50% 82%,#35f2b31a,transparent 46%),radial-gradient(ellipse at 50% 6%,#5ce4ff1c,transparent 42%);
+  box-shadow:inset 0 0 90px #030c1480
+}
+
+body.theme-sport.in-game .game-screen{width:min(100%,1580px);max-width:none;min-height:100svh;padding:24px clamp(20px,4vw,72px) 38px;display:flex;flex-direction:column;justify-content:center}
+body.theme-sport.in-game .game-top{position:relative;width:min(100%,1340px);min-height:54px;margin:0 auto 30px;padding:0;display:grid;grid-template-columns:1fr auto 1fr;gap:14px;border:0;border-radius:0;background:transparent;box-shadow:none;backdrop-filter:none}
+body.theme-sport.in-game .game-top:before{content:"";position:absolute;left:50%;bottom:-14px;width:min(100%,480px);height:1.5px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,#36dcff99 20%,#57f7b6 50%,#36dcff99 80%,transparent);opacity:.78}
+body.theme-sport.in-game .back-button{justify-self:start;width:max-content;white-space:nowrap;flex:none;display:inline-flex;align-items:center;gap:8px;min-height:38px;padding:0 16px;border:1px solid #47ebcf54;border-radius:12px;background:linear-gradient(120deg,#082030cc,#071724a6);backdrop-filter:blur(10px);color:#dcfff4;font-size:12px;font-weight:700;box-shadow:0 6px 18px #0006,inset 0 1px #fff2;transition:.2s}
+body.theme-sport.in-game .back-button:hover{transform:translateX(-2px);border-color:#7affdf;box-shadow:0 0 20px #3af0c438}
+body.theme-sport.in-game .game-category{position:relative;justify-self:center;display:flex;align-items:center;gap:10px;max-width:min(56vw,620px);padding:9px 22px;border:1px solid #4bf2c866;border-radius:12px;background:linear-gradient(100deg,#082538db,#0b3034db 52%,#082334db);backdrop-filter:blur(10px);color:#c2ffec;font-size:10px;font-weight:800;letter-spacing:1.4px;text-align:center;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:0 8px 24px #0007,0 0 22px #36e8c426,inset 0 1px #fff3;text-shadow:0 0 16px #35f2c155}
+body.theme-sport.in-game .game-category:before{content:"🏆";flex:none;font-size:12px;filter:drop-shadow(0 0 8px #4cf7c2aa)}
+body.theme-sport.in-game .game-top-right{justify-self:end;display:flex;align-items:center;gap:10px}
+body.theme-sport.in-game .live-tag{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border:1px solid #4ef5c24a;border-radius:12px;background:#072822ad;backdrop-filter:blur(8px);color:#b8ffe4;font-size:9px;font-weight:800;letter-spacing:1.15px;white-space:nowrap}
+body.theme-sport.in-game .live-tag i{background:#4ef7b2;box-shadow:0 0 11px #4ef7b2}
+body.theme-sport.in-game .game-top .icon-button{width:38px;height:38px;border-radius:12px;border-color:#4ef2cd66;background:linear-gradient(145deg,#10384a,#081e2c);color:#8fffe4;box-shadow:0 4px 15px #0006,0 0 15px #38eec229}
+
+/* 29 Harf stadyum saha halkası */
+body.theme-sport.in-game .game-layout{width:min(100%,1340px);max-width:none;grid-template-columns:minmax(280px,.76fr) minmax(0,1.55fr);gap:clamp(34px,6vw,104px);margin:auto;align-items:center}
+body.theme-sport.in-game .ring-wrap{width:min(33vw,430px);filter:drop-shadow(0 0 30px #32ebb940)}
+body.theme-sport.in-game .progress-ring{filter:drop-shadow(0 0 6px #48f7b880)}
+body.theme-sport.in-game .ring-track{stroke:#9effe629;stroke-width:2.5}
+body.theme-sport.in-game .ring-progress{stroke:#48f7b8;stroke-width:3.6;filter:drop-shadow(0 0 9px #35ebb6)}
+body.theme-sport.in-game .ring-wrap:before{content:"";position:absolute;inset:9%;border:1.2px solid #4af2cc66;border-radius:50%;box-shadow:0 0 0 8px #38dcff14,0 0 34px #36ebb92e,inset 0 0 30px #48f7b81f;animation:sportRingHalo 4s ease-in-out infinite;pointer-events:none}
+body.theme-sport.in-game .ring-letter{width:clamp(24px,2vw,31px);height:clamp(24px,2vw,31px);background:linear-gradient(145deg,#0f3547eb,#071b28f2);border:1px solid #4debc86e;color:#d8fff4;box-shadow:0 3px 9px #0009;font-size:11px}
+body.theme-sport.in-game .ring-letter.done{background:linear-gradient(145deg,#52f7be,#159c74);border-color:#c2ffec;color:#042419;box-shadow:0 0 14px #45f2be80}
+body.theme-sport.in-game .ring-letter.current{width:38px;height:38px;color:#042419;background:radial-gradient(circle at 35% 25%,#ebfff7,#4ef7be 58%,#119e7a);border:1.5px solid #dcfff4;box-shadow:0 0 0 5px #48f7b833,0 0 28px #48f7b8e6;font-size:15px;animation:sportCurrent 1.9s ease-in-out infinite}
+body.theme-sport.in-game .ring-center{inset:19%;border:1.2px solid #4ef2cd59;border-radius:50%;background:radial-gradient(circle at 50% 34%,#145c5254,#061824db 74%);backdrop-filter:blur(8px);box-shadow:inset 0 0 32px #48f7b824,0 0 34px #0008}
+body.theme-sport.in-game .ring-kicker{color:#9cead6;font-size:9px;letter-spacing:2px}
+body.theme-sport.in-game .ring-center strong{color:#c4ffee;font-size:clamp(76px,8vw,112px);text-shadow:0 2px 0 #0b5947,0 0 30px #38f2be9e}
+body.theme-sport.in-game .ring-index{color:#eafff9;font-size:14px}
+body.theme-sport.in-game .live-score{margin-top:26px;padding:14px 26px;border:1px solid #49f0ca63;border-radius:14px;background:linear-gradient(145deg,#082233d9,#0a2b2cd9);backdrop-filter:blur(10px);box-shadow:0 12px 30px #0007,0 0 22px #36ebb924,inset 0 1px #fff3;min-width:164px}
+body.theme-sport.in-game .live-score>span{color:#9ee8d5;letter-spacing:1.6px}
+body.theme-sport.in-game .live-score strong{color:#7effd8;font-size:24px}
+
+/* Sahaya Özel Soru & Cevap Tasarımı — Stadyum Yayın Skor Panosu & LED Şerit Cevap Barları */
+body.theme-sport.in-game .question-column{width:100%;position:relative}
+body.theme-sport.in-game .question-meta{align-items:center;color:#9effe2;letter-spacing:2px;margin:0 0 13px;font-size:10px}
+body.theme-sport.in-game .question-meta span:first-child{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid #48f2ca52;border-radius:10px;background:linear-gradient(100deg,#082436cc,#0a2f30cc);backdrop-filter:blur(8px);box-shadow:0 4px 14px #0005}
+body.theme-sport.in-game .question-meta span:first-child:before{content:"";width:7px;height:7px;border-radius:50%;background:#48f7b8;box-shadow:0 0 10px #48f7b8}
+body.theme-sport.in-game .question-meta span:last-child{padding:6px 14px;border:1px solid #4ad8ff4a;border-radius:10px;background:#071d2ecc;backdrop-filter:blur(8px);color:#b8f0ff;box-shadow:0 4px 14px #0005}
+
+body.theme-sport.in-game .timer-row{margin:0 0 16px;gap:15px}
+body.theme-sport.in-game .timer-track{height:7px;border-radius:999px;background:#061724c2;border:1px solid #4bf0ca3d;box-shadow:inset 0 1px 4px #0009}
+body.theme-sport.in-game .timer-track>div{background:linear-gradient(90deg,#32d6ff 0%,#48f7b8 58%,#a8ff78 100%);box-shadow:0 0 14px #48f7b8ad;border-radius:999px}
+body.theme-sport.in-game .timer-row>span{color:#b8ffea;font:800 14px Manrope,sans-serif;text-shadow:0 0 12px #48f7b866}
+
+body.theme-sport.in-game .question-card{
+  position:relative;isolation:isolate;overflow:hidden;min-height:376px;
+  padding:clamp(28px,3vw,44px);
+  border:1.5px solid #45ecc69e;border-radius:22px;
+  background:
+    radial-gradient(ellipse 70% 40% at 50% 0%,#36dcff21,transparent 70%),
+    radial-gradient(ellipse 65% 45% at 50% 100%,#3cf5a81c,transparent 72%),
+    linear-gradient(155deg,rgba(7,25,38,.8) 0%,rgba(5,18,28,.84) 55%,rgba(8,29,28,.82) 100%);
+  backdrop-filter:blur(14px) saturate(135%);
+  color:#effffa;
+  box-shadow:0 26px 70px #020a12b8,0 0 0 1px #b8fff01f inset,0 0 42px #36e8c021
+}
+/* Stadyumun çift katmanlı camgöbeği + zümrüt LED şeritleri ve saha çizgisi köşeleri */
+body.theme-sport.in-game .question-card:before{
+  content:"";position:absolute;z-index:-1;inset:9px;
+  border:1px solid #54f2ce33;border-radius:15px;
+  background:
+    linear-gradient(90deg,transparent 6%,#3ae0ff 50%,transparent 94%) top/84% 2px no-repeat,
+    linear-gradient(90deg,transparent 12%,#4bf7a2 50%,transparent 88%) bottom/74% 2px no-repeat;
+  pointer-events:none
+}
+body.theme-sport.in-game .question-card:after{
+  content:"";position:absolute;z-index:-1;right:-54px;bottom:-54px;width:220px;height:220px;border-radius:50%;
+  border:1.5px solid #4cf7c21f;
+  box-shadow:inset 0 0 0 28px #38dcff08,0 0 0 24px #4cf7c20a;
+  pointer-events:none
+}
+body.theme-sport.in-game .question-label{
+  display:inline-flex;align-items:center;gap:8px;padding:5px 13px;
+  border:1px solid #49f2c852;border-radius:8px;
+  background:linear-gradient(90deg,#36dcff21,#48f7b81a);
+  color:#a8ffea;font-size:9.5px;font-weight:800;letter-spacing:2px
+}
+body.theme-sport.in-game .question-label span:first-child{margin:0;width:6px;height:6px;background:#48f7b8;box-shadow:0 0 10px #48f7b8}
+body.theme-sport.in-game .question-card h2{
+  max-width:960px;margin:22px 0 30px;
+  color:#f4fffc;font:700 clamp(23px,2.7vw,36px)/1.3 Manrope,sans-serif;
+  letter-spacing:-.8px;text-shadow:0 4px 22px #000b
+}
+
+/* Stadyum LED skor şeridi cevap butonları */
+body.theme-sport.in-game .answers{gap:13px}
+body.theme-sport.in-game .answer-button{
+  position:relative;overflow:hidden;min-height:62px;gap:14px;padding:12px 18px 12px 15px;
+  border:1.2px solid #45e6c266;border-radius:14px;
+  background:linear-gradient(120deg,rgba(10,36,50,.86) 0%,rgba(6,22,33,.9) 62%,rgba(9,34,32,.88) 100%);
+  color:#edfff9;font:600 14px/1.3 "DM Sans",sans-serif;
+  box-shadow:0 10px 24px #0209128c,inset 0 1px #b8fff026,inset 4px 0 0 #3ae0ff;
+  transition:transform .2s,border-color .2s,box-shadow .2s,background .2s
+}
+body.theme-sport.in-game .answer-button:hover:not(:disabled){
+  transform:translateY(-2px);
+  border-color:#82ffe0;
+  background:linear-gradient(120deg,rgba(15,54,70,.92) 0%,rgba(9,33,46,.94) 58%,rgba(14,54,44,.92) 100%);
+  box-shadow:0 14px 28px #0009,0 0 22px #42f5c038,inset 0 1px #dcfff642,inset 4px 0 0 #4ef7a6
+}
+body.theme-sport.in-game .answer-key{
+  width:32px;height:32px;border:1.2px solid #a8ffea99;border-radius:9px;
+  background:linear-gradient(155deg,#38e2ff 0%,#24d9a6 58%,#0e7d63 100%);
+  color:#032219;font:800 12px/1 Manrope,sans-serif;
+  box-shadow:0 0 14px #3eeec245,inset 0 1px #fff9
+}
+body.theme-sport.in-game .answer-button.correct{
+  border-color:#78ffba;
+  background:linear-gradient(110deg,rgba(14,78,54,.93),rgba(9,48,34,.95));
+  box-shadow:0 0 26px #45f09e5e,inset 4px 0 0 #78ffba
+}
+body.theme-sport.in-game .answer-button.correct .answer-key{background:linear-gradient(155deg,#dcffef,#46e89a 60%,#13784a);border-color:#d4ffea;color:#042415}
+body.theme-sport.in-game .answer-button.wrong{
+  border-color:#f07e72;
+  background:linear-gradient(110deg,rgba(88,30,34,.92),rgba(48,17,22,.94));
+  box-shadow:0 0 24px #e85f5255,inset 4px 0 0 #ff8d82
+}
+body.theme-sport.in-game .answer-button.wrong .answer-key{background:linear-gradient(155deg,#ffd8d4,#df6258 60%,#872722);border-color:#ffc2bc;color:#2b0907}
+
+body.theme-sport.in-game .question-actions{padding:15px 6px 0}
+body.theme-sport.in-game .skip-button{padding:7px 14px;border:1px solid #48f2ca42;border-radius:10px;background:#071d2bb3;backdrop-filter:blur(8px);color:#a8ffea;font-size:12px;font-weight:700}
+body.theme-sport.in-game .skip-button:hover{border-color:#7effdf;background:#0d2f40cc}
+body.theme-sport.in-game .keyboard-tip{color:#c4ebe1;font-size:9px}
+body.theme-sport.in-game kbd{color:#dcfff4;border-color:#56ebc859;background:#081f2dd9;border-radius:5px;padding:4px 6px}
+body.theme-sport.in-game .answer-feedback{margin-top:14px;padding:9px 14px;border-radius:10px;background:#061a26bd;border:1px solid #48f2ca3d;color:#a8ffea;font-size:12px}
+
+@keyframes sportArenaMotes{to{background-position:176px 180px,-132px 304px}}
+@keyframes sportRingHalo{0%,100%{box-shadow:0 0 0 8px #38dcff14,0 0 24px #36ebb920,inset 0 0 22px #48f7b814}50%{box-shadow:0 0 0 12px #38dcff24,0 0 40px #36ebb94d,inset 0 0 34px #48f7b829}}
+@keyframes sportCurrent{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.12)}}
+
+@media(max-width:900px){
+  body.theme-sport.in-game .game-screen{padding:14px 18px 28px}
+  body.theme-sport.in-game .game-top{margin-bottom:18px;min-height:54px;padding:0 14px}
+  body.theme-sport.in-game .game-layout{grid-template-columns:1fr;gap:15px;max-width:720px}
+  body.theme-sport.in-game .ring-panel{display:grid;grid-template-columns:minmax(170px,250px) 1fr;gap:16px;align-items:center}
+  body.theme-sport.in-game .ring-wrap{width:min(34vw,240px)}
+  body.theme-sport.in-game .live-score{position:static;margin:0;justify-self:start}
+  body.theme-sport.in-game .question-card{min-height:0}
+}
+@media(max-width:700px){body.theme-sport:has(#resultScreen:not(.hidden)){background-attachment:scroll}}
+@media(max-width:560px){
+  body.theme-sport.in-game{background-position:center;background-size:cover;background-attachment:scroll}
+  body.theme-sport.in-game .game-screen{padding:10px 12px calc(18px + env(safe-area-inset-bottom));min-height:100svh;justify-content:flex-start}
+  body.theme-sport.in-game .game-top{min-height:48px;margin-bottom:23px;padding:0;gap:6px}
+  body.theme-sport.in-game .game-top:before{bottom:-10px}
+  body.theme-sport.in-game .back-button{min-height:34px;padding:0 10px;font-size:9px;gap:4px}
+  body.theme-sport.in-game .game-category{max-width:48vw;padding:8px 10px;font-size:7px;letter-spacing:.45px;gap:5px}
+  body.theme-sport.in-game .game-category:before{font-size:9px}
+  body.theme-sport.in-game .game-top-right{gap:5px}
+  body.theme-sport.in-game .live-tag{gap:4px;padding:7px 6px;font-size:6px;letter-spacing:.35px}
+  body.theme-sport.in-game .game-top .icon-button{width:34px;height:34px;font-size:15px}
+  body.theme-sport.in-game .ring-panel{grid-template-columns:minmax(128px,39vw) 1fr;gap:10px}
+  body.theme-sport.in-game .ring-wrap{width:min(39vw,185px)}
+  body.theme-sport.in-game .ring-letter{width:21px;height:21px;font-size:8px}
+  body.theme-sport.in-game .ring-letter.current{width:29px;height:29px;font-size:12px}
+  body.theme-sport.in-game .ring-center strong{font-size:63px}
+  body.theme-sport.in-game .ring-kicker{font-size:6px;letter-spacing:1px}
+  body.theme-sport.in-game .ring-index{font-size:10px;margin-top:4px}
+  body.theme-sport.in-game .live-score{min-width:0;padding:11px 16px}
+  body.theme-sport.in-game .live-score strong{font-size:20px}
+  body.theme-sport.in-game .question-meta{font-size:8px;margin-bottom:10px}
+  body.theme-sport.in-game .timer-row{margin-bottom:11px}
+  body.theme-sport.in-game .question-card{padding:22px 18px 18px;border-radius:18px}
+  body.theme-sport.in-game .question-card:before{inset:6px;border-radius:12px}
+  body.theme-sport.in-game .question-card h2{font-size:clamp(20px,5.6vw,27px);margin:16px 0 20px}
+  body.theme-sport.in-game .answers{grid-template-columns:1fr;gap:8px}
+  body.theme-sport.in-game .answer-button{min-height:48px;padding:9px 12px;font-size:12px;border-radius:12px}
+  body.theme-sport.in-game .answer-key{width:26px;height:26px;font-size:11px}
+  body.theme-sport.in-game .question-actions{padding-top:9px}
+  body.theme-sport.in-game .keyboard-tip{font-size:7px}
+  body.theme-sport.in-game .question-actions kbd{padding:2px 4px}
+}
+@media(prefers-reduced-motion:reduce){body.theme-sport.in-game:before,body.theme-sport.in-game .ring-wrap:before,body.theme-sport.in-game .ring-letter.current{animation:none!important}}

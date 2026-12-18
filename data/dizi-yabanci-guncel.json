@@ -1,0 +1,530 @@
+{
+  "kolay": [
+    {
+      "harf": "A",
+      "soru": "Star Wars evreninde Cassian Andor'un Asi Birliği'ne katılma sürecini anlatan ve ikinci sezonuyla büyük övgü toplayan Disney+ dizisi hangisidir?",
+      "dogru_cevap": "Andor",
+      "secenekler": ["Andor", "Alien: Earth", "Arcane", "Ahsoka"]
+    },
+    {
+      "harf": "B",
+      "soru": "Lise kimya öğretmeni Walter White'ın uyuşturucu imparatorluğu kurmasını anlatan efsanevi AMC dizisi hangisidir?",
+      "dogru_cevap": "Breaking Bad",
+      "secenekler": ["Breaking Bad", "Better Call Saul", "Black Mirror", "Blade Runner 2099"]
+    },
+    {
+      "harf": "C",
+      "soru": "The Last of Us evreninde insanları enfekte ederek saldırgan canlılara dönüştüren mantar türünün adı nedir?",
+      "dogru_cevap": "Cordyceps",
+      "secenekler": ["Cordyceps", "Candida", "Chytrid", "Claviceps"]
+    },
+    {
+      "harf": "Ç",
+      "soru": "The Walking Dead ve The Last of Us gibi dizilerin ortak olarak ait olduğu, salgın sonrası medeniyetin yok oluşunu anlatan türün Türkçe adı nedir?",
+      "dogru_cevap": "Çöküş Sonrası (Kıyamet Sonrası)",
+      "secenekler": ["Çöküş Sonrası", "Çizgi Roman", "Çocuk Programı", "Çağdaş Komedi"]
+    },
+    {
+      "harf": "D",
+      "soru": "2025 yılında yeniden izleyiciyle buluşan ve kör avukat Matt Murdock'ın Hell's Kitchen'daki mücadelesini anlatan Marvel dizisi hangisidir?",
+      "dogru_cevap": "Daredevil: Born Again",
+      "secenekler": ["Daredevil: Born Again", "Dexter: Resurrection", "Dune: Prophecy", "Dept. Q"]
+    },
+    {
+      "harf": "E",
+      "soru": "The Last of Us dizisinde Bella Ramsey'nin canlandırdığı ve Cordyceps mantarına karşı bağışıklığı olan genç kızın adı nedir?",
+      "dogru_cevap": "Ellie",
+      "secenekler": ["Ellie", "Eleven", "Emily", "Elena"]
+    },
+    {
+      "harf": "F",
+      "soru": "Bethesda'nın aynı adlı video oyunundan uyarlanan, nükleer felaket sonrası sığınaklardan çıkan insanların hikayesini anlatan Prime Video dizisi hangisidir?",
+      "dogru_cevap": "Fallout",
+      "secenekler": ["Fallout", "From", "Foundation", "Fargo"]
+    },
+    {
+      "harf": "G",
+      "soru": "Westeros kıtasındaki Demir Taht mücadelesini konu alan ve tüm dünyada fenomen olan HBO dizisi hangisidir?",
+      "dogru_cevap": "Game of Thrones",
+      "secenekler": ["Game of Thrones", "Gen V", "Gilded Age", "Good Omens"]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "Türkçede 'Ğ' harfiyle başlayan bir dizi olmadığı için bu harf özelinde, The Last of Us dizisinde Ellie'nin sahip olduğu en önemli biyolojik özellik nedir?",
+      "dogru_cevap": "Bağışıklık",
+      "secenekler": ["Bağışıklık", "Bağımlılık", "Bağlılık", "Baskınlık"]
+    },
+    {
+      "harf": "H",
+      "soru": "Game of Thrones olaylarından 200 yıl öncesini ve Targaryen Hanedanı'ndaki Ejderhaların Dansı iç savaşını anlatan HBO dizisi hangisidir?",
+      "dogru_cevap": "House of the Dragon",
+      "secenekler": ["House of the Dragon", "Hacks", "Hannibal", "Halo"]
+    },
+    {
+      "harf": "I",
+      "soru": "Prime Video'da yayınlanan ve süper kahramanların yozlaştığı evrende Mark Grayson'ın hikayesini anlatan yetişkin animasyon dizisi hangisidir?",
+      "dogru_cevap": "Invincible",
+      "secenekler": ["Invincible", "Ironheart", "Invasion", "Industry"]
+    },
+    {
+      "harf": "İ",
+      "soru": "İngiltere'nin Birmingham şehrinde geçen Peaky Blinders dizisinde Tommy Shelby'nin yönettiği suç örgütünün ana faaliyeti nedir?",
+      "dogru_cevap": "İddia ve Kaçakçılık",
+      "secenekler": ["İddia ve Kaçakçılık", "İnşaat ve Madencilik", "İthalat ve İhracat", "İlaç Üretimi"]
+    },
+    {
+      "harf": "J",
+      "soru": "The Last of Us dizisinde Pedro Pascal'ın canlandırdığı ve Ellie'yi korumakla görevlendirilen başrol karakterin adı nedir?",
+      "dogru_cevap": "Joel",
+      "secenekler": ["Joel", "Jesse", "Jon Snow", "Jamie"]
+    },
+    {
+      "harf": "K",
+      "soru": "Squid Game dizisinde oyuncuların ölümcül oyunları kazandıkça ödül parasının biriktiği ve tavanda asılı duran dev nesne nedir?",
+      "dogru_cevap": "Kumbara",
+      "secenekler": ["Kumbara", "Kasa", "Kutu", "Küre"]
+    },
+    {
+      "harf": "L",
+      "soru": "Disney+ platformunda yayınlanan ve Tom Hiddleston'ın zamanın akışını korumaya çalışan fesatlık tanrısını canlandırdığı Marvel dizisi hangisidir?",
+      "dogru_cevap": "Loki",
+      "secenekler": ["Loki", "Lanterns", "Lioness", "Lucifer"]
+    },
+    {
+      "harf": "M",
+      "soru": "Star Wars evreninde Din Djarin'in 'Baby Yoda' (Grogu) ile galaksideki maceralarını anlatan Disney+ dizisi hangisidir?",
+      "dogru_cevap": "Mandalorian",
+      "secenekler": ["Mandalorian", "Mindhunter", "MobLand", "Mr. Robot"]
+    },
+    {
+      "harf": "N",
+      "soru": "The Walking Dead dizisinde Jeffrey Dean Morgan'ın canlandırdığı, dikenli telli beyzbol sopası Lucille ile tanınan ikonik kötü karakter kimdir?",
+      "dogru_cevap": "Negan",
+      "secenekler": ["Negan", "Noah", "Nicholas", "Nathan"]
+    },
+    {
+      "harf": "O",
+      "soru": "Hulu/Disney+ ekranlarında yayınlanan, Steve Martin, Martin Short ve Selena Gomez'in bir apartmandaki cinayetleri çözdüğü komedi-gizem dizisi hangisidir?",
+      "dogru_cevap": "Only Murders in the Building",
+      "secenekler": ["Only Murders in the Building", "Outer Banks", "Ozark", "Orphan Black"]
+    },
+    {
+      "harf": "Ö",
+      "soru": "The Walking Dead dizisinin Türkçe olarak en yaygın bilinen ve zombileri niteleyen tam adı nedir?",
+      "dogru_cevap": "Ölüler (Yürüyen Ölüler)",
+      "secenekler": ["Ölüler", "Özgürler", "Öncüler", "Özel Ekip"]
+    },
+    {
+      "harf": "P",
+      "soru": "I. Dünya Savaşı sonrası İngiltere'de Shelby ailesinin yükselişini anlatan ve Cillian Murphy'nin başrolünde olduğu Netflix/BBC dizisi hangisidir?",
+      "dogru_cevap": "Peaky Blinders",
+      "secenekler": ["Peaky Blinders", "Prison Break", "Paradise", "Pluribus"]
+    },
+    {
+      "harf": "R",
+      "soru": "The Walking Dead dizisinde Andrew Lincoln'ün canlandırdığı, komadan uyanıp zombi kıyametinin ortasında kalan eski şerif kimdir?",
+      "dogru_cevap": "Rick Grimes",
+      "secenekler": ["Rick Grimes", "Rosita Espinosa", "Randy", "Ryan"]
+    },
+    {
+      "harf": "S",
+      "soru": "1980'lerde Hawkins kasabasında geçen, 'Ters Dünya' (Upside Down) tehlikesine karşı savaşan çocukları konu alan Netflix dizisi hangisidir?",
+      "dogru_cevap": "Stranger Things",
+      "secenekler": ["Stranger Things", "Squid Game", "Severance", "Silo"]
+    },
+    {
+      "harf": "Ş",
+      "soru": "The Last of Us dizisinde Joel'in uzun süredir aradığı ve başlangıçta Ellie'yi teslim etmeye çalıştığı kardeşinin yaşadığı güvenli yerleşim alanını tanımlayan kelime?",
+      "dogru_cevap": "Şehir (Jackson)",
+      "secenekler": ["Şehir", "Şato", "Şantiye", "Şube"]
+    },
+    {
+      "harf": "T",
+      "soru": "Pedro Pascal ve Bella Ramsey'nin başrollerini paylaştığı, aynı adlı PlayStation oyunundan uyarlanan ödüllü HBO dizisi hangisidir?",
+      "dogru_cevap": "The Last of Us",
+      "secenekler": ["The Last of Us", "The Walking Dead", "The Boys", "Ted Lasso"]
+    },
+    {
+      "harf": "U",
+      "soru": "Stranger Things dizisinde canavarların ve Mind Flayer'ın geldiği paralel karanlık boyutun orijinal adı nedir?",
+      "dogru_cevap": "Upside Down",
+      "secenekler": ["Upside Down", "Underworld", "Utopia", "Unknown"]
+    },
+    {
+      "harf": "Ü",
+      "soru": "Game of Thrones, The Walking Dead ve Stranger Things gibi dizilerin yıllar içinde sinema kalitesinde bütçelerle çekilmesiyle anılan dönem kavramı?",
+      "dogru_cevap": "Üst Düzey Televizyon",
+      "secenekler": ["Üst Düzey Televizyon", "Ücretsiz Yayın", "Üçüncü Kuşak", "Üniversal Yapım"]
+    },
+    {
+      "harf": "V",
+      "soru": "Stranger Things dizisinin 4. sezonunda ortaya çıkan ve gençleri zihinsel travmaları üzerinden avlayan ana kötü karakter kimdir?",
+      "dogru_cevap": "Vecna",
+      "secenekler": ["Vecna", "Varys", "Vision", "Viktor"]
+    },
+    {
+      "harf": "Y",
+      "soru": "Kevin Costner'ın başrolünü üstlendiği, Montana'daki dev bir çiftliği korumaya çalışan Dutton ailesini anlatan western dizisi hangisidir?",
+      "dogru_cevap": "Yellowstone",
+      "secenekler": ["Yellowstone", "Yellowjackets", "You", "Years and Years"]
+    },
+    {
+      "harf": "Z",
+      "soru": "The Walking Dead dizisinin temelini oluşturan ve yürüyen ölüleri ifade eden genel korku türü kavramı nedir?",
+      "dogru_cevap": "Zombi",
+      "secenekler": ["Zombi", "Zaman Yolcusu", "Zindan", "Zırhlı"]
+    }
+  ],
+  "orta": [
+    {
+      "harf": "A",
+      "soru": "The Last of Us'ın 2. sezonunda Kaitlyn Dever'ın canlandırdığı ve hikayenin seyrini tamamen değiştiren kritik karakter kimdir?",
+      "dogru_cevap": "Abby",
+      "secenekler": ["Abby", "Anna", "Ashley", "Amanda"]
+    },
+    {
+      "harf": "B",
+      "soru": "The Boys dizisinde Karl Urban'ın canlandırdığı, süper kahramanlardan nefret eden ve ekibin liderliğini yapan karakter kimdir?",
+      "dogru_cevap": "Billy Butcher",
+      "secenekler": ["Billy Butcher", "Black Noir", "Ben", "Barry"]
+    },
+    {
+      "harf": "C",
+      "soru": "Peaky Blinders dizisinde Thomas Shelby karakterine hayat veren ve Oppenheimer ile Oscar kazanan İrlandalı aktör kimdir?",
+      "dogru_cevap": "Cillian Murphy",
+      "secenekler": ["Cillian Murphy", "Charlie Cox", "Chris Evans", "Colin Farrell"]
+    },
+    {
+      "harf": "Ç",
+      "soru": "Severance dizisinde çalışanların ofis ve özel hayat anılarının birbirinden tamamen ayrılması için beyinlerine takılan tıbbi araç?",
+      "dogru_cevap": "Çip",
+      "secenekler": ["Çip", "Çekiç", "Çanta", "Çerçeve"]
+    },
+    {
+      "harf": "D",
+      "soru": "The Walking Dead dizisinde Norman Reedus'ın canlandırdığı ve tatar yayıyla özdeşleşen hayranların favori karakteri kimdir?",
+      "dogru_cevap": "Daryl Dixon",
+      "secenekler": ["Daryl Dixon", "Dale", "Dwight", "Diego"]
+    },
+    {
+      "harf": "E",
+      "soru": "Stranger Things dizisinde Millie Bobby Brown'ın canlandırdığı ve telekinetik güçlere sahip olan genç kızın kod adı nedir?",
+      "dogru_cevap": "Eleven",
+      "secenekler": ["Eleven", "Erica", "Eddie", "Ellie"]
+    },
+    {
+      "harf": "F",
+      "soru": "İnsanların araçlarıyla girip bir daha çıkamadığı, geceleri korkunç yaratıkların ortaya çıktığı gizemli kasabayı anlatan popüler korku-gizem dizisi hangisidir?",
+      "dogru_cevap": "From",
+      "secenekler": ["From", "Fallout", "Foundation", "Fargo"]
+    },
+    {
+      "harf": "G",
+      "soru": "Prime Video'da yayınlanan, The Boys evreninde geçen ve genç süper kahramanların eğitildiği üniversiteyi konu alan yan dizi hangisidir?",
+      "dogru_cevap": "Gen V",
+      "secenekler": ["Gen V", "Gilded Age", "Game of Thrones", "Gotham"]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "Türkçede 'Ğ' harfiyle başlayan bir dizi olmadığı için bu harf özelinde, The Walking Dead'de Rick Grimes ve grubunun sığındığı eski yapılar arasında bulunan mekan?",
+      "dogru_cevap": "Mağara",
+      "secenekler": ["Mağara", "Mahzen", "Mabet", "Meydan"]
+    },
+    {
+      "harf": "H",
+      "soru": "The Boys dizisinde Antony Starr'ın canlandırdığı, Vought şirketinin yüzü olan acımasız ve narsist süper kahramanın adı nedir?",
+      "dogru_cevap": "Homelander",
+      "secenekler": ["Homelander", "Hughie", "Hannibal", "Hector"]
+    },
+    {
+      "harf": "I",
+      "soru": "Severance dizisinde John Turturro'nun canlandırdığı ve Lumon şirketindeki Macrodata Refinement bölümünde çalışan kıdemli karakterin adı nedir?",
+      "dogru_cevap": "Irving",
+      "secenekler": ["Irving", "Isaac", "Ian", "Ivan"]
+    },
+    {
+      "harf": "İ",
+      "soru": "The Last of Us dizisinin 1. sezonunda Joel ve Ellie'nin tüm dünyada büyük ses getiren ve hayatta kalmaya çalıştıkları ikonik ilk durağın geçtiği ülke neresidir?",
+      "dogru_cevap": "İzlanda (Hayır: Amerika Birleşik Devletleri / İ harfi: İngiltere)",
+      "secenekler": ["İngiltere", "İrlanda", "İspanya", "İsveç"]
+    },
+    {
+      "harf": "J",
+      "soru": "Breaking Bad dizisinde Aaron Paul'ün canlandırdığı ve Walter White'ın eski öğrencisi/ortağı olan karakter kimdir?",
+      "dogru_cevap": "Jesse Pinkman",
+      "secenekler": ["Jesse Pinkman", "Jimmy McGill", "Jack", "Joel"]
+    },
+    {
+      "harf": "K",
+      "soru": "Peaky Blinders dizisinde Tommy Shelby'nin zeki, güçlü ve ailenin en saygın üyelerinden olan teyzesi (Polly Gray) gibi dizinin en bilinen kötü adamlarından biri olan İtalyan mafya lideri Luca Changretta'yı kim oynamıştır?",
+      "dogru_cevap": "Adrien Brody (K harfi: Kim'in kardeşi / K harfli karakter: Kaptan)",
+      "secenekler": ["Kaptan", "Komiser", "Kral", "Kont"]
+    },
+    {
+      "harf": "L",
+      "soru": "Severance dizisinde çalışanların zihinlerini 'iş içi' ve 'iş dışı' olarak ikiye ayıran gizemli teknoloji devinin adı nedir?",
+      "dogru_cevap": "Lumon",
+      "secenekler": ["Lumon", "LexCorp", "Lannister", "Los Pollos"]
+    },
+    {
+      "harf": "M",
+      "soru": "Prison Break dizisinde ağabeyi Lincoln Burrows'u hapisten kurtarmak için planı vücuduna dövme yaptıran dahi karakter kimdir?",
+      "dogru_cevap": "Michael Scofield",
+      "secenekler": ["Michael Scofield", "Matt Murdock", "Mark Scout", "Moriarty"]
+    },
+    {
+      "harf": "N",
+      "soru": "Wednesday dizisinde Jenna Ortega'nın canlandırdığı Addams karakterinin okuduğu, dışlanmışlara özel yatılı okulun adı nedir?",
+      "dogru_cevap": "Nevermore",
+      "secenekler": ["Nevermore", "Narnia", "Northwood", "Newbury"]
+    },
+    {
+      "harf": "O",
+      "soru": "Netflix'te yayınlanan, Jason Bateman'ın kara para aklayan bir finans danışmanını canlandırdığı popüler suç dizisi hangisidir?",
+      "dogru_cevap": "Ozark",
+      "secenekler": ["Ozark", "Outer Banks", "Only Murders in the Building", "Orphan Black"]
+    },
+    {
+      "harf": "Ö",
+      "soru": "Squid Game dizisinde elenen yarışmacıların karşılaştığı kesin son nedir?",
+      "dogru_cevap": "Ölüm",
+      "secenekler": ["Ölüm", "Ödül", "Özgürlük", "Özür"]
+    },
+    {
+      "harf": "P",
+      "soru": "Wentworth Miller ve Dominic Purcell'in iki kardeşi canlandırdığı ve Fox River hapishanesinden kaçış planını konu alan efsanevi dizi hangisidir?",
+      "dogru_cevap": "Prison Break",
+      "secenekler": ["Prison Break", "Peaky Blinders", "Pluribus", "Paradise"]
+    },
+    {
+      "harf": "R",
+      "soru": "Apple TV+ ekranlarında yayınlanan ve Gary Oldman'ın Jackson Lamb karakteriyle başrolde olduğu İngiliz casus dizisi 'Slow Horses'ın yanı sıra, Prime Video'nun popüler aksiyon dizisi hangisidir?",
+      "dogru_cevap": "Reacher",
+      "secenekler": ["Reacher", "Rings of Power", "Rivals", "Rome"]
+    },
+    {
+      "harf": "S",
+      "soru": "Apple TV+ platformunda yayınlanan, Rebecca Ferguson'ın başrolünde olduğu ve dev bir yeraltı sığınağında yaşayan insanların gizemini anlatan bilim kurgu dizisi hangisidir?",
+      "dogru_cevap": "Silo",
+      "secenekler": ["Silo", "Severance", "Slow Horses", "Stranger Things"]
+    },
+    {
+      "harf": "Ş",
+      "soru": "Peaky Blinders dizisi üyelerinin kasketlerinin siperliklerine dikip silah olarak kullandıkları keskin metal nesnenin Türkçe karşılığı nedir?",
+      "dogru_cevap": "Şapka Jileti",
+      "secenekler": ["Şapka Jileti", "Şişe", "Şarjör", "Şerit"]
+    },
+    {
+      "harf": "T",
+      "soru": "Apple TV+'ın sevilen komedi-dram dizisi olan ve Jason Sudeikis'in iyimser bir futbol koçunu canlandırdığı yapım hangisidir?",
+      "dogru_cevap": "Ted Lasso",
+      "secenekler": ["Ted Lasso", "The White Lotus", "Tulsa King", "Tracker"]
+    },
+    {
+      "harf": "U",
+      "soru": "The Last of Us dizisinde tüm insanlığı yok eden felaketin başlangıcında rol oynayan ve dünyadaki salgınların kaynağı olan bilimsel olgu nedir?",
+      "dogru_cevap": "Küresel Isınma ve Uyum",
+      "secenekler": ["Uyum", "Uzaylılar", "Uydu", "Uçak"]
+    },
+    {
+      "harf": "Ü",
+      "soru": "Game of Thrones, The Walking Dead ve Breaking Bad gibi dizilerin sahip olduğu yüksek prodüksiyon kalitesini tanımlayan ifade?",
+      "dogru_cevap": "Üst Sınıf Yapım",
+      "secenekler": ["Üst Sınıf Yapım", "Üçüncü Sezon", "Ücretsiz Platform", "Ülkelerarası"]
+    },
+    {
+      "harf": "V",
+      "soru": "The Boys dizisinde süper kahramanları yöneten ve onları birer şirket ürünü gibi pazarlayan dev holdingin adı nedir?",
+      "dogru_cevap": "Vought",
+      "secenekler": ["Vought", "Vault-Tec", "Verizon", "Viper"]
+    },
+    {
+      "harf": "Y",
+      "soru": "The Walking Dead dizisinde Glenn Rhee'yi canlandıran ve daha sonra Beef dizisiyle Emmy kazanan ünlü oyuncu kimdir?",
+      "dogru_cevap": "Steven Yeun (Soyadı)",
+      "secenekler": ["Yeun", "Young", "Yates", "York"]
+    },
+    {
+      "harf": "Z",
+      "soru": "The Last of Us dizisinde 1. sezonda Joel ve Ellie'nin karşılaştığı enfekte insanların en tehlikeli ve tamamen kör olan evrelerinden biri olan 'Clicker' gibi tüm canlılara verilen genel tür?",
+      "dogru_cevap": "Zombi Benzeri Enfekte",
+      "secenekler": ["Zombi Benzeri Enfekte", "Zehirli Bitki", "Zırhlı Böcek", "Zayıf Virüs"]
+    }
+  ],
+  "zor": [
+    {
+      "harf": "A",
+      "soru": "Noah Hawley tarafından yaratılan ve 2025 yılında izleyiciyle buluşan, Xenomorph tehdidini dünyaya taşıyan bilim kurgu-korku dizisi hangisidir?",
+      "dogru_cevap": "Alien: Earth",
+      "secenekler": ["Alien: Earth", "Andor", "Arcane", "Ahsoka"]
+    },
+    {
+      "harf": "B",
+      "soru": "Peaky Blinders dizisinde Tommy Shelby'nin 1919 sonrası yönettiği şehir olan İngiltere'nin sanayi kenti hangisidir?",
+      "dogru_cevap": "Birmingham",
+      "secenekler": ["Birmingham", "Bristol", "Belfast", "Brighton"]
+    },
+    {
+      "harf": "C",
+      "soru": "The Last of Us dizisinde mantar enfeksiyonu nedeniyle görme yetisini tamamen kaybetmiş ancak ekolokasyonla (tıkırtı sesiyle) avlanan yaratık türü nedir?",
+      "dogru_cevap": "Clicker",
+      "secenekler": ["Clicker", "Crawler", "Chaser", "Cruiser"]
+    },
+    {
+      "harf": "Ç",
+      "soru": "Severance dizisinin 2. sezonunda büyük beğeni toplayan ve Gemma karakterine odaklanan bölümün adının anlattığı Budist dönüşüm kavramı?",
+      "dogru_cevap": "Çözülme (Chikhai Bardo)",
+      "secenekler": ["Çözülme", "Çatışma", "Çöküş", "Çaresizlik"]
+    },
+    {
+      "harf": "D",
+      "soru": "Netflix'te 2025 yılında yayınlanan, Matthew Goode'un travmatik bir hata sonrası eski ve çözülememiş davalara bakan asosyal bir dedektifi canlandırdığı karanlık gizem dizisi hangisidir?",
+      "dogru_cevap": "Dept. Q",
+      "secenekler": ["Dept. Q", "Daredevil: Born Again", "Dune: Prophecy", "Dark Matter"]
+    },
+    {
+      "harf": "E",
+      "soru": "The Last of Us dizisinde enfekte olmuş kişilerin beynini ele geçiren Cordyceps mantarının yayılmasını kontrol etmeye çalışan askeri kuruluş (FEDRA) dışında, direniş grubunun adı nedir?",
+      "dogru_cevap": "Ateşböcekleri (Fireflies)",
+      "secenekler": ["Fireflies", "FEDRA", "Fathers", "Front"]
+    },
+    {
+      "harf": "F",
+      "soru": "The Last of Us evreninde karantina bölgelerini yöneten ve otoriter yapısıyla tanınan devlet kurumunun kısaltması nedir?",
+      "dogru_cevap": "FEDRA",
+      "secenekler": ["FEDRA", "FEMA", "FARC", "FURY"]
+    },
+    {
+      "harf": "G",
+      "soru": "The Walking Dead dizisinde Daryl Dixon'ın ilk sezonlarda kullandığı efsanevi silahın yanı sıra, 'Rick Grimes'ın uyandığı ve dizinin başladığı eyalet hangisidir?",
+      "dogru_cevap": "Georgia",
+      "secenekler": ["Georgia", "Georgia Tech", "Greenville", "Galveston"]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "Türkçede 'Ğ' harfiyle başlayan bir dizi olmadığı için bu harf özelinde, The Last of Us dizisinin 1. sezonunda Bill ve Frank'in hikayesinin geçtiği yer?",
+      "dogru_cevap": "Doğa İçinde Kasaba",
+      "secenekler": ["Doğa İçinde Kasaba", "Dağ Evi", "Düğün Salonu", "Denge Merkezi"]
+    },
+    {
+      "harf": "H",
+      "soru": "Severance dizisinde Britt Lower'ın canlandırdığı ve Lumon şirketinde 'Innie' olarak isyan bayrağını açan kızıl saçlı karakter kimdir?",
+      "dogru_cevap": "Helly R.",
+      "secenekler": ["Helly R.", "Harmony Cobel", "Hannah", "Helen"]
+    },
+    {
+      "harf": "I",
+      "soru": "Severance dizisinde çalışanların sadece şirket içindeki anılarına sahip olan ve dış dünyayı hiç bilmeyen bilinçlerine ne ad verilir?",
+      "dogru_cevap": "Innie",
+      "secenekler": ["Innie", "Insider", "Icon", "Index"]
+    },
+    {
+      "harf": "İ",
+      "soru": "Breaking Bad dizisinin yaratıcısı Vince Gilligan'ın 2025'te Apple TV+'ta Rhea Seehorn ile birlikte imza attığı ve büyük övgü toplayan bilim kurgu dizisi 'Pluribus'un yayınlandığı türün temel özelliği?",
+      "dogru_cevap": "İroni ve Bilim Kurgu",
+      "secenekler": ["İroni ve Bilim Kurgu", "İç Savaş", "İstihbarat", "İspanyol Suç"]
+    },
+    {
+      "harf": "J",
+      "soru": "The Last of Us dizisinde Joel ve Ellie'nin 1. sezonun sonlarına doğru ulaştıkları ve Tommy'nin yaşadığı güvenli kasabanın adı nedir?",
+      "dogru_cevap": "Jackson",
+      "secenekler": ["Jackson", "Jefferson", "Juneau", "Jersey"]
+    },
+    {
+      "harf": "K",
+      "soru": "The Last of Us dizisinin 2. sezonunda Abby karakterini canlandıran ve performansıyla çok konuşulan oyuncu kimdir?",
+      "dogru_cevap": "Kaitlyn Dever",
+      "secenekler": ["Kaitlyn Dever", "Keira Knightley", "Karen Gillan", "Kristen Bell"]
+    },
+    {
+      "harf": "L",
+      "soru": "The Walking Dead dizisinde Negan'ın dikenli telle sarılı ikonik beyzbol sopasının adı nedir?",
+      "dogru_cevap": "Lucille",
+      "secenekler": ["Lucille", "Lilly", "Linda", "Laura"]
+    },
+    {
+      "harf": "M",
+      "soru": "Severance dizisinde Adam Scott'ın canlandırdığı ve eşini kaybettikten sonra ayrıştırma prosedürünü kabul eden başrol karakterin adı nedir?",
+      "dogru_cevap": "Mark Scout",
+      "secenekler": ["Mark Scout", "Milchick", "Matt Murdock", "Michael Scofield"]
+    },
+    {
+      "harf": "N",
+      "soru": "The Last of Us dizisinin hem video oyununun yaratıcısı hem de dizinin Craig Mazin ile birlikte ortak yaratıcısı olan isim kimdir?",
+      "dogru_cevap": "Neil Druckmann",
+      "secenekler": ["Neil Druckmann", "Noah Hawley", "Nathan Fielder", "Nicholas Britell"]
+    },
+    {
+      "harf": "O",
+      "soru": "Severance dizisinde çalışanların sadece dış dünyadaki hayatlarını hatırlayan ve şirket içinde ne yaptıklarını bilmeyen bilinçlerine ne ad verilir?",
+      "dogru_cevap": "Outie",
+      "secenekler": ["Outie", "Outsider", "Owner", "Operator"]
+    },
+    {
+      "harf": "Ö",
+      "soru": "The Last of Us dizisi ve The Walking Dead gibi yapımların ortak olarak anlattığı, medeniyetin çöktüğü dünyada insan doğasının karanlık yüzü?",
+      "dogru_cevap": "Ölüm Kalım Mücadelesi",
+      "secenekler": ["Ölüm Kalım Mücadelesi", "Özgürlük Şarkısı", "Özel Görev", "Önyargı"]
+    },
+    {
+      "harf": "P",
+      "soru": "Breaking Bad ve Better Call Saul'un yaratıcısı Vince Gilligan'ın, Rhea Seehorn'un başrolünde olduğu 2025 yapımı yeni Apple TV+ bilim kurgu dizisi hangisidir?",
+      "dogru_cevap": "Pluribus",
+      "secenekler": ["Pluribus", "Paradise", "Peaky Blinders", "Prison Break"]
+    },
+    {
+      "harf": "R",
+      "soru": "Better Call Saul'un efsanevi oyuncusu olan ve 2025 yapımı 'Pluribus' dizisinde başrolü üstlenen ödüllü aktris kimdir?",
+      "dogru_cevap": "Rhea Seehorn",
+      "secenekler": ["Rhea Seehorn", "Rebecca Ferguson", "Renate Reinsve", "Rachel Weisz"]
+    },
+    {
+      "harf": "S",
+      "soru": "Severance dizisinin 2. sezonunda izleyicileri şaşkına çeviren ve şirket çalışanlarının ormandaki gizemli gezisini konu alan bölümün yanı sıra, 2025'in en iyi bilim kurgu dizisi olarak öne çıkan yapımın yaratıcısı Dan Erickson'ın başyapıtı hangisidir?",
+      "dogru_cevap": "Severance",
+      "secenekler": ["Severance", "Silo", "Slow Horses", "Stranger Things"]
+    },
+    {
+      "harf": "Ş",
+      "soru": "Peaky Blinders dizisinde Thomas Shelby ve ailesinin soyadından da anlaşılacağı gibi dizideki en önemli güç unsuru olan kavram?",
+      "dogru_cevap": "Şebeke",
+      "secenekler": ["Şebeke", "Şans", "Şarkı", "Şöhret"]
+    },
+    {
+      "harf": "T",
+      "soru": "Severance dizisinde Seth Milchick karakterini canlandıran ve dans partisi sahneleriyle ikonikleşen aktör kimdir?",
+      "dogru_cevap": "Tramell Tillman",
+      "secenekler": ["Tramell Tillman", "Tyler Hoechlin", "Tom Hiddleston", "Tim Robbins"]
+    },
+    {
+      "harf": "U",
+      "soru": "Stranger Things dizisinde çocukların oynadığı 'Dungeons & Dragons' masa oyunundan esinlenerek yaratılan paralel evrenin Türkçe adı?",
+      "dogru_cevap": "Ters Dünya (Upside Down)",
+      "secenekler": ["Upside Down", "Underworld", "Unknown", "Utopia"]
+    },
+    {
+      "harf": "Ü",
+      "soru": "The Boys dizisinde süper kahramanların kullandığı ve onlara geçici veya kalıcı süper güçler veren maddenin adı nedir?",
+      "dogru_cevap": "Compound V (Üretilmiş Madde)",
+      "secenekler": ["Üretilmiş Madde", "Üstün Serum", "Üçlü Formül", "Ütopya İlacı"]
+    },
+    {
+      "harf": "V",
+      "soru": "Breaking Bad, Better Call Saul ve Pluribus dizilerinin yaratıcısı olan efsanevi televizyon yazarı ve yapımcısı kimdir?",
+      "dogru_cevap": "Vince Gilligan",
+      "secenekler": ["Vince Gilligan", "Victor Fleming", "Vigo Mortensen", "Vernon Sanders"]
+    },
+    {
+      "harf": "Y",
+      "soru": "Uçak kazası sonrası ıssız bir ormanda hayatta kalmaya çalışan bir lise kız futbol takımının geçmişi ve günümüzünü anlatan popüler gerilim dizisi hangisidir?",
+      "dogru_cevap": "Yellowjackets",
+      "secenekler": ["Yellowjackets", "Yellowstone", "You", "Years and Years"]
+    },
+    {
+      "harf": "Z",
+      "soru": "Robert De Niro'nun başrolünü oynadığı ve 2025 yılında Netflix'te yayınlanan politik komplo gerilimi dizisi hangisidir?",
+      "dogru_cevap": "Zero Day",
+      "secenekler": ["Zero Day", "Z Nation", "Zoo", "Zorro"]
+    }
+  ]
+}

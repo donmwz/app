@@ -1,0 +1,965 @@
+{
+  "kolay": [
+    {
+      "harf": "A",
+      "soru": "Türkiye'nin en yüksek dağı hangisidir?",
+      "dogru_cevap": "Ağrı Dağı",
+      "secenekler": [
+        "Ağrı Dağı",
+        "Aladağlar",
+        "Ahır Dağı",
+        "Akdağ"
+      ]
+    },
+    {
+      "harf": "B",
+      "soru": "Başkenti Brasilia olan ve Amazon Ormanları'nın büyük bölümünü barındıran ülke hangisidir?",
+      "dogru_cevap": "Brezilya",
+      "secenekler": [
+        "Brezilya",
+        "Bolivya",
+        "Belçika",
+        "Bulgaristan"
+      ]
+    },
+    {
+      "harf": "C",
+      "soru": "Afrika kıtasının yüzölçümü bakımından en büyük ülkesi hangisidir?",
+      "dogru_cevap": "Cezayir",
+      "secenekler": [
+        "Cezayir",
+        "Cibuti",
+        "Cebelitarık",
+        "Cook Adaları"
+      ]
+    },
+    {
+      "harf": "Ç",
+      "soru": "Adana, Mersin ve Osmaniye'yi içine alan, pamuk üretimiyle ünlü verimli ova hangisidir?",
+      "dogru_cevap": "Çukurova",
+      "secenekler": [
+        "Çukurova",
+        "Çarşamba Ovası",
+        "Çorum Ovası",
+        "Çınarcık Ovası"
+      ]
+    },
+    {
+      "harf": "D",
+      "soru": "Türkiye'nin güneydoğusunda doğup Irak'a akan ve Fırat ile birleşen nehir hangisidir?",
+      "dogru_cevap": "Dicle",
+      "secenekler": [
+        "Dicle",
+        "Don",
+        "Dinyeper",
+        "Dinyester"
+      ]
+    },
+    {
+      "harf": "E",
+      "soru": "Dünyanın deniz seviyesinden en yüksek dağı hangisidir?",
+      "dogru_cevap": "Everest",
+      "secenekler": [
+        "Everest",
+        "Elbruz",
+        "Etna",
+        "Erciyes"
+      ]
+    },
+    {
+      "harf": "F",
+      "soru": "Başkenti Paris olan Batı Avrupa ülkesi hangisidir?",
+      "dogru_cevap": "Fransa",
+      "secenekler": [
+        "Fransa",
+        "Finlandiya",
+        "Filipinler",
+        "Fas"
+      ]
+    },
+    {
+      "harf": "G",
+      "soru": "Başkenti Tiflis olan, Türkiye'nin kuzeydoğu komşusu hangisidir?",
+      "dogru_cevap": "Gürcistan",
+      "secenekler": [
+        "Gürcistan",
+        "Gana",
+        "Guatemala",
+        "Gabon"
+      ]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "Erzurum, Kars ve Van'ın bulunduğu, Türkiye'nin en yüksek ve en soğuk bölgesi hangisidir?",
+      "dogru_cevap": "Doğu Anadolu Bölgesi",
+      "secenekler": [
+        "Doğu Anadolu Bölgesi",
+        "Güneydoğu Anadolu Bölgesi",
+        "Doğu Karadeniz Bölümü",
+        "Doğu Marmara Bölümü"
+      ]
+    },
+    {
+      "harf": "H",
+      "soru": "Başkenti Yeni Delhi olan, nüfus bakımından dünyanın en kalabalık ülkelerinden biri hangisidir?",
+      "dogru_cevap": "Hindistan",
+      "secenekler": [
+        "Hindistan",
+        "Hollanda",
+        "Honduras",
+        "Haiti"
+      ]
+    },
+    {
+      "harf": "I",
+      "soru": "Ermenistan ve Nahçıvan'la sınır komşusu olan, Ağrı Dağı'nın eteğindeki Türkiye ili hangisidir?",
+      "dogru_cevap": "Iğdır",
+      "secenekler": [
+        "Iğdır",
+        "Isparta",
+        "İzmir",
+        "İnebolu"
+      ]
+    },
+    {
+      "harf": "İ",
+      "soru": "Türkiye'nin en kalabalık şehri hangisidir?",
+      "dogru_cevap": "İstanbul",
+      "secenekler": [
+        "İstanbul",
+        "İzmir",
+        "İzmit",
+        "İskenderun"
+      ]
+    },
+    {
+      "harf": "J",
+      "soru": "Başkenti Kingston olan Karayip ada ülkesi hangisidir?",
+      "dogru_cevap": "Jamaika",
+      "secenekler": [
+        "Jamaika",
+        "Japonya",
+        "Jibuti",
+        "Jersey"
+      ]
+    },
+    {
+      "harf": "K",
+      "soru": "Tamamı Türkiye sınırları içinde akan en uzun nehir hangisidir?",
+      "dogru_cevap": "Kızılırmak",
+      "secenekler": [
+        "Kızılırmak",
+        "Kelkit",
+        "Karasu",
+        "Kura"
+      ]
+    },
+    {
+      "harf": "L",
+      "soru": "Başkenti Beyrut olan Doğu Akdeniz ülkesi hangisidir?",
+      "dogru_cevap": "Lübnan",
+      "secenekler": [
+        "Lübnan",
+        "Libya",
+        "Lüksemburg",
+        "Litvanya"
+      ]
+    },
+    {
+      "harf": "M",
+      "soru": "Başkenti Kahire olan ve Nil'in ülkesi olarak bilinen ülke hangisidir?",
+      "dogru_cevap": "Mısır",
+      "secenekler": [
+        "Mısır",
+        "Moğolistan",
+        "Meksika",
+        "Madagaskar"
+      ]
+    },
+    {
+      "harf": "N",
+      "soru": "Dünyanın en uzun nehirlerinden biri olan ve Mısır'dan geçerek Akdeniz'e dökülen nehir hangisidir?",
+      "dogru_cevap": "Nil",
+      "secenekler": [
+        "Nil",
+        "Niger",
+        "Neva",
+        "Neretva"
+      ]
+    },
+    {
+      "harf": "O",
+      "soru": "Türkiye'nin en çok fındık üreten ili hangisidir?",
+      "dogru_cevap": "Ordu",
+      "secenekler": [
+        "Ordu",
+        "Osmaniye",
+        "Orhangazi",
+        "Ortaca"
+      ]
+    },
+    {
+      "harf": "Ö",
+      "soru": "Muğla'nın Fethiye ilçesinde yamaç paraşütü ve turkuaz lagünüyle ünlü yer hangisidir?",
+      "dogru_cevap": "Ölüdeniz",
+      "secenekler": [
+        "Ölüdeniz",
+        "Özdere",
+        "Ören",
+        "Ovacık"
+      ]
+    },
+    {
+      "harf": "P",
+      "soru": "Başkenti Lizbon olan İber Yarımadası ülkesi hangisidir?",
+      "dogru_cevap": "Portekiz",
+      "secenekler": [
+        "Portekiz",
+        "Polonya",
+        "Panama",
+        "Peru"
+      ]
+    },
+    {
+      "harf": "R",
+      "soru": "Yüzölçümü bakımından dünyanın en büyük ülkesi hangisidir?",
+      "dogru_cevap": "Rusya",
+      "secenekler": [
+        "Rusya",
+        "Romanya",
+        "Ruanda",
+        "Réunion"
+      ]
+    },
+    {
+      "harf": "S",
+      "soru": "Afrika'nın kuzeyinde uzanan, dünyanın en büyük sıcak çölü hangisidir?",
+      "dogru_cevap": "Sahra Çölü",
+      "secenekler": [
+        "Sahra Çölü",
+        "Sonora Çölü",
+        "Suriye Çölü",
+        "Sina Çölü"
+      ]
+    },
+    {
+      "harf": "Ş",
+      "soru": "Çin'in doğu kıyısında yer alan, ülkenin en büyük finans merkezi hangi şehirdir?",
+      "dogru_cevap": "Şanghay",
+      "secenekler": [
+        "Şanghay",
+        "Şenyang",
+        "Şenzen",
+        "Şam"
+      ]
+    },
+    {
+      "harf": "T",
+      "soru": "Türkiye'nin ikinci büyük gölü olan ve ülkenin tuz ihtiyacının büyük bölümünü karşılayan göl hangisidir?",
+      "dogru_cevap": "Tuz Gölü",
+      "secenekler": [
+        "Tuz Gölü",
+        "Tortum Gölü",
+        "Tödürge Gölü",
+        "Terkos Gölü"
+      ]
+    },
+    {
+      "harf": "U",
+      "soru": "Başkenti Kiev olan Doğu Avrupa ülkesi hangisidir?",
+      "dogru_cevap": "Ukrayna",
+      "secenekler": [
+        "Ukrayna",
+        "Uganda",
+        "Uruguay",
+        "Umman"
+      ]
+    },
+    {
+      "harf": "Ü",
+      "soru": "Peribacaları ve balon turlarıyla ünlü Kapadokya'nın ilçelerinden biri hangisidir?",
+      "dogru_cevap": "Ürgüp",
+      "secenekler": [
+        "Ürgüp",
+        "Ünye",
+        "Üsküdar",
+        "Ümraniye"
+      ]
+    },
+    {
+      "harf": "V",
+      "soru": "Türkiye'nin en büyük gölü hangisidir?",
+      "dogru_cevap": "Van Gölü",
+      "secenekler": [
+        "Van Gölü",
+        "Victoria Gölü",
+        "Vänern Gölü",
+        "Volta Gölü"
+      ]
+    },
+    {
+      "harf": "Y",
+      "soru": "Başkenti Atina olan Türkiye'nin batı komşusu hangisidir?",
+      "dogru_cevap": "Yunanistan",
+      "secenekler": [
+        "Yunanistan",
+        "Yemen",
+        "Yeni Zelanda",
+        "Yeşil Burun"
+      ]
+    },
+    {
+      "harf": "Z",
+      "soru": "Başkenti Harare olan Güney Afrika ülkesi hangisidir?",
+      "dogru_cevap": "Zimbabve",
+      "secenekler": [
+        "Zimbabve",
+        "Zambiya",
+        "Zanzibar",
+        "Zaire"
+      ]
+    }
+  ],
+  "orta": [
+    {
+      "harf": "A",
+      "soru": "Fas, Cezayir ve Tunus boyunca uzanan dağ silsilesi hangisidir?",
+      "dogru_cevap": "Atlas Dağları",
+      "secenekler": [
+        "Atlas Dağları",
+        "Alpler",
+        "Andlar",
+        "Apeninler"
+      ]
+    },
+    {
+      "harf": "B",
+      "soru": "Hindistan'ın doğusunda, Bangladeş ve Myanmar kıyılarını yalayan Hint Okyanusu körfezi hangisidir?",
+      "dogru_cevap": "Bengal Körfezi",
+      "secenekler": [
+        "Bengal Körfezi",
+        "Basra Körfezi",
+        "Biskay Körfezi",
+        "Baffin Körfezi"
+      ]
+    },
+    {
+      "harf": "C",
+      "soru": "Akdeniz'i Atlas Okyanusu'na bağlayan, İspanya ile Fas arasındaki boğaz hangisidir?",
+      "dogru_cevap": "Cebelitarık Boğazı",
+      "secenekler": [
+        "Cebelitarık Boğazı",
+        "Cook Boğazı",
+        "Cabot Boğazı",
+        "Canso Boğazı"
+      ]
+    },
+    {
+      "harf": "Ç",
+      "soru": "Orta Anadolu'da Konya Ovası'nda bulunan, dünyanın en eski yerleşimlerinden biri sayılan Neolitik kent hangisidir?",
+      "dogru_cevap": "Çatalhöyük",
+      "secenekler": [
+        "Çatalhöyük",
+        "Çayönü",
+        "Çavuştepe",
+        "Çemişgezek"
+      ]
+    },
+    {
+      "harf": "D",
+      "soru": "Kiev'den geçerek Karadeniz'e dökülen Doğu Avrupa nehri hangisidir?",
+      "dogru_cevap": "Dinyeper",
+      "secenekler": [
+        "Dinyeper",
+        "Don",
+        "Dinyester",
+        "Dvina"
+      ]
+    },
+    {
+      "harf": "E",
+      "soru": "Başkenti Quito olan ve adını bir enlem çizgisinden alan Güney Amerika ülkesi hangisidir?",
+      "dogru_cevap": "Ekvador",
+      "secenekler": [
+        "Ekvador",
+        "El Salvador",
+        "Eritre",
+        "Estonya"
+      ]
+    },
+    {
+      "harf": "F",
+      "soru": "Buzulların oyduğu, Norveç kıyılarında görülen derin ve dar körfezlere ne ad verilir?",
+      "dogru_cevap": "Fiyort",
+      "secenekler": [
+        "Fiyort",
+        "Falez",
+        "Fumarol",
+        "Fay"
+      ]
+    },
+    {
+      "harf": "G",
+      "soru": "Danimarka'ya bağlı özerk bölge olan, dünyanın en büyük adası hangisidir?",
+      "dogru_cevap": "Grönland",
+      "secenekler": [
+        "Grönland",
+        "Galapagos",
+        "Gotland",
+        "Guam"
+      ]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "Rize'de bulunan, zirvesi yaklaşık 3.937 metre olan ve yaylalarıyla ünlü dağ hangisidir?",
+      "dogru_cevap": "Kaçkar Dağı",
+      "secenekler": [
+        "Kaçkar Dağı",
+        "Erciyes Dağı",
+        "Uludağ",
+        "Süphan Dağı"
+      ]
+    },
+    {
+      "harf": "H",
+      "soru": "Dünyanın en büyük kapalı su kütlesi olarak kabul edilen deniz hangisidir?",
+      "dogru_cevap": "Hazar Denizi",
+      "secenekler": [
+        "Hazar Denizi",
+        "Hint Okyanusu",
+        "Hudson Körfezi",
+        "Huron Gölü"
+      ]
+    },
+    {
+      "harf": "I",
+      "soru": "Gül ve gül yağı üretimiyle ünlü, Göller Yöresi'nde yer alan Türkiye şehri hangisidir?",
+      "dogru_cevap": "Isparta",
+      "secenekler": [
+        "Isparta",
+        "Iğdır",
+        "İzmir",
+        "İnegöl"
+      ]
+    },
+    {
+      "harf": "İ",
+      "soru": "Hatay'da bulunan ve Akdeniz'e açılan önemli limanlarımızdan biri hangisidir?",
+      "dogru_cevap": "İskenderun",
+      "secenekler": [
+        "İskenderun",
+        "İnebolu",
+        "İğneada",
+        "İzmit"
+      ]
+    },
+    {
+      "harf": "J",
+      "soru": "Endonezya'nın başkenti Cakarta'nın bulunduğu, dünyanın en kalabalık adası hangisidir?",
+      "dogru_cevap": "Java",
+      "secenekler": [
+        "Java",
+        "Jamaika",
+        "Jersey",
+        "Jan Mayen"
+      ]
+    },
+    {
+      "harf": "K",
+      "soru": "Avustralya'nın başkenti hangisidir?",
+      "dogru_cevap": "Kanberra",
+      "secenekler": [
+        "Kanberra",
+        "Kolombo",
+        "Kabil",
+        "Katmandu"
+      ]
+    },
+    {
+      "harf": "L",
+      "soru": "Sibirya'da doğup Laptev Denizi'ne dökülen büyük nehir hangisidir?",
+      "dogru_cevap": "Lena",
+      "secenekler": [
+        "Lena",
+        "Loire",
+        "Limpopo",
+        "Lahn"
+      ]
+    },
+    {
+      "harf": "M",
+      "soru": "Afrika'nın güneydoğusunda, Mozambik Kanalı ile ayrılan dünyanın dördüncü büyük adası hangisidir?",
+      "dogru_cevap": "Madagaskar",
+      "secenekler": [
+        "Madagaskar",
+        "Malta",
+        "Maldivler",
+        "Martinik"
+      ]
+    },
+    {
+      "harf": "N",
+      "soru": "Everest'in bulunduğu Himalayalar'da yer alan, başkenti Katmandu olan ülke hangisidir?",
+      "dogru_cevap": "Nepal",
+      "secenekler": [
+        "Nepal",
+        "Nijer",
+        "Namibya",
+        "Nikaragua"
+      ]
+    },
+    {
+      "harf": "O",
+      "soru": "Botsvana'da bulunan ve dünyanın en büyük iç deltalarından biri sayılan sulak alan hangisidir?",
+      "dogru_cevap": "Okavango",
+      "secenekler": [
+        "Okavango",
+        "Orinoko",
+        "Orange",
+        "Ob"
+      ]
+    },
+    {
+      "harf": "Ö",
+      "soru": "Kopenhag ile Malmö'yü bağlayan köprünün geçtiği, Danimarka ile İsveç arasındaki su yolu hangisidir?",
+      "dogru_cevap": "Öresund",
+      "secenekler": [
+        "Öresund",
+        "Öland",
+        "Örebro",
+        "Östersund"
+      ]
+    },
+    {
+      "harf": "P",
+      "soru": "Denizli'de kalsiyum karbonat çökeltileriyle oluşan beyaz teraslarıyla UNESCO listesinde yer alan doğal güzellik hangisidir?",
+      "dogru_cevap": "Pamukkale",
+      "secenekler": [
+        "Pamukkale",
+        "Palandöken",
+        "Patara",
+        "Pasinler"
+      ]
+    },
+    {
+      "harf": "R",
+      "soru": "İsviçre Alpleri'nde doğup Almanya ve Hollanda'dan geçerek Kuzey Denizi'ne dökülen Avrupa nehri hangisidir?",
+      "dogru_cevap": "Ren",
+      "secenekler": [
+        "Ren",
+        "Rhône",
+        "Rio Grande",
+        "Ruhr"
+      ]
+    },
+    {
+      "harf": "S",
+      "soru": "Çifteler'den doğup Eskişehir, Bilecik ve Sakarya'dan geçerek Karadeniz'e dökülen nehir hangisidir?",
+      "dogru_cevap": "Sakarya Nehri",
+      "secenekler": [
+        "Sakarya Nehri",
+        "Seyhan Nehri",
+        "Susurluk Çayı",
+        "Simav Çayı"
+      ]
+    },
+    {
+      "harf": "Ş",
+      "soru": "Cudi ve Gabar dağlarının bulunduğu, Irak ve Suriye sınırındaki Güneydoğu Anadolu ili hangisidir?",
+      "dogru_cevap": "Şırnak",
+      "secenekler": [
+        "Şırnak",
+        "Şanlıurfa",
+        "Şavşat",
+        "Şebinkarahisar"
+      ]
+    },
+    {
+      "harf": "T",
+      "soru": "Peru ile Bolivya sınırında, deniz seviyesinden yaklaşık 3.800 metre yükseklikte bulunan dünyanın en yüksek ticari taşımacılık yapılan gölü hangisidir?",
+      "dogru_cevap": "Titicaca Gölü",
+      "secenekler": [
+        "Titicaca Gölü",
+        "Tanganyika Gölü",
+        "Tonle Sap",
+        "Tahoe Gölü"
+      ]
+    },
+    {
+      "harf": "U",
+      "soru": "Avrupa ile Asya arasında sınır sayılan, Rusya'da uzanan dağ silsilesi hangisidir?",
+      "dogru_cevap": "Ural Dağları",
+      "secenekler": [
+        "Ural Dağları",
+        "Uludağ",
+        "Uhud Dağı",
+        "Ulubey Kanyonu"
+      ]
+    },
+    {
+      "harf": "Ü",
+      "soru": "Ordu'da Karadeniz kıyısında bulunan ve Ünye Kalesi ile bilinen ilçe hangisidir?",
+      "dogru_cevap": "Ünye",
+      "secenekler": [
+        "Ünye",
+        "Ürgüp",
+        "Üsküdar",
+        "Ümraniye"
+      ]
+    },
+    {
+      "harf": "V",
+      "soru": "Avrupa'nın en uzun nehri hangisidir?",
+      "dogru_cevap": "Volga",
+      "secenekler": [
+        "Volga",
+        "Vistül",
+        "Vardar",
+        "Volta"
+      ]
+    },
+    {
+      "harf": "Y",
+      "soru": "Tokat ve Amasya'dan geçerek Samsun'da Karadeniz'e dökülen akarsu hangisidir?",
+      "dogru_cevap": "Yeşilırmak",
+      "secenekler": [
+        "Yeşilırmak",
+        "Yarmuk",
+        "Yenisey",
+        "Yangtze"
+      ]
+    },
+    {
+      "harf": "Z",
+      "soru": "Afrika'nın güneyinde Victoria Şelalesi'ni oluşturan ve Mozambik'ten Hint Okyanusu'na dökülen nehir hangisidir?",
+      "dogru_cevap": "Zambezi",
+      "secenekler": [
+        "Zambezi",
+        "Zeravşan",
+        "Zap Suyu",
+        "Zayandeh"
+      ]
+    }
+  ],
+  "zor": [
+    {
+      "harf": "A",
+      "soru": "Şili'nin kuzeyinde yer alan ve dünyanın en kurak çöllerinden biri sayılan çöl hangisidir?",
+      "dogru_cevap": "Atacama Çölü",
+      "secenekler": [
+        "Atacama Çölü",
+        "Arabistan Çölü",
+        "Aralkum Çölü",
+        "Alvord Çölü"
+      ]
+    },
+    {
+      "harf": "B",
+      "soru": "Avustralya'nın kuzeydoğu kıyısında uzanan ve uzaydan görülebilen dünyanın en büyük mercan resifi sistemi hangisidir?",
+      "dogru_cevap": "Büyük Set Resifi",
+      "secenekler": [
+        "Büyük Set Resifi",
+        "Belize Set Resifi",
+        "Bikini Atolü",
+        "Bounty Adaları"
+      ]
+    },
+    {
+      "harf": "C",
+      "soru": "Güney Afrika'nın yasama başkenti olan ve Masa Dağı'nın eteğinde bulunan şehir hangisidir?",
+      "dogru_cevap": "Cape Town",
+      "secenekler": [
+        "Cape Town",
+        "Casablanca",
+        "Cotonou",
+        "Colombo"
+      ]
+    },
+    {
+      "harf": "Ç",
+      "soru": "Nijerya, Nijer, Çad ve Kamerun'un kıyıdaş olduğu, son yıllarda büyük ölçüde küçülen Sahel gölü hangisidir?",
+      "dogru_cevap": "Çad Gölü",
+      "secenekler": [
+        "Çad Gölü",
+        "Çıldır Gölü",
+        "Çavuşçu Gölü",
+        "Çubuk Gölü"
+      ]
+    },
+    {
+      "harf": "D",
+      "soru": "İtalya'nın kuzeyinde bulunan, UNESCO Dünya Mirası listesindeki ve kayak merkezleriyle ünlü Alpler'in kolu hangisidir?",
+      "dogru_cevap": "Dolomitler",
+      "secenekler": [
+        "Dolomitler",
+        "Dinar Alpleri",
+        "Dachstein",
+        "Dent du Midi"
+      ]
+    },
+    {
+      "harf": "E",
+      "soru": "Kafkasya'da yer alan ve Avrupa'nın en yüksek zirvesi kabul edilen dağ hangisidir?",
+      "dogru_cevap": "Elbruz",
+      "secenekler": [
+        "Elbruz",
+        "Etna",
+        "Eiger",
+        "Erciyes"
+      ]
+    },
+    {
+      "harf": "F",
+      "soru": "Japonya'nın en yüksek dağı olan ve simgesi sayılan volkanik dağ hangisidir?",
+      "dogru_cevap": "Fuji Dağı",
+      "secenekler": [
+        "Fuji Dağı",
+        "Fansipan",
+        "Fitz Roy",
+        "Fogo"
+      ]
+    },
+    {
+      "harf": "G",
+      "soru": "Charles Darwin'in evrim kuramına ilham veren türleri gözlemlediği, Ekvador'a bağlı volkanik takımadalar hangisidir?",
+      "dogru_cevap": "Galapagos",
+      "secenekler": [
+        "Galapagos",
+        "Gilbert Adaları",
+        "Guadalupe Adası",
+        "Gough Adası"
+      ]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "Ağrı'da İshak Paşa Sarayı ve Ağrı Dağı manzarasıyla bilinen ilçe hangisidir?",
+      "dogru_cevap": "Doğubayazıt",
+      "secenekler": [
+        "Doğubayazıt",
+        "Doğanşehir",
+        "Eğil",
+        "Çağlayancerit"
+      ]
+    },
+    {
+      "harf": "H",
+      "soru": "Vietnam'da binlerce kireçtaşı adacığıyla UNESCO listesinde yer alan körfez hangisidir?",
+      "dogru_cevap": "Ha Long Körfezi",
+      "secenekler": [
+        "Ha Long Körfezi",
+        "Hudson Körfezi",
+        "Hauraki Körfezi",
+        "Hangzhou Körfezi"
+      ]
+    },
+    {
+      "harf": "I",
+      "soru": "Çankırı ile Kastamonu arasında uzanan, kayak merkeziyle bilinen Kuzey Anadolu Dağları'nın bir kolu hangisidir?",
+      "dogru_cevap": "Ilgaz Dağları",
+      "secenekler": [
+        "Ilgaz Dağları",
+        "Işık Dağı",
+        "İda Dağı",
+        "İkizdere Dağları"
+      ]
+    },
+    {
+      "harf": "İ",
+      "soru": "Norveç ve İsveç'in üzerinde yer aldığı Kuzey Avrupa yarımadası hangisidir?",
+      "dogru_cevap": "İskandinav Yarımadası",
+      "secenekler": [
+        "İskandinav Yarımadası",
+        "İber Yarımadası",
+        "İstria Yarımadası",
+        "İtalya Yarımadası"
+      ]
+    },
+    {
+      "harf": "J",
+      "soru": "Danimarka'nın anakarasını oluşturan, Kuzey Denizi ile Baltık Denizi arasındaki yarımada hangisidir?",
+      "dogru_cevap": "Jutland Yarımadası",
+      "secenekler": [
+        "Jutland Yarımadası",
+        "Java Adası",
+        "Jamaika Adası",
+        "Jan Mayen Adası"
+      ]
+    },
+    {
+      "harf": "K",
+      "soru": "Dünyanın ikinci en yüksek zirvesi olan K2'nin bulunduğu sıradağ sistemi hangisidir?",
+      "dogru_cevap": "Karakurum Dağları",
+      "secenekler": [
+        "Karakurum Dağları",
+        "Kafkas Dağları",
+        "Kunlun Dağları",
+        "Karpatlar"
+      ]
+    },
+    {
+      "harf": "L",
+      "soru": "Bolivya'nın fiili başkenti ve dünyanın en yüksek rakımlı başkentlerinden biri olan şehir hangisidir?",
+      "dogru_cevap": "La Paz",
+      "secenekler": [
+        "La Paz",
+        "Lima",
+        "Lizbon",
+        "Lusaka"
+      ]
+    },
+    {
+      "harf": "M",
+      "soru": "Pasifik Okyanusu'nda bulunan ve yaklaşık 11 bin metre derinliğiyle dünyanın en derin noktası kabul edilen çukur hangisidir?",
+      "dogru_cevap": "Mariana Çukuru",
+      "secenekler": [
+        "Mariana Çukuru",
+        "Mindanao Çukuru",
+        "Manila Çukuru",
+        "Makran Çukuru"
+      ]
+    },
+    {
+      "harf": "N",
+      "soru": "Namibya'nın adını aldığı ve dünyanın en eski çöllerinden sayılan çöl hangisidir?",
+      "dogru_cevap": "Namib Çölü",
+      "secenekler": [
+        "Namib Çölü",
+        "Nubia Çölü",
+        "Negev Çölü",
+        "Nefud Çölü"
+      ]
+    },
+    {
+      "harf": "O",
+      "soru": "Venezuela ve Kolombiya'dan geçerek Atlas Okyanusu'na dökülen Güney Amerika nehri hangisidir?",
+      "dogru_cevap": "Orinoko",
+      "secenekler": [
+        "Orinoko",
+        "Ob",
+        "Orange",
+        "Oder"
+      ]
+    },
+    {
+      "harf": "Ö",
+      "soru": "ABD'de Kaliforniya ve Nevada sınırında yer alan, Kuzey Amerika'nın en alçak ve en sıcak noktası olan vadi hangisidir?",
+      "dogru_cevap": "Ölüm Vadisi",
+      "secenekler": [
+        "Ölüm Vadisi",
+        "Ölü Deniz",
+        "Öresund",
+        "Öland"
+      ]
+    },
+    {
+      "harf": "P",
+      "soru": "Tacikistan'da bulunan ve \"Dünyanın Çatısı\" olarak adlandırılan sıradağ sistemi hangisidir?",
+      "dogru_cevap": "Pamir Dağları",
+      "secenekler": [
+        "Pamir Dağları",
+        "Pireneler",
+        "Pennin Alpleri",
+        "Patagonya Platosu"
+      ]
+    },
+    {
+      "harf": "R",
+      "soru": "Arabistan Yarımadası'nın güneyinde yer alan, dünyanın en büyük kum çöllerinden biri hangisidir?",
+      "dogru_cevap": "Rub el-Hali",
+      "secenekler": [
+        "Rub el-Hali",
+        "Registan Çölü",
+        "Rann of Kutch",
+        "Ruhr Havzası"
+      ]
+    },
+    {
+      "harf": "S",
+      "soru": "Akdeniz'in en büyük adası hangisidir?",
+      "dogru_cevap": "Sicilya",
+      "secenekler": [
+        "Sicilya",
+        "Sardinya",
+        "Sakız",
+        "Santorini"
+      ]
+    },
+    {
+      "harf": "Ş",
+      "soru": "Dicle ve Fırat'ın birleşerek Basra Körfezi'ne döküldüğü nehir hangisidir?",
+      "dogru_cevap": "Şattülarap",
+      "secenekler": [
+        "Şattülarap",
+        "Şeria Nehri",
+        "Şelif Nehri",
+        "Şari Nehri"
+      ]
+    },
+    {
+      "harf": "T",
+      "soru": "Dünyanın en yüksek ve en geniş platosu olarak bilinen, Himalayalar'ın kuzeyindeki yayla hangisidir?",
+      "dogru_cevap": "Tibet Platosu",
+      "secenekler": [
+        "Tibet Platosu",
+        "Tarım Havzası",
+        "Tien Şan",
+        "Taklamakan Çölü"
+      ]
+    },
+    {
+      "harf": "U",
+      "soru": "Avustralya'nın ortasında yer alan, yerlilerce kutsal sayılan dev kızıl monolit hangisidir?",
+      "dogru_cevap": "Uluru",
+      "secenekler": [
+        "Uluru",
+        "Uvs Gölü",
+        "Ucayali",
+        "Ussuri"
+      ]
+    },
+    {
+      "harf": "Ü",
+      "soru": "Aral Gölü ile Hazar Denizi arasında bulunan, Kazakistan ve Özbekistan'a yayılan kurak plato hangisidir?",
+      "dogru_cevap": "Üstyurt Platosu",
+      "secenekler": [
+        "Üstyurt Platosu",
+        "Ürdün Vadisi",
+        "Ürümçi Havzası",
+        "Ürgüp Vadisi"
+      ]
+    },
+    {
+      "harf": "V",
+      "soru": "MS 79'da Pompei kentini küle gömen, Napoli yakınındaki yanardağ hangisidir?",
+      "dogru_cevap": "Vezüv",
+      "secenekler": [
+        "Vezüv",
+        "Vulcano",
+        "Villarrica",
+        "Vinson Masifi"
+      ]
+    },
+    {
+      "harf": "Y",
+      "soru": "Çin'in en uzun nehri olan ve Doğu Çin Denizi'ne dökülen nehir hangisidir?",
+      "dogru_cevap": "Yangtze Nehri",
+      "secenekler": [
+        "Yangtze Nehri",
+        "Yenisey Nehri",
+        "Yamuna Nehri",
+        "Yukon Nehri"
+      ]
+    },
+    {
+      "harf": "Z",
+      "soru": "İran'ın batısında, Irak sınırından güneydoğuya doğru uzanan büyük sıradağ sistemi hangisidir?",
+      "dogru_cevap": "Zagros Dağları",
+      "secenekler": [
+        "Zagros Dağları",
+        "Zigana Dağları",
+        "Zeravşan Dağları",
+        "Zanskar Dağları"
+      ]
+    }
+  ]
+}

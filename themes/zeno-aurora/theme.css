@@ -1,0 +1,161 @@
+/* Zeno Aurora — varsayılan tema. Tüm kurallar body.backdrop-aurora altında; Zeno Classic ve yarışma temaları etkilenmez. */
+.aurora-only{display:none}
+body.backdrop-aurora{background:#2c2f9e}
+
+/* Sahne */
+body.backdrop-aurora #setupScreen.lobby-screen{
+  isolation:isolate;overflow:hidden;
+  background:
+    radial-gradient(ellipse 34% 48% at 50% 46%,#3a62d8 0%,#2d47b8 45%,transparent 78%),
+    radial-gradient(ellipse 60% 70% at 0% 40%,#6a3fd6 0%,transparent 60%),
+    radial-gradient(ellipse 55% 70% at 100% 30%,#2f74e0 0%,transparent 62%),
+    linear-gradient(115deg,#4a30b4 0%,#3236b0 38%,#2b44bc 66%,#2a5bd2 100%);
+}
+body.backdrop-aurora #setupScreen.lobby-screen::before,
+body.backdrop-aurora #setupScreen.lobby-screen::after,
+body.backdrop-aurora #setupScreen .home-stage-svg{display:none}
+body.backdrop-aurora #setupScreen .home-stage-decor{display:block;z-index:1}
+body.backdrop-aurora #setupScreen .aurora-decor{display:block;position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+
+body.backdrop-aurora .aurora-wing{position:absolute;top:16%;height:68%;width:min(21vw,250px)}
+body.backdrop-aurora .aurora-wing::before{content:"";position:absolute;inset:16% 0 16% 0;width:72%}
+body.backdrop-aurora .aurora-wing.left{left:0;clip-path:polygon(0 0,100% 50%,0 100%);background:linear-gradient(100deg,#7a4ae8,#9d6cff 70%,#b48aff)}
+body.backdrop-aurora .aurora-wing.left::before{left:0;clip-path:polygon(0 0,100% 50%,0 100%);background:linear-gradient(100deg,#5b32c8,#7444e0)}
+body.backdrop-aurora .aurora-wing.right{right:0;clip-path:polygon(100% 0,0 50%,100% 100%);background:linear-gradient(260deg,#2f8ff2,#4fc4ff 70%,#7ad8ff)}
+body.backdrop-aurora .aurora-wing.right::before{right:0;left:auto;clip-path:polygon(100% 0,0 50%,100% 100%);background:linear-gradient(260deg,#2166d8,#2f8ff2)}
+body.backdrop-aurora .aurora-beam{position:absolute;top:-30%;height:150%;transform:rotate(38deg);transform-origin:top center;background:linear-gradient(180deg,#bdefff3d,#8fd8ff14 55%,transparent 80%)}
+body.backdrop-aurora .aurora-beam.b1{right:14%;width:90px}
+body.backdrop-aurora .aurora-beam.b2{right:4%;width:46px;opacity:.8}
+
+body.backdrop-aurora .ad{position:absolute;display:block}
+body.backdrop-aurora .ad-q1,body.backdrop-aurora .ad-q2,body.backdrop-aurora .ad-q3{font:800 34px/1 Manrope,sans-serif;transform:rotate(-12deg)}
+body.backdrop-aurora .ad-q1{left:36%;top:28%;color:#ff8fb8;text-shadow:0 4px 0 #c24a7c,0 0 18px #ff8fb880}
+body.backdrop-aurora .ad-q2{left:32%;top:44%;font-size:26px;color:#7fd8ff;text-shadow:0 3px 0 #2f7fc8}
+body.backdrop-aurora .ad-q3{left:34.5%;top:42%;font-size:18px;color:#a9e6ff;text-shadow:0 2px 0 #2f7fc8}
+body.backdrop-aurora .ad-cube{width:30px;filter:drop-shadow(0 6px 10px #1a1a6080)}
+body.backdrop-aurora .ad-cube.c1{left:18.5%;top:26%}
+body.backdrop-aurora .ad-cube.c2{left:16.5%;top:68%;width:34px}
+body.backdrop-aurora .ad-cube.c3{left:84%;top:11%;width:22px}
+body.backdrop-aurora .ad-plane{left:60.5%;top:29%;width:40px;transform:rotate(-8deg);filter:drop-shadow(0 6px 8px #10206080)}
+body.backdrop-aurora .ad-note{left:65%;top:45%;width:36px;filter:drop-shadow(0 6px 8px #10206080)}
+body.backdrop-aurora .ad-check{left:60.5%;top:62%;width:34px;filter:drop-shadow(0 0 8px #3ee08a80)}
+body.backdrop-aurora .ad-chat{left:36%;top:62%;width:34px;filter:drop-shadow(0 6px 8px #10206080)}
+body.backdrop-aurora .ad-orb{left:80.5%;top:67%;width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#c4e6ff,#5e8cff 45%,#5a3bd0 100%);box-shadow:0 6px 14px #120f5a80}
+body.backdrop-aurora .ad-dot{width:9px;height:9px;border-radius:50%;background:#a98bff;box-shadow:0 0 8px #a98bff}
+body.backdrop-aurora .ad-dot.d1{left:23.5%;top:12%}
+body.backdrop-aurora .ad-dot.d2{left:78.5%;top:16%;background:#7fd8ff;box-shadow:0 0 8px #7fd8ff}
+body.backdrop-aurora .ad-dot.d3{left:71%;top:47%;width:7px;height:7px}
+
+/* 3D pastel harf taşları */
+body.backdrop-aurora #setupScreen .home-floating-tiles{left:0;top:0;width:100%;height:100%;transform:none}
+body.backdrop-aurora #setupScreen .home-tile{
+  width:clamp(42px,4.4vw,54px);height:clamp(42px,4.4vw,54px);border-radius:12px;
+  font:800 clamp(20px,2.1vw,26px)/1 Manrope,sans-serif;border:0;
+  background:linear-gradient(160deg,var(--t1),var(--t2));color:var(--ink);
+  box-shadow:0 5px 0 var(--t3),0 14px 22px #14125a70,inset 0 2px 0 #ffffffb0;
+}
+body.backdrop-aurora #setupScreen .home-tile::after{content:"";position:absolute;top:22%;width:clamp(26px,3vw,40px);height:56%;opacity:.55;background:repeating-linear-gradient(180deg,#fff 0 3px,transparent 3px 8px);pointer-events:none}
+body.backdrop-aurora #setupScreen .tile-t,body.backdrop-aurora #setupScreen .tile-e,body.backdrop-aurora #setupScreen .tile-u{right:auto}
+body.backdrop-aurora #setupScreen .tile-o,body.backdrop-aurora #setupScreen .tile-y,body.backdrop-aurora #setupScreen .tile-s{left:auto}
+body.backdrop-aurora #setupScreen .tile-t::after,body.backdrop-aurora #setupScreen .tile-e::after,body.backdrop-aurora #setupScreen .tile-u::after{left:calc(100% + 8px);-webkit-mask:linear-gradient(90deg,#000,transparent);mask:linear-gradient(90deg,#000,transparent)}
+body.backdrop-aurora #setupScreen .tile-o::after,body.backdrop-aurora #setupScreen .tile-y::after,body.backdrop-aurora #setupScreen .tile-s::after{right:calc(100% + 8px);-webkit-mask:linear-gradient(270deg,#000,transparent);mask:linear-gradient(270deg,#000,transparent)}
+body.backdrop-aurora #setupScreen .tile-t{left:26%;top:19%;--rot:-12deg;--t1:#ffffff;--t2:#dfe6f6;--t3:#a7b3d4;--ink:#3a4c84}
+body.backdrop-aurora #setupScreen .tile-e{left:19.5%;top:38%;--rot:-16deg;--t1:#ff9aa8;--t2:#f2607e;--t3:#b8395a;--ink:#7a1838}
+body.backdrop-aurora #setupScreen .tile-u{left:26%;top:57%;--rot:-14deg;--t1:#ffe58a;--t2:#f7bf3c;--t3:#c48714;--ink:#7a4808}
+body.backdrop-aurora #setupScreen .tile-o{right:26%;top:20%;--rot:14deg;--t1:#ffffff;--t2:#dfe6f6;--t3:#a7b3d4;--ink:#3a4c84}
+body.backdrop-aurora #setupScreen .tile-y{right:19.5%;top:38%;--rot:12deg;--t1:#ffe58a;--t2:#f7bf3c;--t3:#c48714;--ink:#7a4808}
+body.backdrop-aurora #setupScreen .tile-s{right:26%;top:57%;--rot:-10deg;--t1:#8ff0e0;--t2:#3cc5b8;--t3:#1f8a84;--ink:#0f5450}
+
+/* Oyuncu kartı ve köşe düğmeleri */
+body.backdrop-aurora #setupScreen .aurora-player{display:flex;position:absolute;z-index:5;top:clamp(10px,2vh,18px);left:clamp(12px,2vw,24px);align-items:center;gap:10px;min-width:170px;padding:7px 14px 7px 8px;border:1.5px solid #8eb2ff66;border-radius:13px;background:linear-gradient(180deg,#2c3aa8e6,#1f2a86e6);box-shadow:0 8px 20px #12105a66,inset 0 1px #ffffff30}
+body.backdrop-aurora .aurora-avatar{width:32px;height:32px;flex:none;border-radius:50%;overflow:hidden;box-shadow:0 0 0 2px #cfe0ff}
+body.backdrop-aurora .aurora-avatar svg{display:block;width:100%;height:100%}
+body.backdrop-aurora .aurora-player-copy{display:flex;flex-direction:column;gap:4px;flex:1}
+body.backdrop-aurora .aurora-player-copy strong{font:800 13px/1 Manrope,sans-serif;color:#fff}
+body.backdrop-aurora .aurora-xp{display:flex;align-items:center;gap:6px}
+body.backdrop-aurora .aurora-xp small{font:700 9px/1 "DM Sans",sans-serif;color:#b9c8ff}
+body.backdrop-aurora .aurora-xp-bar{flex:1;height:6px;border-radius:99px;background:#121a5c;overflow:hidden}
+body.backdrop-aurora .aurora-xp-bar i{display:block;height:100%;width:6%;border-radius:inherit;background:linear-gradient(90deg,#2bd6f2,#5c8cff);transition:width .5s}
+body.backdrop-aurora .home-corner-btn{width:38px;height:38px;border-radius:11px;border:1.5px solid #ffffff40;background:#ffffff1c;box-shadow:0 6px 14px #12105a55,inset 0 1px #ffffff30}
+body.backdrop-aurora .home-corner-btn:hover{border-color:#ffffff80;box-shadow:0 8px 18px #12105a77}
+
+/* Logo, kıvılcımlar, kurdele */
+body.backdrop-aurora #setupScreen .lobby-heading{position:relative;width:max-content;max-width:100%;gap:6px}
+body.backdrop-aurora #zenoFill stop:nth-child(1){stop-color:#fff3a6}
+body.backdrop-aurora #zenoFill stop:nth-child(2){stop-color:#ffc84a}
+body.backdrop-aurora #zenoFill stop:nth-child(3){stop-color:#f78a2c}
+body.backdrop-aurora #zenoOuterStroke stop:nth-child(1){stop-color:#9be8ff}
+body.backdrop-aurora #zenoOuterStroke stop:nth-child(2){stop-color:#4f8ef0}
+body.backdrop-aurora #zenoOuterStroke stop:nth-child(3){stop-color:#7a5ae6}
+body.backdrop-aurora #setupScreen .lobby-heading .aurora-spark{display:block;position:absolute;pointer-events:none}
+body.backdrop-aurora .aurora-spark.s1{width:20px;right:calc(50% + clamp(96px,11.5vw,136px));top:0}
+body.backdrop-aurora .aurora-spark.s2{width:12px;right:calc(50% + clamp(108px,13vw,152px));top:34px}
+body.backdrop-aurora .aurora-spark.s3{width:11px;left:calc(50% + clamp(92px,11vw,130px));top:40px}
+body.backdrop-aurora #setupScreen .lobby-heading .aurora-bulb{display:block;position:absolute;width:30px;left:calc(50% + clamp(98px,11.8vw,140px));top:-4px;transform:rotate(12deg);filter:drop-shadow(0 0 10px #ffd34d80);overflow:visible}
+body.backdrop-aurora #setupScreen .lobby-heading strong{
+  position:relative;padding:6px 28px;border:1.5px solid #b4ccff;border-radius:4px;
+  background:linear-gradient(180deg,#6a8bf6,#3d58cc);color:#fff;
+  font:700 clamp(12px,1.25vw,14px)/1.2 "DM Sans",sans-serif;text-shadow:0 1px 3px #1c2a8a;
+  box-shadow:0 6px 14px #16126066,inset 0 1px #ffffff55;
+}
+body.backdrop-aurora #setupScreen .lobby-heading strong i{color:#fff;margin:0 6px}
+body.backdrop-aurora #setupScreen .lobby-heading strong::before,
+body.backdrop-aurora #setupScreen .lobby-heading strong::after{content:"";position:absolute;z-index:-1;top:6px;width:26px;height:100%;background:#2b3c9e}
+body.backdrop-aurora #setupScreen .lobby-heading strong::before{left:-18px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,38% 50%)}
+body.backdrop-aurora #setupScreen .lobby-heading strong::after{right:-18px;clip-path:polygon(0 0,100% 0,62% 50%,100% 100%,0 100%)}
+
+/* Harf çarkı */
+body.backdrop-aurora #setupScreen.lobby-screen{gap:clamp(6px,1.6vh,18px);padding-top:clamp(10px,2.4vh,26px);padding-bottom:calc(64px + clamp(6px,1.6vh,16px) + env(safe-area-inset-bottom))}
+body.backdrop-aurora #setupScreen .home-arena{width:clamp(170px,calc(100svh - 226px),380px);filter:drop-shadow(0 0 26px #5ad4ff66) drop-shadow(0 14px 28px #12105a99)}
+body.backdrop-aurora .aurora-chip-face{fill:url(#auroraChip);stroke:#8fd0ff;stroke-width:1.2;transition:fill .3s,filter .3s}
+body.backdrop-aurora .aurora-chip text{fill:#fff;font:800 12px/1 Manrope,sans-serif;pointer-events:none}
+body.backdrop-aurora .aurora-chip.current .aurora-chip-face{fill:url(#auroraChipOn);stroke:#e9feff;stroke-width:1.6;filter:drop-shadow(0 0 7px #5af0ff)}
+body.backdrop-aurora .aurora-chip.current text{fill:#0a3566}
+body.backdrop-aurora #setupScreen .play-core{
+  width:56%;gap:2px;border:0;
+  background:radial-gradient(circle at 50% 28%,#ffc070 0%,#ff9a2e 40%,#f0700f 78%,#c94f06 100%);
+  box-shadow:0 0 0 5px #f4f8ff,0 0 0 8px #7fd4ff80,0 0 30px #ff9a2e99,inset 0 4px 8px #ffe0b0,inset 0 -10px 16px #9b3c0080;
+}
+body.backdrop-aurora #setupScreen .play-core:hover{transform:scale(1.04);box-shadow:0 0 0 5px #fff,0 0 0 9px #7fd4ffaa,0 0 40px #ffb04ccc,inset 0 4px 8px #ffe0b0,inset 0 -10px 16px #9b3c0080}
+body.backdrop-aurora #setupScreen .play-core .aurora-play-icon{display:block;position:relative;z-index:1;width:36%;height:auto;filter:drop-shadow(0 2px 3px #9b3c00aa)}
+body.backdrop-aurora #setupScreen .play-core strong{font:800 clamp(17px,2.4vh,22px)/1 Manrope,sans-serif;letter-spacing:.5px;text-shadow:0 2px 4px #9b3c00cc}
+
+/* Alt kartlar */
+body.backdrop-aurora #setupScreen .home-dashboard{width:min(100%,660px);gap:12px;padding-left:0}
+body.backdrop-aurora #setupScreen .home-stat{min-height:54px;padding:9px 46px 9px 12px;border-radius:12px;border-width:1.5px;border-style:solid;overflow:visible;backdrop-filter:none}
+body.backdrop-aurora #setupScreen .home-stat-icon{display:none}
+body.backdrop-aurora #setupScreen .home-stat-copy{gap:3px}
+body.backdrop-aurora #setupScreen .home-stat-copy small{font:800 10px/1.1 "DM Sans",sans-serif;letter-spacing:.5px}
+body.backdrop-aurora #setupScreen .home-stat-copy strong{font:800 12.5px/1.2 Manrope,sans-serif;color:#fff;letter-spacing:-.1px}
+body.backdrop-aurora #setupScreen #homeBestScore{font:800 19px/1.05 Manrope,sans-serif;color:#fff}
+body.backdrop-aurora #setupScreen .home-stat .aurora-card-art{display:block;position:absolute;right:6px;top:50%;width:44px;transform:translateY(-58%);filter:drop-shadow(0 6px 8px #0d0d4a70);pointer-events:none}
+body.backdrop-aurora #setupScreen .home-stat.stat-story{border-color:#46e6d6;background:linear-gradient(120deg,#139096 0%,#126089 100%);box-shadow:0 10px 22px #0a2a5a66,inset 0 1px #b6fff466}
+body.backdrop-aurora #setupScreen .home-stat.stat-story small{color:#a5fff2}
+body.backdrop-aurora #setupScreen .home-stat.stat-story .home-stat-bar{display:block!important;width:82%;height:6px;margin-top:3px;border-radius:99px;background:#0a3d55;overflow:hidden}
+body.backdrop-aurora #setupScreen .home-stat.stat-story .home-stat-bar i{display:block;height:100%;min-width:6%;border-radius:inherit;background:linear-gradient(90deg,#5ff7dc,#2bc0ff)}
+body.backdrop-aurora #setupScreen .home-stat.stat-reward{border-color:#ff7ad4;background:linear-gradient(120deg,#9a34a2 0%,#5d2c96 100%);box-shadow:0 10px 22px #2a0a5a66,inset 0 1px #ffc6f066}
+body.backdrop-aurora #setupScreen .home-stat.stat-reward small{color:#ffc4ef}
+body.backdrop-aurora #setupScreen .home-stat.stat-best{border-color:#ffcc55;background:linear-gradient(120deg,#9a6624 0%,#6c4a3a 100%);box-shadow:0 10px 22px #3a1a0a66,inset 0 1px #ffe7a866}
+body.backdrop-aurora #setupScreen .home-stat.stat-best small{color:#ffe29a}
+
+/* Alt menü */
+body.backdrop-aurora #lobbyNav.lobby-nav{height:calc(58px + env(safe-area-inset-bottom));border-top:1px solid #3a4fb0;background:linear-gradient(180deg,#1e2470f5,#151a58fa);box-shadow:0 -8px 24px #0c0c4080}
+body.backdrop-aurora #lobbyNav.lobby-nav button{color:#a7b4e6}
+body.backdrop-aurora #lobbyNav.lobby-nav button:hover{color:#fff}
+body.backdrop-aurora #lobbyNav.lobby-nav button.active{color:#fff;background:linear-gradient(180deg,#3a5fd0 0%,#2a45b0 100%);box-shadow:inset 0 1px #ffffff2e}
+body.backdrop-aurora #lobbyNav.lobby-nav button.active::before{left:0;right:0;height:3px;border-radius:0;background:#4ee6ff;box-shadow:0 0 12px #4ee6ff}
+body.backdrop-aurora #lobbyNav.lobby-nav button.active svg{filter:none}
+
+@media(max-width:760px){
+  body.backdrop-aurora .ad-q1,body.backdrop-aurora .ad-q2,body.backdrop-aurora .ad-q3,body.backdrop-aurora .ad-plane,body.backdrop-aurora .ad-note,body.backdrop-aurora .ad-check,body.backdrop-aurora .ad-chat{display:none}
+  body.backdrop-aurora #setupScreen .home-tile::after{display:none}
+  body.backdrop-aurora #setupScreen .tile-t,body.backdrop-aurora #setupScreen .tile-u{left:6%}
+  body.backdrop-aurora #setupScreen .tile-o,body.backdrop-aurora #setupScreen .tile-s{right:6%}
+  body.backdrop-aurora #setupScreen .home-dashboard{grid-template-columns:1fr;max-width:380px}
+  body.backdrop-aurora #setupScreen.lobby-screen{padding-top:64px}
+  body.backdrop-aurora #setupScreen .lobby-heading .aurora-bulb{display:none}
+}
+
+@media(prefers-reduced-motion:reduce){
+  body.backdrop-aurora *,body.backdrop-aurora *::before,body.backdrop-aurora *::after{animation-duration:.01ms!important;animation-iteration-count:1!important}
+}

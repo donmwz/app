@@ -1,0 +1,965 @@
+{
+  "kolay": [
+    {
+      "harf": "A",
+      "soru": "Dünya atmosferinde hacim olarak en çok bulunan gaz hangisidir?",
+      "dogru_cevap": "Azot",
+      "secenekler": [
+        "Azot",
+        "Argon",
+        "Amonyak",
+        "Asetilen"
+      ]
+    },
+    {
+      "harf": "B",
+      "soru": "Elektrik kablolarında yaygın kullanılan, kırmızımsı renkli iletken metal hangisidir?",
+      "dogru_cevap": "Bakır",
+      "secenekler": [
+        "Bakır",
+        "Bizmut",
+        "Berilyum",
+        "Baryum"
+      ]
+    },
+    {
+      "harf": "C",
+      "soru": "Kum, soda ve kireçtaşının yüksek ısıda eritilmesiyle elde edilen şeffaf ve kırılgan madde hangisidir?",
+      "dogru_cevap": "Cam",
+      "secenekler": [
+        "Cam",
+        "Cıva",
+        "Cüruf",
+        "Cevher"
+      ]
+    },
+    {
+      "harf": "Ç",
+      "soru": "Hücrenin yönetim merkezi olan ve kalıtım bilgisini barındıran bölüm hangisidir?",
+      "dogru_cevap": "Çekirdek",
+      "secenekler": [
+        "Çekirdek",
+        "Çeper",
+        "Çiçek tozu",
+        "Çözelti"
+      ]
+    },
+    {
+      "harf": "D",
+      "soru": "Havadaki su buharının buz taneleri hâlinde yeryüzüne düşmesi olayı hangisidir?",
+      "dogru_cevap": "Dolu",
+      "secenekler": [
+        "Dolu",
+        "Don",
+        "Damla",
+        "Duman"
+      ]
+    },
+    {
+      "harf": "E",
+      "soru": "Gece ile gündüzün eşit olduğu 21 Mart ve 23 Eylül'e ne ad verilir?",
+      "dogru_cevap": "Ekinoks",
+      "secenekler": [
+        "Ekinoks",
+        "Ekvator",
+        "Eksen",
+        "Eliptik"
+      ]
+    },
+    {
+      "harf": "F",
+      "soru": "Bitkilerin güneş ışığı, su ve karbondioksit kullanarak besin ve oksijen üretmesi olayı hangisidir?",
+      "dogru_cevap": "Fotosentez",
+      "secenekler": [
+        "Fotosentez",
+        "Fermantasyon",
+        "Fisyon",
+        "Fosilleşme"
+      ]
+    },
+    {
+      "harf": "G",
+      "soru": "Güneş Sistemi'nin merkezinde bulunan ve kendi ışığını üreten gök cismi hangisidir?",
+      "dogru_cevap": "Güneş",
+      "secenekler": [
+        "Güneş",
+        "Gezegen",
+        "Galaksi",
+        "Göktaşı"
+      ]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "Sabah erken saatlerde çimenlerin üzerinde görülen küçük su damlacıklarına ne ad verilir?",
+      "dogru_cevap": "Çiğ",
+      "secenekler": [
+        "Çiğ",
+        "Çığ",
+        "Sağanak",
+        "Buğu"
+      ]
+    },
+    {
+      "harf": "H",
+      "soru": "Canlıların yapı ve görev bakımından en küçük birimi hangisidir?",
+      "dogru_cevap": "Hücre",
+      "secenekler": [
+        "Hücre",
+        "Hormon",
+        "Hemoglobin",
+        "Hava"
+      ]
+    },
+    {
+      "harf": "I",
+      "soru": "Sıcak bir çay bardağını tuttuğumuzda elimize geçen enerji türü hangisidir?",
+      "dogru_cevap": "Isı",
+      "secenekler": [
+        "Isı",
+        "Işık",
+        "Ses",
+        "Itme"
+      ]
+    },
+    {
+      "harf": "İ",
+      "soru": "Besinlerdeki yararlı maddelerin kana en çok geçtiği sindirim organı hangisidir?",
+      "dogru_cevap": "İnce bağırsak",
+      "secenekler": [
+        "İnce bağırsak",
+        "Kalın bağırsak",
+        "Mide",
+        "Yemek borusu"
+      ]
+    },
+    {
+      "harf": "J",
+      "soru": "Güneş Sistemi'nin en büyük gezegeni hangisidir?",
+      "dogru_cevap": "Jüpiter",
+      "secenekler": [
+        "Jüpiter",
+        "Satürn",
+        "Uranüs",
+        "Neptün"
+      ]
+    },
+    {
+      "harf": "K",
+      "soru": "Kanı vücuda pompalayan organımız hangisidir?",
+      "dogru_cevap": "Kalp",
+      "secenekler": [
+        "Kalp",
+        "Karaciğer",
+        "Kas",
+        "Kemik"
+      ]
+    },
+    {
+      "harf": "L",
+      "soru": "Yanardağ patlarken yeryüzüne çıkan erimiş kayaca ne ad verilir?",
+      "dogru_cevap": "Lav",
+      "secenekler": [
+        "Lav",
+        "Magma",
+        "Kül",
+        "Cüruf"
+      ]
+    },
+    {
+      "harf": "M",
+      "soru": "\"Kızıl Gezegen\" olarak bilinen gezegen hangisidir?",
+      "dogru_cevap": "Mars",
+      "secenekler": [
+        "Mars",
+        "Merkür",
+        "Venüs",
+        "Jüpiter"
+      ]
+    },
+    {
+      "harf": "N",
+      "soru": "Güneş'e en uzak gezegen hangisidir?",
+      "dogru_cevap": "Neptün",
+      "secenekler": [
+        "Neptün",
+        "Uranüs",
+        "Satürn",
+        "Plüton"
+      ]
+    },
+    {
+      "harf": "O",
+      "soru": "Solunum için gerekli olan ve yanmayı da sağlayan gaz hangisidir?",
+      "dogru_cevap": "Oksijen",
+      "secenekler": [
+        "Oksijen",
+        "Ozon",
+        "Hidrojen",
+        "Helyum"
+      ]
+    },
+    {
+      "harf": "Ö",
+      "soru": "Sekiz bacaklı olan ve ağ örebilen, böcek olmayan canlı hangisidir?",
+      "dogru_cevap": "Örümcek",
+      "secenekler": [
+        "Örümcek",
+        "Karınca",
+        "Arı",
+        "Sinek"
+      ]
+    },
+    {
+      "harf": "P",
+      "soru": "Kimyasal enerjiyi elektrik enerjisine dönüştüren devre elemanı hangisidir?",
+      "dogru_cevap": "Pil",
+      "secenekler": [
+        "Pil",
+        "Priz",
+        "Pano",
+        "Pervane"
+      ]
+    },
+    {
+      "harf": "R",
+      "soru": "Havanın yatay yönde hareket etmesine ne ad verilir?",
+      "dogru_cevap": "Rüzgâr",
+      "secenekler": [
+        "Rüzgâr",
+        "Sis",
+        "Bulut",
+        "Dolu"
+      ]
+    },
+    {
+      "harf": "S",
+      "soru": "Halkalarıyla ünlü olan, Jüpiter'den sonra en büyük ikinci gezegen hangisidir?",
+      "dogru_cevap": "Satürn",
+      "secenekler": [
+        "Satürn",
+        "Jüpiter",
+        "Uranüs",
+        "Neptün"
+      ]
+    },
+    {
+      "harf": "Ş",
+      "soru": "Bulutlardaki elektrik boşalması sırasında gökyüzünde görülen ışık olayı hangisidir?",
+      "dogru_cevap": "Şimşek",
+      "secenekler": [
+        "Şimşek",
+        "Şafak",
+        "Şelale",
+        "Şebnem"
+      ]
+    },
+    {
+      "harf": "T",
+      "soru": "Sıcaklığı ölçmek için kullanılan alet hangisidir?",
+      "dogru_cevap": "Termometre",
+      "secenekler": [
+        "Termometre",
+        "Tansiyon aleti",
+        "Teleskop",
+        "Tartı"
+      ]
+    },
+    {
+      "harf": "U",
+      "soru": "Gezegenlerin çevresinde dolanan gök cisimlerine ne ad verilir?",
+      "dogru_cevap": "Uydu",
+      "secenekler": [
+        "Uydu",
+        "Yıldız",
+        "Göktaşı",
+        "Gezegen"
+      ]
+    },
+    {
+      "harf": "Ü",
+      "soru": "Canlıların kendi türünü devam ettirmesini sağlayan yaşamsal olay hangisidir?",
+      "dogru_cevap": "Üreme",
+      "secenekler": [
+        "Üreme",
+        "Solunum",
+        "Boşaltım",
+        "Beslenme"
+      ]
+    },
+    {
+      "harf": "V",
+      "soru": "Portakal ve limonda bol bulunan C gibi, vücudumuzun az miktarda ihtiyaç duyduğu besin öğesine ne denir?",
+      "dogru_cevap": "Vitamin",
+      "secenekler": [
+        "Vitamin",
+        "Mineral",
+        "Protein",
+        "Yağ"
+      ]
+    },
+    {
+      "harf": "Y",
+      "soru": "Cisimleri Dünya'nın merkezine doğru çeken kuvvet hangisidir?",
+      "dogru_cevap": "Yerçekimi",
+      "secenekler": [
+        "Yerçekimi",
+        "Sürtünme",
+        "Manyetizma",
+        "Elektrik"
+      ]
+    },
+    {
+      "harf": "Z",
+      "soru": "Hayvanları inceleyen bilim dalı hangisidir?",
+      "dogru_cevap": "Zooloji",
+      "secenekler": [
+        "Zooloji",
+        "Botanik",
+        "Jeoloji",
+        "Meteoroloji"
+      ]
+    }
+  ],
+  "orta": [
+    {
+      "harf": "A",
+      "soru": "Kalpten uzaklaşan kanı vücuda taşıyan, duvarı kalın ve esnek damarlara ne ad verilir?",
+      "dogru_cevap": "Atardamar",
+      "secenekler": [
+        "Atardamar",
+        "Toplardamar",
+        "Kılcal damar",
+        "Lenf damarı"
+      ]
+    },
+    {
+      "harf": "B",
+      "soru": "Atmosfer basıncını ölçmekte kullanılan alet hangisidir?",
+      "dogru_cevap": "Barometre",
+      "secenekler": [
+        "Barometre",
+        "Termometre",
+        "Higrometre",
+        "Anemometre"
+      ]
+    },
+    {
+      "harf": "C",
+      "soru": "Güneş Sistemi'nde asteroit kuşağında bulunan cüce gezegen hangisidir?",
+      "dogru_cevap": "Ceres",
+      "secenekler": [
+        "Ceres",
+        "Eris",
+        "Haumea",
+        "Plüton"
+      ]
+    },
+    {
+      "harf": "Ç",
+      "soru": "Bitkilerde tozlaşmanın gerçekleştiği ve üreme organlarını taşıyan yapı hangisidir?",
+      "dogru_cevap": "Çiçek",
+      "secenekler": [
+        "Çiçek",
+        "Kök",
+        "Gövde",
+        "Yaprak"
+      ]
+    },
+    {
+      "harf": "D",
+      "soru": "Hücrelerde kalıtsal bilgiyi taşıyan DNA'nın açılımı nedir?",
+      "dogru_cevap": "Deoksiribonükleik asit",
+      "secenekler": [
+        "Deoksiribonükleik asit",
+        "Dioksiribonükleik asit",
+        "Deoksiriboz amino asit",
+        "Dehidrojenaz nükleik asit"
+      ]
+    },
+    {
+      "harf": "E",
+      "soru": "Einstein'ın ünlü E = mc² denkleminde E neyi ifade eder?",
+      "dogru_cevap": "Enerji",
+      "secenekler": [
+        "Enerji",
+        "Elektrik",
+        "Elektron",
+        "Eylemsizlik"
+      ]
+    },
+    {
+      "harf": "F",
+      "soru": "Güneş'te enerji üreten, hidrojen çekirdeklerinin birleşerek helyum oluşturması olayı hangisidir?",
+      "dogru_cevap": "Füzyon",
+      "secenekler": [
+        "Füzyon",
+        "Fisyon",
+        "Fermantasyon",
+        "Fosilleşme"
+      ]
+    },
+    {
+      "harf": "G",
+      "soru": "Kalıtsal bilgiyi taşıyan ve bir özelliği belirleyen DNA parçasına ne ad verilir?",
+      "dogru_cevap": "Gen",
+      "secenekler": [
+        "Gen",
+        "Gamet",
+        "Genom",
+        "Glikoz"
+      ]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "Newton (N) birimiyle ölçülen ve cisme etki eden yerçekimi kuvvetinin büyüklüğü olan nicelik hangisidir?",
+      "dogru_cevap": "Ağırlık",
+      "secenekler": [
+        "Ağırlık",
+        "Yoğunluk",
+        "Doğrusal hız",
+        "Bağıl nem"
+      ]
+    },
+    {
+      "harf": "H",
+      "soru": "Alyuvarlarda bulunan, oksijeni taşıyan demirli protein hangisidir?",
+      "dogru_cevap": "Hemoglobin",
+      "secenekler": [
+        "Hemoglobin",
+        "Hormon",
+        "Histon",
+        "Heparin"
+      ]
+    },
+    {
+      "harf": "I",
+      "soru": "Işığın bir yılda aldığı yola eşit olan ve gök cisimlerinin uzaklığını ifade etmekte kullanılan birim hangisidir?",
+      "dogru_cevap": "Işık yılı",
+      "secenekler": [
+        "Işık yılı",
+        "Işık saniyesi",
+        "Parsek",
+        "Astronomik birim"
+      ]
+    },
+    {
+      "harf": "İ",
+      "soru": "Kandaki şeker (glikoz) seviyesini düzenleyen ve pankreastan salgılanan hormon hangisidir?",
+      "dogru_cevap": "İnsülin",
+      "secenekler": [
+        "İnsülin",
+        "Adrenalin",
+        "Tiroksin",
+        "Östrojen"
+      ]
+    },
+    {
+      "harf": "J",
+      "soru": "Yer kabuğunu, kayaçları ve yer şekillerini inceleyen bilim dalı hangisidir?",
+      "dogru_cevap": "Jeoloji",
+      "secenekler": [
+        "Jeoloji",
+        "Meteoroloji",
+        "Astronomi",
+        "Ekoloji"
+      ]
+    },
+    {
+      "harf": "K",
+      "soru": "Bitki hücrelerinde fotosentezin gerçekleştiği organel hangisidir?",
+      "dogru_cevap": "Kloroplast",
+      "secenekler": [
+        "Kloroplast",
+        "Koful",
+        "Kromozom",
+        "Lizozom"
+      ]
+    },
+    {
+      "harf": "L",
+      "soru": "Hücre içi sindirimi sağlayan sindirim enzimlerini taşıyan organel hangisidir?",
+      "dogru_cevap": "Lizozom",
+      "secenekler": [
+        "Lizozom",
+        "Ribozom",
+        "Koful",
+        "Golgi cisimciği"
+      ]
+    },
+    {
+      "harf": "M",
+      "soru": "Hücrede enerji (ATP) üretimini sağlayan ve hücrenin \"enerji santrali\" sayılan organel hangisidir?",
+      "dogru_cevap": "Mitokondri",
+      "secenekler": [
+        "Mitokondri",
+        "Ribozom",
+        "Lizozom",
+        "Koful"
+      ]
+    },
+    {
+      "harf": "N",
+      "soru": "Atom çekirdeğinde bulunan ve elektrik yükü taşımayan parçacık hangisidir?",
+      "dogru_cevap": "Nötron",
+      "secenekler": [
+        "Nötron",
+        "Proton",
+        "Elektron",
+        "Pozitron"
+      ]
+    },
+    {
+      "harf": "O",
+      "soru": "Suyun yarı geçirgen bir zardan, az yoğun ortamdan çok yoğun ortama geçişine ne ad verilir?",
+      "dogru_cevap": "Osmoz",
+      "secenekler": [
+        "Osmoz",
+        "Difüzyon",
+        "Fotosentez",
+        "Solunum"
+      ]
+    },
+    {
+      "harf": "Ö",
+      "soru": "Güneş dışındaki bir yıldızın çevresinde dolanan gezegenlere ne ad verilir?",
+      "dogru_cevap": "Ötegezegen",
+      "secenekler": [
+        "Ötegezegen",
+        "Cüce gezegen",
+        "Yıldız kümesi",
+        "Kuyruklu yıldız"
+      ]
+    },
+    {
+      "harf": "P",
+      "soru": "Kanın sıvı kısmını oluşturan, su ve çözünmüş maddelerden meydana gelen bileşen hangisidir?",
+      "dogru_cevap": "Plazma",
+      "secenekler": [
+        "Plazma",
+        "Alyuvar",
+        "Akyuvar",
+        "Kan pulcuğu"
+      ]
+    },
+    {
+      "harf": "R",
+      "soru": "Kararsız atom çekirdeklerinin parçacık veya ışın yayarak bozunması olayına ne ad verilir?",
+      "dogru_cevap": "Radyoaktivite",
+      "secenekler": [
+        "Radyoaktivite",
+        "Rezonans",
+        "Refleks",
+        "Radyoloji"
+      ]
+    },
+    {
+      "harf": "S",
+      "soru": "Depremlerde yer hareketlerini kaydeden alet hangisidir?",
+      "dogru_cevap": "Sismograf",
+      "secenekler": [
+        "Sismograf",
+        "Stetoskop",
+        "Spektrometre",
+        "Sonar"
+      ]
+    },
+    {
+      "harf": "Ş",
+      "soru": "Işığın büyük bölümünü geçirerek arkasındaki cisimlerin net görülmesini sağlayan maddeler için kullanılan terim hangisidir?",
+      "dogru_cevap": "Şeffaf",
+      "secenekler": [
+        "Şeffaf",
+        "Yarı saydam",
+        "Mat",
+        "Opak"
+      ]
+    },
+    {
+      "harf": "T",
+      "soru": "Deprem veya denizaltı yanardağ patlaması sonucu oluşan dev deniz dalgası hangisidir?",
+      "dogru_cevap": "Tsunami",
+      "secenekler": [
+        "Tsunami",
+        "Tayfun",
+        "Tornado",
+        "Türbülans"
+      ]
+    },
+    {
+      "harf": "U",
+      "soru": "Güneş'ten gelen, bronzlaşmaya ve cilt yanığına yol açan gözle görülmeyen ışınlar hangisidir?",
+      "dogru_cevap": "Ultraviyole (mor ötesi) ışınlar",
+      "secenekler": [
+        "Ultraviyole (mor ötesi) ışınlar",
+        "Kızıl ötesi ışınlar",
+        "X-ışınları",
+        "Radyo dalgaları"
+      ]
+    },
+    {
+      "harf": "Ü",
+      "soru": "Karaciğerde protein yıkımıyla oluşan ve idrarla atılan azotlu atık madde hangisidir?",
+      "dogru_cevap": "Üre",
+      "secenekler": [
+        "Üre",
+        "Safra",
+        "Glikoz",
+        "Kolesterol"
+      ]
+    },
+    {
+      "harf": "V",
+      "soru": "Elektriksel potansiyel farkının (gerilimin) SI birimi hangisidir?",
+      "dogru_cevap": "Volt",
+      "secenekler": [
+        "Volt",
+        "Vat",
+        "Amper",
+        "Ohm"
+      ]
+    },
+    {
+      "harf": "Y",
+      "soru": "Gaz hâlindeki bir maddenin sıvı hâle geçmesi olayına ne ad verilir?",
+      "dogru_cevap": "Yoğuşma",
+      "secenekler": [
+        "Yoğuşma",
+        "Erime",
+        "Buharlaşma",
+        "Süblimleşme"
+      ]
+    },
+    {
+      "harf": "Z",
+      "soru": "Döllenmiş yumurta hücresine ne ad verilir?",
+      "dogru_cevap": "Zigot",
+      "secenekler": [
+        "Zigot",
+        "Sperm",
+        "Embriyo",
+        "Gamet"
+      ]
+    }
+  ],
+  "zor": [
+    {
+      "harf": "A",
+      "soru": "Bir mol maddede bulunan tanecik sayısını veren yaklaşık 6,02 × 10²³ değerindeki sabit hangisidir?",
+      "dogru_cevap": "Avogadro sayısı",
+      "secenekler": [
+        "Avogadro sayısı",
+        "Planck sabiti",
+        "Boltzmann sabiti",
+        "Faraday sabiti"
+      ]
+    },
+    {
+      "harf": "B",
+      "soru": "Evrenin yaklaşık 13,8 milyar yıl önce çok sıcak ve yoğun bir hâlden genişlemeye başladığını açıklayan kuram hangisidir?",
+      "dogru_cevap": "Büyük Patlama",
+      "secenekler": [
+        "Büyük Patlama",
+        "Kararlı Hâl Kuramı",
+        "Salınımlı Evren",
+        "Büyük Çöküş"
+      ]
+    },
+    {
+      "harf": "C",
+      "soru": "Genlerin hassas biçimde düzenlenmesini sağlayan ve 2020 Nobel Kimya Ödülü'ne konu olan teknoloji hangisidir?",
+      "dogru_cevap": "CRISPR",
+      "secenekler": [
+        "CRISPR",
+        "PCR",
+        "ELISA",
+        "Western blot"
+      ]
+    },
+    {
+      "harf": "Ç",
+      "soru": "Tuzlu su gibi, bir maddenin başka bir madde içinde moleküler düzeyde dağıldığı homojen karışıma ne ad verilir?",
+      "dogru_cevap": "Çözelti",
+      "secenekler": [
+        "Çözelti",
+        "Süspansiyon",
+        "Emülsiyon",
+        "Alaşım"
+      ]
+    },
+    {
+      "harf": "D",
+      "soru": "Hareketli bir kaynaktan gelen dalganın frekansının, gözlemciye göre değişmesine ne ad verilir?",
+      "dogru_cevap": "Doppler etkisi",
+      "secenekler": [
+        "Doppler etkisi",
+        "Compton etkisi",
+        "Fotoelektrik etki",
+        "Zeeman etkisi"
+      ]
+    },
+    {
+      "harf": "E",
+      "soru": "Değişen manyetik alanın bir iletkende elektrik akımı oluşturması olayına ne ad verilir?",
+      "dogru_cevap": "Elektromanyetik indüksiyon",
+      "secenekler": [
+        "Elektromanyetik indüksiyon",
+        "Elektroliz",
+        "Elektrostatik çekim",
+        "Elektron yakalama"
+      ]
+    },
+    {
+      "harf": "F",
+      "soru": "Uranyum-235 gibi ağır çekirdeklerin nötron çarpmasıyla bölünmesi olayı, nükleer santrallerin temelidir. Bu olaya ne ad verilir?",
+      "dogru_cevap": "Fisyon",
+      "secenekler": [
+        "Fisyon",
+        "Füzyon",
+        "Fermantasyon",
+        "Fosforlanma"
+      ]
+    },
+    {
+      "harf": "G",
+      "soru": "Elektromanyetik tayfta en yüksek enerjili ışınlar hangisidir?",
+      "dogru_cevap": "Gama ışınları",
+      "secenekler": [
+        "Gama ışınları",
+        "X-ışınları",
+        "Mor ötesi ışınlar",
+        "Kızıl ötesi ışınlar"
+      ]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "Charles Darwin'in evrim kuramında, çevreye daha iyi uyum sağlayan bireylerin hayatta kalıp çoğalmasını açıklayan mekanizma hangisidir?",
+      "dogru_cevap": "Doğal seçilim",
+      "secenekler": [
+        "Doğal seçilim",
+        "Kalıtsal değişim",
+        "Doğrudan kalıtım",
+        "Çevresel değişim"
+      ]
+    },
+    {
+      "harf": "H",
+      "soru": "Frekansın SI birimi hangisidir?",
+      "dogru_cevap": "Hertz",
+      "secenekler": [
+        "Hertz",
+        "Henry",
+        "Hektar",
+        "Hektopaskal"
+      ]
+    },
+    {
+      "harf": "I",
+      "soru": "Güneş'ten Dünya'ya enerjinin boşluktan geçerek ulaşmasını sağlayan ısı yayılma yöntemi hangisidir?",
+      "dogru_cevap": "Işınım",
+      "secenekler": [
+        "Işınım",
+        "İletim",
+        "Taşınım",
+        "Yoğuşma"
+      ]
+    },
+    {
+      "harf": "İ",
+      "soru": "Proton sayıları aynı, nötron sayıları farklı olan atomlara ne ad verilir?",
+      "dogru_cevap": "İzotop",
+      "secenekler": [
+        "İzotop",
+        "İzobar",
+        "İzoton",
+        "İyon"
+      ]
+    },
+    {
+      "harf": "J",
+      "soru": "Yerin derinliklerindeki ısıdan elde edilen yenilenebilir enerji türü hangisidir?",
+      "dogru_cevap": "Jeotermal enerji",
+      "secenekler": [
+        "Jeotermal enerji",
+        "Hidroelektrik enerji",
+        "Biyokütle enerjisi",
+        "Rüzgâr enerjisi"
+      ]
+    },
+    {
+      "harf": "K",
+      "soru": "Yerçekimi o kadar güçlüdür ki ışığın bile kaçamadığı, çok büyük yıldızların çökmesiyle oluşan gök cismi hangisidir?",
+      "dogru_cevap": "Kara delik",
+      "secenekler": [
+        "Kara delik",
+        "Kuasar",
+        "Kahverengi cüce",
+        "Kırmızı dev"
+      ]
+    },
+    {
+      "harf": "L",
+      "soru": "Kimyasal tepkimelerde toplam kütlenin korunduğunu ortaya koyan Fransız kimyacı kimdir?",
+      "dogru_cevap": "Lavoisier",
+      "secenekler": [
+        "Lavoisier",
+        "John Dalton",
+        "Joseph Priestley",
+        "Robert Boyle"
+      ]
+    },
+    {
+      "harf": "M",
+      "soru": "Doğalgazın ana bileşeni olan gaz hangisidir?",
+      "dogru_cevap": "Metan",
+      "secenekler": [
+        "Metan",
+        "Etan",
+        "Propan",
+        "Bütan"
+      ]
+    },
+    {
+      "harf": "N",
+      "soru": "DNA ve RNA moleküllerinin tekrar eden yapı birimine ne ad verilir?",
+      "dogru_cevap": "Nükleotit",
+      "secenekler": [
+        "Nükleotit",
+        "Nükleik asit",
+        "Nötrofil",
+        "Nöron"
+      ]
+    },
+    {
+      "harf": "O",
+      "soru": "Üç oksijen atomundan oluşan ve stratosferde mor ötesi ışınların büyük kısmını soğuran gaz hangisidir?",
+      "dogru_cevap": "Ozon",
+      "secenekler": [
+        "Ozon",
+        "Oksijen",
+        "Azot dioksit",
+        "Metan"
+      ]
+    },
+    {
+      "harf": "Ö",
+      "soru": "Sularda besin tuzlarının artmasıyla alglerin aşırı çoğalıp oksijeni tüketmesi olayına ne ad verilir?",
+      "dogru_cevap": "Ötrofikasyon",
+      "secenekler": [
+        "Ötrofikasyon",
+        "Osmoz",
+        "Oksidasyon",
+        "Ozonlaşma"
+      ]
+    },
+    {
+      "harf": "P",
+      "soru": "Basıncın SI birimi hangisidir?",
+      "dogru_cevap": "Paskal",
+      "secenekler": [
+        "Paskal",
+        "Newton",
+        "Joule",
+        "Vat"
+      ]
+    },
+    {
+      "harf": "R",
+      "soru": "Altın levha deneyiyle atomun merkezinde küçük ve yoğun bir çekirdek bulunduğunu gösteren bilim insanı kimdir?",
+      "dogru_cevap": "Rutherford",
+      "secenekler": [
+        "Rutherford",
+        "J. J. Thomson",
+        "Niels Bohr",
+        "John Dalton"
+      ]
+    },
+    {
+      "harf": "S",
+      "soru": "Çok kütleli bir yıldızın ömrünün sonunda büyük bir patlamayla parlaması olayına ne ad verilir?",
+      "dogru_cevap": "Süpernova",
+      "secenekler": [
+        "Süpernova",
+        "Nova",
+        "Pulsar",
+        "Kuasar"
+      ]
+    },
+    {
+      "harf": "Ş",
+      "soru": "Sesten hızlı uçan bir uçağın arkasında oluşan ve \"sonik patlama\" olarak duyulan ani basınç değişimine ne ad verilir?",
+      "dogru_cevap": "Şok dalgası",
+      "secenekler": [
+        "Şok dalgası",
+        "Yankı",
+        "Rezonans",
+        "Kırınım"
+      ]
+    },
+    {
+      "harf": "T",
+      "soru": "Manyetik akı yoğunluğunun SI birimi hangisidir?",
+      "dogru_cevap": "Tesla",
+      "secenekler": [
+        "Tesla",
+        "Weber",
+        "Gauss",
+        "Henry"
+      ]
+    },
+    {
+      "harf": "U",
+      "soru": "Dönme ekseni yörünge düzlemine neredeyse yatık olduğu için Güneş çevresinde yan yatarak dönen gezegen hangisidir?",
+      "dogru_cevap": "Uranüs",
+      "secenekler": [
+        "Uranüs",
+        "Neptün",
+        "Satürn",
+        "Jüpiter"
+      ]
+    },
+    {
+      "harf": "Ü",
+      "soru": "Frekansı 20.000 Hz'in üzerinde olduğu için insan kulağıyla duyulamayan ve tıpta görüntülemede kullanılan ses dalgaları hangisidir?",
+      "dogru_cevap": "Ültrason",
+      "secenekler": [
+        "Ültrason",
+        "İnfrason",
+        "Rezonans",
+        "Yankı"
+      ]
+    },
+    {
+      "harf": "V",
+      "soru": "Kendi başına metabolizması olmayan, yalnızca konak hücre içinde çoğalabilen ve antibiyotiklerden etkilenmeyen mikroskobik varlıklar hangisidir?",
+      "dogru_cevap": "Virüs",
+      "secenekler": [
+        "Virüs",
+        "Bakteri",
+        "Mantar",
+        "Protozoa"
+      ]
+    },
+    {
+      "harf": "Y",
+      "soru": "Silisyum ve germanyum gibi, iletkenliği iletken ile yalıtkan arasında olan ve transistörlerde kullanılan madde türü hangisidir?",
+      "dogru_cevap": "Yarı iletken",
+      "secenekler": [
+        "Yarı iletken",
+        "Süper iletken",
+        "Yalıtkan",
+        "Yarı saydam"
+      ]
+    },
+    {
+      "harf": "Z",
+      "soru": "Atom çekirdeğinde beta bozunmasından sorumlu olan temel kuvvet hangisidir?",
+      "dogru_cevap": "Zayıf nükleer kuvvet",
+      "secenekler": [
+        "Zayıf nükleer kuvvet",
+        "Güçlü nükleer kuvvet",
+        "Elektromanyetik kuvvet",
+        "Kütle çekim kuvveti"
+      ]
+    }
+  ]
+}

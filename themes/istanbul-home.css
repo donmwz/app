@@ -1,0 +1,149 @@
+/* Night to Istanbul — ana ekran, alt menü ve cami taçlı kutular. Yalnızca body.backdrop-istanbul açıkken uygulanır. */
+.istanbul-only{display:none}
+body.backdrop-istanbul{
+  --ist-crown:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 34'%3E%3Cg fill='%23141d48' stroke='%23e3bd72' stroke-width='1.6' stroke-linejoin='round'%3E%3Cpath d='M14 34V12L17 2L20 12V34'/%3E%3Cpath d='M100 34V12L103 2L106 12V34'/%3E%3Cpath d='M24 34Q24 20 40 20Q56 20 56 34'/%3E%3Cpath d='M64 34Q64 20 80 20Q96 20 96 34'/%3E%3Cpath d='M38 34Q38 9 60 8Q82 9 82 34'/%3E%3Cpath d='M60 8V3M12 18H22M98 18H108' fill='none'/%3E%3Ccircle cx='60' cy='2.4' r='1.9' fill='%23e3bd72' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --ist-crown-on:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 34'%3E%3Cg fill='%231c7c84' stroke='%23f6d891' stroke-width='1.6' stroke-linejoin='round'%3E%3Cpath d='M14 34V12L17 2L20 12V34'/%3E%3Cpath d='M100 34V12L103 2L106 12V34'/%3E%3Cpath d='M24 34Q24 20 40 20Q56 20 56 34'/%3E%3Cpath d='M64 34Q64 20 80 20Q96 20 96 34'/%3E%3Cpath d='M38 34Q38 9 60 8Q82 9 82 34'/%3E%3Cpath d='M60 8V3M12 18H22M98 18H108' fill='none'/%3E%3Ccircle cx='60' cy='2.4' r='1.9' fill='%23f6d891' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  --ist-box:linear-gradient(180deg,#141d48 0%,#0e1538 100%);
+  --ist-gold:#e3bd72;
+}
+
+/* Sahne */
+body.backdrop-istanbul #setupScreen .ist-scene{display:block;position:fixed;inset:0;z-index:0;pointer-events:none}
+body.backdrop-istanbul .ist-scene-svg{width:100%;height:100%;display:block}
+body.backdrop-istanbul #setupScreen.lobby-screen{background:#0b0f2e}
+
+/* Köşe düğmeleri */
+body.backdrop-istanbul .home-corner-btn{border:1.5px solid #e3bd7299;border-radius:11px;background:#0e1538d9;color:#f6e7c4;box-shadow:0 6px 14px #04061c80,inset 0 1px #fff3d626}
+body.backdrop-istanbul .home-corner-btn:hover{border-color:var(--ist-gold)}
+
+/* Logo ve alt başlık */
+body.backdrop-istanbul #zenoFill stop:nth-child(1){stop-color:#fff8dc}
+body.backdrop-istanbul #zenoFill stop:nth-child(2){stop-color:#f3cf7e}
+body.backdrop-istanbul #zenoFill stop:nth-child(3){stop-color:#c98a35}
+body.backdrop-istanbul #zenoOuterStroke stop:nth-child(1){stop-color:#8ff5ea}
+body.backdrop-istanbul #zenoOuterStroke stop:nth-child(2){stop-color:#2bb5ae}
+body.backdrop-istanbul #zenoOuterStroke stop:nth-child(3){stop-color:#1b4f8a}
+body.backdrop-istanbul .zeno-logo-casing{stroke:#0b1336}
+body.backdrop-istanbul .zeno-logo-glow{stroke:#ffcf7a55}
+body.backdrop-istanbul #setupScreen .lobby-heading strong{padding:5px 22px;border:1.5px solid #e3bd72b3;border-radius:999px;background:#0b1336cc;color:#f6e7c4;font:700 clamp(12px,1.25vw,14px)/1.2 "DM Sans",sans-serif;text-shadow:none;box-shadow:0 6px 16px #04061c80}
+body.backdrop-istanbul #setupScreen .lobby-heading strong i{color:#7ff3e8}
+
+/* Çark */
+body.backdrop-istanbul #setupScreen.lobby-screen{gap:clamp(6px,1.6vh,18px);padding-top:clamp(10px,2.4vh,26px);padding-bottom:calc(88px + clamp(6px,1.6vh,16px) + env(safe-area-inset-bottom))}
+body.backdrop-istanbul #setupScreen .home-arena{width:clamp(170px,calc(100svh - 282px),380px);filter:drop-shadow(0 0 26px #ffcf7a40) drop-shadow(0 14px 30px #04061cb3)}
+body.backdrop-istanbul .ist-tile-face{fill:url(#istTile);stroke:#e3bd72;stroke-width:1;transition:fill .3s,filter .3s}
+body.backdrop-istanbul .ist-tile text{fill:#f6e7c4;font:800 12px/1 Manrope,sans-serif;pointer-events:none}
+body.backdrop-istanbul .ist-tile.current .ist-tile-face{fill:url(#istTileOn);stroke:#fff4d2;stroke-width:1.4;filter:drop-shadow(0 0 7px #5ff0e0)}
+body.backdrop-istanbul .ist-tile.current text{fill:#073a40}
+body.backdrop-istanbul #setupScreen .play-core{width:52%;gap:3px;border:3px solid #f0cd7f;background:radial-gradient(circle at 50% 26%,#b4fff6 0%,#3ccdc2 34%,#178f95 70%,#0b4f62 100%);box-shadow:0 0 0 4px #0b1336,0 0 0 6px #e3bd72aa,0 0 30px #3ccdc280,inset 0 4px 10px #e0fffbb0,inset 0 -10px 18px #06303e99}
+body.backdrop-istanbul #setupScreen .play-core:hover{transform:scale(1.04);box-shadow:0 0 0 4px #0b1336,0 0 0 7px #f0cd7f,0 0 40px #3ccdc2b3,inset 0 4px 10px #e0fffbb0,inset 0 -10px 18px #06303e99}
+body.backdrop-istanbul #setupScreen .play-core .ist-play-star{display:block;position:relative;z-index:1;width:22%;height:auto;filter:drop-shadow(0 2px 3px #06303ecc)}
+body.backdrop-istanbul #setupScreen .play-core strong{color:#fff;text-shadow:0 2px 5px #06303ecc}
+
+/* Cami taçlı kutular */
+body.backdrop-istanbul #setupScreen .home-dashboard{gap:22px;margin-top:20px}
+body.backdrop-istanbul #setupScreen .home-stat{min-height:60px;padding-block:10px}
+body.backdrop-istanbul #setupScreen .home-stat{border:1.5px solid var(--ist-gold);border-radius:12px 12px 14px 14px;background:var(--ist-box);box-shadow:0 12px 26px #04061ca6,inset 0 1px #fff3d61f;backdrop-filter:none}
+body.backdrop-istanbul #setupScreen .home-stat::before{content:"";position:absolute;left:50%;bottom:calc(100% - 1.5px);width:104px;height:30px;transform:translateX(-50%);background:var(--ist-crown) center bottom/contain no-repeat;pointer-events:none}
+body.backdrop-istanbul #setupScreen .home-stat:hover{border-color:#f6d891;box-shadow:0 14px 30px #04061cc0,0 0 18px #e3bd7240}
+body.backdrop-istanbul #setupScreen .home-stat-icon{border:1.5px solid #f6d891!important;box-shadow:0 8px 16px #04061ca6,inset 0 2px 2px #ffffff70!important}
+body.backdrop-istanbul #setupScreen .stat-story .home-stat-icon{background:linear-gradient(160deg,#7ff3e8,#1f9f9c 60%,#126a74)!important}
+body.backdrop-istanbul #setupScreen .stat-reward .home-stat-icon{background:linear-gradient(160deg,#ff8a9a,#c8344c 60%,#8a1c32)!important}
+body.backdrop-istanbul #setupScreen .stat-best .home-stat-icon{background:linear-gradient(160deg,#fff0b0,#e3b354 60%,#a06a1e)!important}
+body.backdrop-istanbul #setupScreen .home-stat-copy small{color:#e3bd72}
+body.backdrop-istanbul #setupScreen .stat-story .home-stat-copy small{color:#7ff3e8}
+body.backdrop-istanbul #setupScreen .stat-reward .home-stat-copy small{color:#ff9fb0}
+body.backdrop-istanbul #setupScreen .home-stat-copy strong{color:#f6efe0}
+body.backdrop-istanbul #setupScreen #homeBestScore{color:#f6d891}
+
+/* Alt menü: her sekme cami taçlı bir kutu */
+body.backdrop-istanbul #lobbyNav.lobby-nav{overflow:visible;border-top:1.5px solid #e3bd7299;background:linear-gradient(180deg,#0e1538f7 0%,#080c26fb 100%);box-shadow:0 -10px 30px #02041ab8}
+body.backdrop-istanbul #lobbyNav .lobby-nav-inner{gap:10px;padding:9px 0 7px}
+body.backdrop-istanbul #lobbyNav.lobby-nav button{height:100%;border:1.5px solid #e3bd7280;border-radius:9px 9px 10px 10px;background:var(--ist-box);color:#cdbf9f;gap:4px}
+body.backdrop-istanbul #lobbyNav.lobby-nav button::before{content:"";display:block!important;position:absolute;left:50%;right:auto;top:auto;bottom:calc(100% - 1.5px);width:62px;height:18px;border-radius:0;transform:translateX(-50%);background:var(--ist-crown) center bottom/contain no-repeat;box-shadow:none;opacity:.9;pointer-events:none}
+body.backdrop-istanbul #lobbyNav.lobby-nav button small{font-size:11px}
+body.backdrop-istanbul #lobbyNav.lobby-nav button:hover{color:#f6e7c4;border-color:var(--ist-gold)}
+body.backdrop-istanbul #lobbyNav.lobby-nav button.active{color:#fff;border-color:#f6d891;background:linear-gradient(180deg,#1c7c84 0%,#0f4a5c 100%);box-shadow:0 0 16px #3ccdc24d,inset 0 1px #c8fff866}
+body.backdrop-istanbul #lobbyNav.lobby-nav button.active::before{background:var(--ist-crown-on) center bottom/contain no-repeat;opacity:1}
+body.backdrop-istanbul #lobbyNav.lobby-nav button.active svg{filter:drop-shadow(0 0 6px #7ff3e8aa)}
+
+/* Kategoriler, Ödüller, Liderlik, Ayarlar */
+body.backdrop-istanbul .zeno-hub-page{background:#060d22!important}
+body.backdrop-istanbul .zeno-stage-backdrop{background:linear-gradient(#04071640,#04071640),url('/assets/istanbul-night.svg') center bottom/cover no-repeat}
+body.backdrop-istanbul .zeno-floating-tiles{display:none}
+body.backdrop-istanbul #zenoPageFill stop:nth-child(1){stop-color:#fff8dc}
+body.backdrop-istanbul #zenoPageFill stop:nth-child(2){stop-color:#f3cf7e}
+body.backdrop-istanbul #zenoPageFill stop:nth-child(3){stop-color:#c98a35}
+body.backdrop-istanbul #zenoPageRim stop:nth-child(1){stop-color:#8ff5ea}
+body.backdrop-istanbul #zenoPageRim stop:nth-child(2){stop-color:#2bb5ae}
+body.backdrop-istanbul #zenoPageRim stop:nth-child(3){stop-color:#1b4f8a}
+body.backdrop-istanbul .zeno-page-casing{fill:#0b1336;stroke:#0b1336}
+body.backdrop-istanbul .zeno-page-title small{color:#e9d9b4}
+body.backdrop-istanbul .zeno-page-hud{top:34px;margin-top:22px;border:1.5px solid var(--ist-gold);border-radius:12px 12px 16px 16px;background:var(--ist-box);box-shadow:0 14px 32px #000a,inset 0 1px #fff3d624}
+body.backdrop-istanbul .zeno-page-hud::before,
+body.backdrop-istanbul #selectionScreen .selection-option.zeno-squircle-card::before,
+body.backdrop-istanbul .zeno-squircle-list .hub-item.zeno-squircle-card::before,
+body.backdrop-istanbul .settings-card::before,
+body.backdrop-istanbul .zeno-hero-card::before,
+body.backdrop-istanbul .zeno-stat-tile::before,
+body.backdrop-istanbul .zeno-empty-card::before{content:"";display:block!important;position:absolute;left:50%;right:auto;top:auto;bottom:calc(100% - 1.5px);width:104px;height:30px;border-radius:0;transform:translateX(-50%);background:var(--ist-crown) center bottom/contain no-repeat;box-shadow:none;pointer-events:none}
+body.backdrop-istanbul .zeno-page-hud::before{width:120px;height:34px}
+body.backdrop-istanbul .zeno-stat-tile::before{width:76px;height:22px}
+body.backdrop-istanbul .zeno-page-back,body.backdrop-istanbul .zeno-page-action{border:1.5px solid #e3bd7299;border-radius:10px;background:#0b1336d9;color:#f6e7c4}
+body.backdrop-istanbul .zeno-page-back:hover,body.backdrop-istanbul .zeno-page-action:hover{border-color:var(--ist-gold);box-shadow:0 0 14px #e3bd7240}
+body.backdrop-istanbul .zeno-page-back svg{stroke:#e3bd72}
+body.backdrop-istanbul .zeno-page-action strong{color:#f6d891}
+body.backdrop-istanbul .zeno-subhead-kicker{border-color:#e3bd72b3;background:#0b1336cc;color:#f6d891}
+
+body.backdrop-istanbul #selectionScreen .selection-options{gap:44px 28px;margin-top:24px}
+body.backdrop-istanbul .zeno-squircle-list{gap:42px;margin-top:24px}
+body.backdrop-istanbul .settings-grid{gap:44px 28px;margin-top:24px}
+body.backdrop-istanbul .zeno-stats-row{gap:14px;margin-top:20px}
+body.backdrop-istanbul .zeno-hub-page{gap:20px}
+body.backdrop-istanbul #selectionScreen .selection-option.zeno-squircle-card,
+body.backdrop-istanbul .zeno-squircle-list .hub-item.zeno-squircle-card,
+body.backdrop-istanbul .settings-card,
+body.backdrop-istanbul .zeno-hero-card,
+body.backdrop-istanbul .zeno-empty-card{border:1.5px solid var(--ist-gold)!important;border-radius:12px 12px 14px 14px!important;background:var(--ist-box)!important;box-shadow:0 14px 30px #000a,inset 0 1px #fff3d61f!important}
+body.backdrop-istanbul .zeno-hero-card{margin-top:26px}
+body.backdrop-istanbul .zeno-empty-card{position:relative;margin-top:26px}
+body.backdrop-istanbul .zeno-stat-tile{overflow:visible;border:1.5px solid var(--ist-gold);border-radius:10px 10px 12px 12px;background:var(--ist-box);box-shadow:0 10px 22px #000a,inset 0 1px #fff3d61f}
+body.backdrop-istanbul .zeno-stat-tile strong{color:#f6efe0}
+body.backdrop-istanbul .zeno-stat-tile.tone-gold strong{color:#f6d891}
+body.backdrop-istanbul .zeno-stat-tile span{color:#d9cba8}
+body.backdrop-istanbul #selectionScreen .selection-option-icon,
+body.backdrop-istanbul .zeno-squircle-list .hub-item-icon,
+body.backdrop-istanbul .zeno-squircle-list .hub-rank,
+body.backdrop-istanbul .settings-card-icon,
+body.backdrop-istanbul .zeno-hero-icon{border-color:#f6d891!important}
+body.backdrop-istanbul #selectionScreen .selection-option-copy em,
+body.backdrop-istanbul .zeno-squircle-list .hub-item-copy small,
+body.backdrop-istanbul .settings-hint,
+body.backdrop-istanbul .zeno-hero-card .hub-next small,
+body.backdrop-istanbul .zeno-hub-page .hub-note{color:#d9cba8}
+body.backdrop-istanbul #selectionScreen .selection-option-arrow{border-color:#e3bd7280;background:#0b1336;color:#f6d891}
+body.backdrop-istanbul .zeno-squircle-list .hub-item-side b,body.backdrop-istanbul .zeno-hero-card .hub-summary-main strong{color:#f6d891}
+body.backdrop-istanbul .zeno-hub-page .hub-bar{background:#0b1336;border-color:#e3bd7266}
+body.backdrop-istanbul .zeno-hub-page .hub-bar i{background:linear-gradient(90deg,#2bb5ae,#7ff3e8 55%,#f6d891);box-shadow:0 0 10px #3ccdc280}
+body.backdrop-istanbul .zeno-hub-page .hub-use{border-color:#c8fff8;background:linear-gradient(180deg,#5fe3d8,#1a8f94);color:#fff}
+body.backdrop-istanbul .zeno-hub-page .hub-use.active{border-color:#fff4d2;background:linear-gradient(180deg,#fff0b0,#d9a443);color:#3a2408}
+body.backdrop-istanbul .zeno-hub-page .hub-preview{border-color:#e3bd7280;background:#0b1336cc;color:#f6e7c4}
+body.backdrop-istanbul .zeno-hub-page .hub-preview:hover{border-color:var(--ist-gold);color:#fff}
+body.backdrop-istanbul .settings-badge{border-color:#e3bd72aa;background:#0b1336;color:#f6d891}
+body.backdrop-istanbul .zeno-segmented{border-color:#e3bd7266;background:#070c26d9}
+body.backdrop-istanbul .zeno-segmented button{color:#d9cba8}
+body.backdrop-istanbul .zeno-segmented button.active{border-color:#c8fff8;background:linear-gradient(180deg,#5fe3d8,#1a8f94);color:#fff;box-shadow:0 4px 12px #1a8f9466}
+body.backdrop-istanbul #selectionScreen .selection-settings span,body.backdrop-istanbul #selectionScreen .selection-settings button{border-color:#e3bd7299;background:#0b1336e6;color:#f6e7c4}
+body.backdrop-istanbul #selectionScreen .selection-settings b{color:#f6d891}
+body.backdrop-istanbul #selectionScreen .selection-settings button{color:#7ff3e8}
+body.backdrop-istanbul .quick-play-button.zeno-gold-cta{border-color:#fff4d2!important;background:radial-gradient(ellipse 90% 140% at 50% 0%,#7ff3e8 0%,#2bb5ae 45%,#137a86 85%,#0b4f62 100%)!important;box-shadow:0 0 0 3px #e3bd7266,0 14px 28px #000a,inset 0 3px 8px #e0fffb99!important}
+body.backdrop-istanbul .quick-play-button.zeno-gold-cta strong,body.backdrop-istanbul .quick-play-button.zeno-gold-cta small{text-shadow:0 1px 3px #06303ecc}
+body.backdrop-istanbul .quick-play-button.zeno-gold-cta>b{border-color:#fff4d2aa;background:#06303e80}
+body.backdrop-istanbul .quick-play-button.zeno-gold-cta .quick-play-icon{border-color:#fff4d2;background:linear-gradient(160deg,#fff0b0,#e3b354 60%,#a06a1e);color:#3a2408}
+
+@media(max-width:760px){
+  body.backdrop-istanbul #setupScreen .home-dashboard{gap:30px}
+  body.backdrop-istanbul #lobbyNav .lobby-nav-inner{gap:5px;padding-inline:2px}
+  body.backdrop-istanbul #lobbyNav.lobby-nav button::before{width:46px;height:14px}
+  body.backdrop-istanbul #lobbyNav.lobby-nav button small{font-size:9.5px}
+}

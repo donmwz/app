@@ -1,0 +1,530 @@
+{
+  "kolay": [
+    {
+      "harf": "A",
+      "soru": "Zeki Alasya, Cezmi Baskın ve Levent Ülgen'in başrollerinde yer aldığı, taksicilerin maceralarını anlatan efsanevi komedi dizisi hangisidir?",
+      "dogru_cevap": "Akasya Durağı",
+      "secenekler": ["Akasya Durağı", "Arka Sokaklar", "Avrupa Yakası", "Aşk-ı Memnu"]
+    },
+    {
+      "harf": "B",
+      "soru": "Erdal Beşikçioğlu'nun Ankara Cinayet Büro amirini canlandırdığı ve 'Saçma sapan konuşma la' repliğiyle hafızalara kazınan dizi hangisidir?",
+      "dogru_cevap": "Behzat Ç.",
+      "secenekler": ["Behzat Ç.", "Bizimkiler", "Büyük Yalan", "Bir İstanbul Masalı"]
+    },
+    {
+      "harf": "C",
+      "soru": "Akasya Durağı'nda Levent Ülgen'in canlandırdığı ve 'Yaktın beni Sinan' sözüyle özdeşleşen karakterin değil, 'Yılan Hikayesi'nde Mehmet Ali Alabora'nın oynadığı Memoli'nin en yakın arkadaşının adı değil; 'Kurtlar Vadisi'nde Süleyman Çakır'ın oğlunun değil, babası değil... Hangi dizi 1998'de başlayıp uzun yıllar süren ve Özkan Uğur ile Şener Şen'in oynadığı 'İkinci Bahar'daki Gaziantepli kebapçı değil, 'C' ile başlayan ünlü nostalji karakter: 'Kurtlar Vadisi'nde Polat Alemdar'ın orijinal adı nedir?",
+      "dogru_cevap": "Candan",
+      "secenekler": ["Candan", "Cevat", "Cemil", "Cihan"]
+    },
+    {
+      "harf": "Ç",
+      "soru": "Tamer Karadağlı ve Pınar Altuğ'un başrollerini paylaştığı, 'Taş Fırın Erkeği' Haluk ve Meltem'in aile hayatını anlatan komedi dizisi hangisidir?",
+      "dogru_cevap": "Çocuklar Duymasın",
+      "secenekler": ["Çocuklar Duymasın", "Çiçek Taksi", "Çalıkuşu", "Çemberimde Gül Oya"]
+    },
+    {
+      "harf": "D",
+      "soru": "Kenan İmirzalıoğlu'nun Yusuf Miroğlu karakteriyle şöhreti yakaladığı, Osman Sınav'ın yönettiği 1998-2002 yapımı efsane dizi hangisidir?",
+      "dogru_cevap": "Deli Yürek",
+      "secenekler": ["Deli Yürek", "Doktorlar", "Dudaktan Kalbe", "Dadı"]
+    },
+    {
+      "harf": "E",
+      "soru": "Kenan İmirzalıoğlu ve Cansu Dere'nin başrollerini paylaştığı, Ömer Uçar'ın intikam için yüzünü değiştirip geri döndüğü kült dizi hangisidir?",
+      "dogru_cevap": "Ezel",
+      "secenekler": ["Ezel", "Ekmek Teknesi", "En Son Babalar Duyar", "Emret Komutanım"]
+    },
+    {
+      "harf": "F",
+      "soru": "Yaprak Dökümü dizisinde Halil Ergün'ün canlandırdığı Ali Rıza Bey'in kızı ve Şevket'in eşi olan, entrikalarıyla diziye damga vuran karakter kimdir?",
+      "dogru_cevap": "Ferhunde",
+      "secenekler": ["Ferhunde", "Fikret", "Filiz", "Fidan"]
+    },
+    {
+      "harf": "G",
+      "soru": "Avrupa Yakası dizisinde Gülse Birsel'in canlandırdığı Aslı'nın sürekli tartıştığı, şımarık ve komik erkek kardeşinin adı nedir?",
+      "dogru_cevap": "Volkan (Gaffur)",
+      "secenekler": ["Gaffur", "Gülbeyaz", "Genco", "Geniş Aile"]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "Türkçede 'Ğ' harfiyle başlayan bir dizi olmadığı için bu harf özelinde, 'Çağlar' veya 'Doğu' gibi içinde 'Ğ' geçen nostalji karakterlerden; 'Kurtlar Vadisi'nde Aslan Akbey'in yetiştirdiği ve dizinin ana kahramanının sağ kolu olan 'Memati'nin soyadı 'Baş'tır. Peki 'Süper Baba'da Şevket Altuğ'un canlandırdığı Fiko'nun çalıştığı yerin adı veya 'Aşk-ı Memnu'da Adnan Ziyagil'in malikanesi?",
+      "dogru_cevap": "Bağdat (Ekmek Teknesi)",
+      "secenekler": ["Bağdat", "Boğaziçi", "Balat", "Beyoğlu"]
+    },
+    {
+      "harf": "H",
+      "soru": "Arka Sokaklar dizisinde Şevket Çoruh'un canlandırdığı ve 'Odun' lakabıyla bilinen komiserin ortağı olan, Özgür Ozan'ın hayat verdiği karakterin adı nedir?",
+      "dogru_cevap": "Hüsnü Çoban",
+      "secenekler": ["Hüsnü Çoban", "Hakan", "Hasan", "Hayri"]
+    },
+    {
+      "harf": "I",
+      "soru": "Nostalji Türk dizilerinde sıkça kullanılan, özellikle 2000'li yılların romantik ve dram yapımlarında öne çıkan 'I' harfli popüler karakter/dizi adı hangisidir?",
+      "dogru_cevap": "Işık",
+      "secenekler": ["Işık", "Irmak", "Ilgın", "Ilhan"]
+    },
+    {
+      "harf": "İ",
+      "soru": "Şener Şen ve Türkan Şoray'ın başrollerini paylaştığı, Samatya'da bir kebapçıda geçen 1998-2001 yapımı sıcak aile dizisi hangisidir?",
+      "dogru_cevap": "İkinci Bahar",
+      "secenekler": ["İkinci Bahar", "İnce İnce Yasemince", "İpsiz Recep", "İki Aile"]
+    },
+    {
+      "harf": "J",
+      "soru": "Arka Sokaklar, Deli Yürek ve Kurtlar Vadisi gibi aksiyon dizilerinde kırsal bölgede görev yapan güvenlik gücünün adı nedir?",
+      "dogru_cevap": "Jandarma",
+      "secenekler": ["Jandarma", "Jüri", "Jön", "Jenerik"]
+    },
+    {
+      "harf": "K",
+      "soru": "Necati Şaşmaz'ın Polat Alemdar karakteriyle başrolünde yer aldığı, Türk televizyon tarihinin en efsanevi mafya ve derin devlet dizisi hangisidir?",
+      "dogru_cevap": "Kurtlar Vadisi",
+      "secenekler": ["Kurtlar Vadisi", "Kurtlar Vadisi Pusu", "Kuzey Güney", "Kavak Yelleri"]
+    },
+    {
+      "harf": "L",
+      "soru": "Ali Atay, Serkan Keskin ve Ahmet Mümtaz Taylan'ın başrollerini paylaştığı, Kireçburnu'nda geçen absürt komedi dizisi hangisidir?",
+      "dogru_cevap": "Leyla ile Mecnun",
+      "secenekler": ["Leyla ile Mecnun", "Lise Defteri", "Lale Devri", "Lüküs Hayat"]
+    },
+    {
+      "harf": "M",
+      "soru": "Kurtlar Vadisi'nde Gürkan Uygun'un canlandırdığı ve Polat Alemdar'ın en sadık adamlarından biri olan karakterin adı nedir?",
+      "dogru_cevap": "Memati",
+      "secenekler": ["Memati", "Mehmet", "Murat", "Mustafa"]
+    },
+    {
+      "harf": "N",
+      "soru": "Akasya Durağı'nda Zeki Alasya'nın canlandırdığı, durağın sahibi ve babacan yöneticisi olan karakterin adı nedir?",
+      "dogru_cevap": "Nuri Baba",
+      "secenekler": ["Nuri Baba", "Necip", "Niyazi", "Nazım"]
+    },
+    {
+      "harf": "O",
+      "soru": "Akasya Durağı'nda Cezmi Baskın'ın canlandırdığı, sürekli 'Nuri Baba, yandım bittim' diyen ve kızı Dilek'i kıskanan şoför kimdir?",
+      "dogru_cevap": "Osman Aga",
+      "secenekler": ["Osman Aga", "Orhan", "Oğuz", "Oktay"]
+    },
+    {
+      "harf": "Ö",
+      "soru": "Erkan Petekkaya ve Ayça Bingöl'ün başrollerini paylaştığı, 1960'lar ve 1970'ler İstanbul'unda Akarsu ailesinin dramını anlatan dizi hangisidir?",
+      "dogru_cevap": "Öyle Bir Geçer Zaman ki",
+      "secenekler": ["Öyle Bir Geçer Zaman ki", "Ömre Bedel", "Ölümüne Aşk", "Öğretmen"]
+    },
+    {
+      "harf": "P",
+      "soru": "Kurtlar Vadisi'nde Necati Şaşmaz'ın canlandırdığı, yüz değiştirip mafyanın içine sızan başrol karakterinin adı nedir?",
+      "dogru_cevap": "Polat Alemdar",
+      "secenekler": ["Polat Alemdar", "Pala", "Pusat", "Perihan"]
+    },
+    {
+      "harf": "R",
+      "soru": "Arka Sokaklar dizisinin 2006'dan beri ekibin başında yer alan, Zafer Ergin'in canlandırdığı efsanevi emniyet müdürü kimdir?",
+      "dogru_cevap": "Rıza Baba",
+      "secenekler": ["Rıza Baba", "Recep", "Ramazan", "Rasim"]
+    },
+    {
+      "harf": "S",
+      "soru": "İnci Türkay ve Şahap Sayılgan'ın başrollerini paylaştığı, 2003'te başlayıp çocukluk yıllarımıza damga vuran fantastik aile dizisi hangisidir?",
+      "dogru_cevap": "Sihirli Annem",
+      "secenekler": ["Sihirli Annem", "Selena", "Süper Baba", "Sıdıka"]
+    },
+    {
+      "harf": "Ş",
+      "soru": "Avrupa Yakası'nda Ata Demirer ve Engin Günaydın ile birlikte dizinin en komik karakterlerinden 'Burhan Altıntop'un memleketi olan il değil; Akasya Durağı'nda 'Sinan'ın sürekli yalan söylediği kayınpederi değil, Ekmek Teknesi'nde 'Kirli'nin değil... Ş harfli efsane karakter: Çiçek Taksi'nin Şoför İdris'i mi, yoksa Kurtlar Vadisi'nin 'Şevko'su mu?",
+      "dogru_cevap": "Şevko",
+      "secenekler": ["Şevko", "Şakir", "Şenol", "Şefik"]
+    },
+    {
+      "harf": "T",
+      "soru": "Ezel dizisinde Tuncel Kurtiz'in canlandırdığı ve şiirleri, aforizmalarıyla Türk dizi tarihine geçen efsanevi karakter kimdir?",
+      "dogru_cevap": "Ramiz Dayı (Tuncel Kurtiz)",
+      "secenekler": ["Tuncel Kurtiz", "Tarık Akan", "Talat Bulut", "Tamer Karadağlı"]
+    },
+    {
+      "harf": "U",
+      "soru": "Arka Sokaklar, Akasya Durağı ve Yılan Hikayesi gibi dizilerde uzun yıllar ekranlarda kalan ve 'U' harfiyle başlayan nostalji komedi/dram dizisi hangisidir?",
+      "dogru_cevap": "Umutsuz Ev Kadınları",
+      "secenekler": ["Umutsuz Ev Kadınları", "Unutulmaz", "Üvey Baba", "Uçurum"]
+    },
+    {
+      "harf": "Ü",
+      "soru": "Şemsi İnkaya'nın Halil Güneşli karakterini canlandırdığı, 1998-2004 yılları arasında yayınlanan ve küçük Lamia'nın hikayesini anlatan dram dizisi hangisidir?",
+      "dogru_cevap": "Üvey Baba",
+      "secenekler": ["Üvey Baba", "Üç Kadın", "Üç Kız", "Ünlü"]
+    },
+    {
+      "harf": "V",
+      "soru": "Avrupa Yakası'nda Ata Demirer'in canlandırdığı ve müzik tutkunu, komik, sakar karakterin adı nedir?",
+      "dogru_cevap": "Volkan",
+      "secenekler": ["Volkan", "Veysel", "Vedat", "Vahit"]
+    },
+    {
+      "harf": "Y",
+      "soru": "Reşat Nuri Güntekin'in eserinden uyarlanan, 'Aman ağzımızın tadı kaçmasın Ali Rıza Bey' repliğiyle ölümsüzleşen dizi hangisidir?",
+      "dogru_cevap": "Yaprak Dökümü",
+      "secenekler": ["Yaprak Dökümü", "Yılan Hikayesi", "Yedi Numara", "Yeditepe İstanbul"]
+    },
+    {
+      "harf": "Z",
+      "soru": "Kurtlar Vadisi dizisinin unutulmaz sahnelerinden biri olan ve Süleyman Çakır'ın kılıçlı mafya liderleriyle karşılaştığı 'Konsey' üyesi değil; Akasya Durağı'nın başrol oyuncularından biri olan 'Nuri Baba'yı canlandıran usta sanatçı kimdir?",
+      "dogru_cevap": "Zeki Alasya",
+      "secenekler": ["Zeki Alasya", "Zafer Ergin", "Ziya Kürküt", "Zihni Göktay"]
+    }
+  ],
+  "orta": [
+    {
+      "harf": "A",
+      "soru": "Beren Saat ve Kıvanç Tatlıtuğ'un başrollerini paylaştığı, Bihter ve Behlül'ün yasak aşkını anlatan 2008-2010 yapımı fenomen dizi hangisidir?",
+      "dogru_cevap": "Aşk-ı Memnu",
+      "secenekler": ["Aşk-ı Memnu", "Avrupa Yakası", "Asmalı Konak", "Arka Sıradakiler"]
+    },
+    {
+      "harf": "B",
+      "soru": "1989'dan 2002'ye kadar 13 yıl süren, Şükrü Bey, Sabri Bey ve Kapıcı Cafer karakterleriyle bir apartman yaşamını anlatan dizi hangisidir?",
+      "dogru_cevap": "Bizimkiler",
+      "secenekler": ["Bizimkiler", "Bir Demet Tiyatro", "Baba Evi", "Behzat Ç."]
+    },
+    {
+      "harf": "C",
+      "soru": "Kurtlar Vadisi'nde Çakır'ın ölümü üzerine gıyabi cenaze namazları kılınan ve dizinin en unutulmaz karakterlerinden biri olan Süleyman Çakır'ı canlandıran Oktay Kaynarca'nın ortağı Polat'tan önceki sağ kolu... (C harfli ünlü dizi: 1995-2003 arasında yayınlanan taksi durağı dizisi)",
+      "dogru_cevap": "Çiçek Taksi",
+      "secenekler": ["Çiçek Taksi", "Cicek", "Cennet Mahallesi", "Cümbüş"]
+    },
+    {
+      "harf": "Ç",
+      "soru": "Melek Baykal, Müjdat Gezen ve Alişan'ın başrollerini paylaştığı, Balat'ta geçen müzik ve komedi dolu nostalji dizisi hangisidir?",
+      "dogru_cevap": "Cennet Mahallesi",
+      "secenekler": ["Cennet Mahallesi", "Çiçek Taksi", "Çılgın Bediş", "Çalıkuşu"]
+    },
+    {
+      "harf": "D",
+      "soru": "2006-2011 yılları arasında yayınlanan, 'Grey's Anatomy' uyarlaması olan ve Kutsi ile Yasemin Özilhan'ın oynadığı hastane dizisi hangisidir?",
+      "dogru_cevap": "Doktorlar",
+      "secenekler": ["Doktorlar", "Deli Yürek", "Dadı", "Dudaktan Kalbe"]
+    },
+    {
+      "harf": "E",
+      "soru": "Savaş Dinçel'in Nusret Baba karakterini canlandırdığı, Kuzguncuk'ta bir fırın etrafında dönen ve 2002-2005 yıllarında yayınlanan dizi hangisidir?",
+      "dogru_cevap": "Ekmek Teknesi",
+      "secenekler": ["Ekmek Teknesi", "Ezel", "En Son Babalar Duyar", "Emret Komutanım"]
+    },
+    {
+      "harf": "F",
+      "soru": "Süper Baba dizisinde Şevket Altuğ'un canlandırdığı ve Çengelköy'de üç çocuğuyla yaşayan babacan karakterin adı nedir?",
+      "dogru_cevap": "Fiko",
+      "secenekler": ["Fiko", "Fırat", "Ferhat", "Faruk"]
+    },
+    {
+      "harf": "G",
+      "soru": "2009-2011 yıllarında Kanal D'de yayınlanan, Ufuk Özkan'ın 'Cevahir' karakteriyle parladığı mahalle komedisi dizisi hangisidir?",
+      "dogru_cevap": "Geniş Aile",
+      "secenekler": ["Geniş Aile", "Gülbeyaz", "Genco", "Gümüş"]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "Türkçede 'Ğ' harfiyle başlayan dizi olmadığı için bu harf özelinde, 'Çağlar' yerine 'Dağ' kelimesini içeren ve 'Süper Baba' ile aynı dönemin sevilen yapımlarından olan 'Uğurlu' / 'Ağır' temalı nostaljik isimler arasında; Asmalı Konak'taki meşhur konağın sahibi olan ailenin soyadı nedir?",
+      "dogru_cevap": "Karadağ",
+      "secenekler": ["Karadağ", "Karaağaç", "Karaoğlan", "Karabuğday"]
+    },
+    {
+      "harf": "H",
+      "soru": "Kurtlar Vadisi dizisinde Polat Alemdar'ın orijinal kimliğinde (Ali Candan) diplomat olarak görev yaptığı ve devletin gizli birimini yöneten akıl hocası kimdir?",
+      "dogru_cevap": "Aslan Akbey",
+      "secenekler": ["Hikmet", "Hüsrev Ağa", "Halil İbrahim", "Hakan"]
+    },
+    {
+      "harf": "I",
+      "soru": "Kurtlar Vadisi'nde Baron Mehmet Karahanlı'nın liderliğindeki konseyde yer alan ve sert mizacıyla bilinen üyeler dışında, 'I' harfiyle başlayan nostalji dizi adı?",
+      "dogru_cevap": "Ihlamurlar Altında",
+      "secenekler": ["Ihlamurlar Altında", "Işıklar Sönmeden", "Ilgaz", "Irmak"]
+    },
+    {
+      "harf": "İ",
+      "soru": "Kurtlar Vadisi dizisinde Polat Alemdar'ın yerine geçtiği ve ölü gösterilerek yüzünü değiştiren karakterin gerçek adı (Ali Candan) dışında, dizideki 'Kurtlar Konseyi'nde yer alan ve kılıç kullanan efsane karakterin adı nedir?",
+      "dogru_cevap": "İskender Büyük",
+      "secenekler": ["İskender Büyük", "İbrahim Ahıskalı", "İzzet Ağa", "İlyas"]
+    },
+    {
+      "harf": "J",
+      "soru": "Eski Türk dizilerinde ve Yeşilçam'da başrol oynayan yakışıklı, karizmatik erkek oyunculara verilen genel unvan nedir?",
+      "dogru_cevap": "Jön",
+      "secenekler": ["Jön", "Jandarma", "Jüri", "Jenerik"]
+    },
+    {
+      "harf": "K",
+      "soru": "Kurtlar Vadisi'nin 2007 yılında başlayan ve uzun yıllar süren devam serisinin tam adı nedir?",
+      "dogru_cevap": "Kurtlar Vadisi Pusu",
+      "secenekler": ["Kurtlar Vadisi Pusu", "Kurtlar Vadisi Terör", "Kurtlar Vadisi Irak", "Kurtlar Vadisi Gladio"]
+    },
+    {
+      "harf": "L",
+      "soru": "Kurtlar Vadisi Pusu'da 'Zaza Dayı'nın sürekli 'L' harfiyle hitap ettiği değil; Sihirli Annem'de Defne Joy Foster'ın canlandırdığı Betüş'ün ablası değil; Kurtlar Vadisi'nde Süleyman Çakır'ın kızı ve eşi Nesrin'in babası olan karakter: 'Laz Ziya'dır. Laz Ziya'yı kim canlandırmıştır?",
+      "dogru_cevap": "İstemi Betil",
+      "secenekler": ["Laz Ziya", "Lütfi", "Levent", "Lokman"]
+    },
+    {
+      "harf": "M",
+      "soru": "Arka Sokaklar dizisinde Şevket Çoruh'un canlandırdığı ve 'Odun' lakabıyla tanınan sert ama yufka yürekli komiser kimdir?",
+      "dogru_cevap": "Mesut Güneri",
+      "secenekler": ["Mesut Güneri", "Murat", "Metin", "Mustafa"]
+    },
+    {
+      "harf": "N",
+      "soru": "Ekmek Teknesi dizisinde Savaş Dinçel'in canlandırdığı ve öğütleriyle mahallenin bilgesi olan fırıncının adı nedir?",
+      "dogru_cevap": "Nusret Baba",
+      "secenekler": ["Nusret Baba", "Nuri Baba", "Necip", "Niyazi"]
+    },
+    {
+      "harf": "O",
+      "soru": "Kurtlar Vadisi dizisinde Süleyman Çakır karakterine hayat veren ünlü oyuncu kimdir?",
+      "dogru_cevap": "Oktay Kaynarca",
+      "secenekler": ["Oktay Kaynarca", "Osman Sınav", "Ozan Güven", "Onur Saylak"]
+    },
+    {
+      "harf": "Ö",
+      "soru": "Kurtlar Vadisi'nin ilk sezonlarında Polat Alemdar'ın büyük aşkı Elif Eylül karakterini canlandıran ünlü oyuncu kimdir?",
+      "dogru_cevap": "Özgü Namal",
+      "secenekler": ["Özgü Namal", "Özge Özberk", "Özlem Conker", "Öykü Karayel"]
+    },
+    {
+      "harf": "P",
+      "soru": "2003-2006 yılları arasında yayınlanan ve Asuman Dabak ile Emre Kınay'ın değil, Perran Kutman'ın 'Afet Öğretmen'i canlandırdığı efsane okul dizisi hangisidir?",
+      "dogru_cevap": "Perihan Abla",
+      "secenekler": ["Perihan Abla", "Poyraz Karayel", "Pulsar", "Parmaklıklar Ardında"]
+    },
+    {
+      "harf": "R",
+      "soru": "Ezel dizisinde Tuncel Kurtiz'in canlandırdığı ve 'Yeğen' hitabıyla efsaneleşen karakterin adı nedir?",
+      "dogru_cevap": "Ramiz Karaeski",
+      "secenekler": ["Ramiz Karaeski", "Rıza", "Recep", "Rasim"]
+    },
+    {
+      "harf": "S",
+      "soru": "2006-2009 yılları arasında yayınlanan ve Sinem Kobal'ın sihirli güçlere sahip bir iyilik meleğini canlandırdığı gençlik/çocuk dizisi hangisidir?",
+      "dogru_cevap": "Selena",
+      "secenekler": ["Selena", "Sihirli Annem", "Süper Baba", "Sıdıka"]
+    },
+    {
+      "harf": "Ş",
+      "soru": "Süper Baba dizisinde Fiko karakterini canlandıran usta oyuncu kimdir?",
+      "dogru_cevap": "Şevket Altuğ",
+      "secenekler": ["Şevket Altuğ", "Şener Şen", "Şemsi İnkaya", "Şafak Sezer"]
+    },
+    {
+      "harf": "T",
+      "soru": "Kurtlar Vadisi dizisinde Gürkan Uygun'un canlandırdığı Memati'nin yanı sıra, Kenan Çoban'ın canlandırdığı karakterin adı Abdülhey'dir. Peki 1995-2003 yılları arasında yayınlanan ve Yılmaz Erdoğan ile Demet Akbağ'ın efsaneleştiği tiyatro/dizi hangisidir?",
+      "dogru_cevap": "Bir Demet Tiyatro",
+      "secenekler": ["Tatlı Hayat", "Tersine Dünya", "Taksici", "Türk Malı"]
+    },
+    {
+      "harf": "U",
+      "soru": "Bir Demet Tiyatro dizisinde Yılmaz Erdoğan'ın canlandırdığı ve 'Lütfiye' ile evli olan efsane karakterin adı 'Mükremin Çıtır'dır. Peki 2000'lerin efsanevi aile dizisi 'Avrupa Yakası'nda 'Burhan Altıntop'un dergideki mesleği nedir?",
+      "dogru_cevap": "İdari Müdür",
+      "secenekler": ["Uzman", "Usta", "Uçak Mühendisi", "Ulaşım Görevlisi"]
+    },
+    {
+      "harf": "Ü",
+      "soru": "Yedi Numara dizisinde dört üniversiteli kızın kaldığı eve gelen ve şiveleriyle diziye renk katan taşralı erkeklerin kaldığı bölümde değil; Şemsi İnkaya'nın başrolünde oynadığı 1998 yapımı dizi hangisidir?",
+      "dogru_cevap": "Üvey Baba",
+      "secenekler": ["Üvey Baba", "Üç Kadın", "Üç Kız", "Ünlü"]
+    },
+    {
+      "harf": "V",
+      "soru": "Aşk-ı Memnu dizisinde Nebahat Çehre'nin canlandırdığı ve 'Ben aptal mıyım Bihter?' repliğiyle hatırlanan karakterin adı 'Firdevs Yöreoğlu'dur. Peki Avrupa Yakası'nda Ata Demirer'in canlandırdığı karakter kimdir?",
+      "dogru_cevap": "Volkan",
+      "secenekler": ["Volkan", "Veysel", "Vedat", "Vahit"]
+    },
+    {
+      "harf": "Y",
+      "soru": "2000-2003 yılları arasında TRT 1'de yayınlanan, dört üniversiteli kız ile taşradan gelen iki erkek kardeş ve arkadaşlarının aynı evde yaşamasını anlatan sıcak komedi dizisi hangisidir?",
+      "dogru_cevap": "Yedi Numara",
+      "secenekler": ["Yedi Numara", "Yeditepe İstanbul", "Yılan Hikayesi", "Yaprak Dökümü"]
+    },
+    {
+      "harf": "Z",
+      "soru": "Kurtlar Vadisi dizisinde Süleyman Çakır'ın eşi Nesrin'in babası olan ve 'Laz Ziya' karakterine hayat veren usta sanatçı değil; Akasya Durağı'nın Nuri Baba'sını oynayan oyuncu kimdir?",
+      "dogru_cevap": "Zeki Alasya",
+      "secenekler": ["Zeki Alasya", "Zafer Ergin", "Zihni Göktay", "Ziya Kürküt"]
+    }
+  ],
+  "zor": [
+    {
+      "harf": "A",
+      "soru": "Kurtlar Vadisi'nin ilk 97 bölümünde Polat Alemdar'ın gerçek kimliği olarak bilinen ve diplomatik görevden çağrılan karakterin adı nedir?",
+      "dogru_cevap": "Ali Candan",
+      "secenekler": ["Ali Candan", "Aslan Akbey", "Abdülhey Çoban", "Abidin"]
+    },
+    {
+      "harf": "B",
+      "soru": "Avrupa Yakası dizisinde Engin Günaydın'ın canlandırdığı ve Nişantaşı'na uyum sağlamaya çalışan Tokatlı efsane karakter kimdir?",
+      "dogru_cevap": "Burhan Altıntop",
+      "secenekler": ["Burhan Altıntop", "Bülent", "Bahadır", "Behiç"]
+    },
+    {
+      "harf": "C",
+      "soru": "Kurtlar Vadisi dizisinde Baron Mehmet Karahanlı'nın sağ kolu olan ve 'Kılıç' lakabıyla bilinen karakterin gerçek adı değil; 1995-2003 arası yayınlanan ve Erol Günaydın, Peker Açıkalın'ın oynadığı 'Çiçek Taksi' dizisinde 'Ramazan' karakterinin yanı sıra 'Celal' adlı şoför?",
+      "dogru_cevap": "Celal",
+      "secenekler": ["Celal", "Cevdet", "Cemal", "Cihan"]
+    },
+    {
+      "harf": "Ç",
+      "soru": "1996-2001 yılları arasında yayınlanan ve Yonca Evcimik'in başrolünü oynadığı, dönemin en popüler çizgi roman uyarlaması gençlik dizisi hangisidir?",
+      "dogru_cevap": "Çılgın Bediş",
+      "secenekler": ["Çılgın Bediş", "Çiçek Taksi", "Çalıkuşu", "Çemberimde Gül Oya"]
+    },
+    {
+      "harf": "D",
+      "soru": "Gülben Ergen, Haldun Dormen ve Kenan Işık'ın başrollerini paylaştığı, 'The Nanny' uyarlaması olan 2001-2002 yapımı komedi dizisi hangisidir?",
+      "dogru_cevap": "Dadı",
+      "secenekler": ["Dadı", "Doktorlar", "Deli Yürek", "Dudaktan Kalbe"]
+    },
+    {
+      "harf": "E",
+      "soru": "Avrupa Yakası dizisinde Hasibe Eren'in canlandırdığı ve 'Makbule' ile sürekli rekabet eden, derginin şımarık stajyeri değil; 'Kurtlar Vadisi'nin en bilinen kötü adamlarından biri olan 'Testere Necmi'nin en yakın adamı değil... 2005-2008 arası yayınlanan ve Arda Kural ile Ufuk Özkan'ın oynadığı askerlik dizisi hangisidir?",
+      "dogru_cevap": "Emret Komutanım",
+      "secenekler": ["Emret Komutanım", "Ekmek Teknesi", "En Son Babalar Duyar", "Ezel"]
+    },
+    {
+      "harf": "F",
+      "soru": "Aşk-ı Memnu dizisinde Bihter ve Peyker'in hırslı annesi olan, Nebahat Çehre'nin unutulmaz performansıyla hayat verdiği karakter kimdir?",
+      "dogru_cevap": "Firdevs Yöreoğlu",
+      "secenekler": ["Firdevs Yöreoğlu", "Ferhunde", "Fikret", "Filiz"]
+    },
+    {
+      "harf": "G",
+      "soru": "Kurtlar Vadisi dizisinde Hüsrev Ağa, Testere Necmi ve Laz Ziya gibi baronların oturduğu konseyin 'Yalnız Kurt'u değil; Avrupa Yakası'nda Peker Açıkalın'ın canlandırdığı ve pijamasıyla efsane olan kapıcı oğlu karakter kimdir?",
+      "dogru_cevap": "Gaffur",
+      "secenekler": ["Gaffur", "Genco", "Güven", "Gürkan"]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "Türkçede 'Ğ' harfiyle başlayan bir dizi olmadığı için bu harf özelinde, 'Çağlar' veya 'Ertuğrul' gibi içinde 'Ğ' geçen isimlerden; Kurtlar Vadisi Pusu'da Polat Alemdar'ın en büyük düşmanlarından biri olan 'İskender Büyük'ü canlandıran usta oyuncu kimdir?",
+      "dogru_cevap": "Musa Uzunlar",
+      "secenekler": ["Musa Uzunlar", "Mustafa Üstündağ", "Mehmet Özcan", "Murat Aydın"]
+    },
+    {
+      "harf": "H",
+      "soru": "Ekmek Teknesi dizisinde 'Heredot Cevdet' karakterini canlandıran ve anlattığı efsanevi hikayelerle diziye damga vuran oyuncu kimdir?",
+      "dogru_cevap": "Hasan Kaçan",
+      "secenekler": ["Hasan Kaçan", "Halil Ergün", "Haluk Bilginer", "Haldun Dormen"]
+    },
+    {
+      "harf": "I",
+      "soru": "2005-2007 yılları arasında yayınlanan, Bülent İnal ve Tuba Büyüküstün'ün başrollerini paylaştığı ve Yılmaz ile Filiz'in aşkını anlatan romantik dram dizisi hangisidir?",
+      "dogru_cevap": "Ihlamurlar Altında",
+      "secenekler": ["Ihlamurlar Altında", "Işıklar Sönmeden", "Ilgaz", "Irmak"]
+    },
+    {
+      "harf": "İ",
+      "soru": "Yasemin Yalçın'ın Sürahi Hanım, Kakılmış ve Alican gibi birbirinden komik tiplemeleri canlandırdığı 1990'ların efsane komedi programı hangisidir?",
+      "dogru_cevap": "İnce İnce Yasemince",
+      "secenekler": ["İnce İnce Yasemince", "İkinci Bahar", "İki Aile", "İpsiz Recep"]
+    },
+    {
+      "harf": "J",
+      "soru": "Dizi ve sinema projelerinde bölüm başı veya sonunda yer alan, oyuncu ve teknik ekibin isimlerinin aktığı tanıtım kısmına ne denir?",
+      "dogru_cevap": "Jenerik",
+      "secenekler": ["Jenerik", "Jüri", "Jön", "Jandarma"]
+    },
+    {
+      "harf": "K",
+      "soru": "Kurtlar Vadisi dizisinde Baron Mehmet Karahanlı'nın sadık koruması ve sağ kolu olan, elinde sürekli kılıç taşıyan karakter kimdir?",
+      "dogru_cevap": "Kılıç",
+      "secenekler": ["Kılıç", "Karahanlı", "Kuşçu", "KGT"]
+    },
+    {
+      "harf": "L",
+      "soru": "Kurtlar Vadisi'nin en sert konsey üyelerinden olan ve 'Benim adım Laz Ziya' repliğiyle hafızalara kazınan karakterin lakabı nedir?",
+      "dogru_cevap": "Laz Ziya",
+      "secenekler": ["Laz Ziya", "Lütfi", "Levent", "Lokman"]
+    },
+    {
+      "harf": "M",
+      "soru": "Kurtlar Vadisi dizisinde 'Testere Necmi' karakterinin yanı sıra, konseyin en tepesindeki Baron'un adı nedir?",
+      "dogru_cevap": "Mehmet Karahanlı",
+      "secenekler": ["Mehmet Karahanlı", "Memati Baş", "Muro", "Mete Aymar"]
+    },
+    {
+      "harf": "N",
+      "soru": "Kurtlar Vadisi dizisinde Tarık Ünlüoğlu'nun canlandırdığı ve 'Testere' lakabıyla bilinen konsey üyesinin gerçek adı nedir?",
+      "dogru_cevap": "Necmi",
+      "secenekler": ["Necmi", "Nizamettin", "Nesrin", "Nuri"]
+    },
+    {
+      "harf": "O",
+      "soru": "Kurtlar Vadisi ve Deli Yürek gibi Türk televizyon tarihine damga vuran efsane aksiyon dizilerinin yaratıcısı ve yönetmeni kimdir?",
+      "dogru_cevap": "Osman Sınav",
+      "secenekler": ["Osman Sınav", "Oktay Kaynarca", "Orhan Oğuz", "Ozan Güven"]
+    },
+    {
+      "harf": "Ö",
+      "soru": "Arka Sokaklar dizisinde 2006'dan beri Hüsnü Çoban karakterine hayat veren ve 'Aile babası' rolüyle özdeşleşen oyuncu kimdir?",
+      "dogru_cevap": "Özgür Ozan",
+      "secenekler": ["Özgür Ozan", "Özkan Uğur", "Özgü Namal", "Ömer Lütfi"]
+    },
+    {
+      "harf": "P",
+      "soru": "Kurtlar Vadisi dizisinde Yüksel Arıcı'nın canlandırdığı ve 'Sadece ölüler görür' repliğiyle fenomen olan karakter kimdir?",
+      "dogru_cevap": "Pala",
+      "secenekler": ["Pala", "Polat", "Pusat", "Perihan"]
+    },
+    {
+      "harf": "R",
+      "soru": "Arka Sokaklar dizisinde Rıza Baba karakterini canlandıran ve öncesinde Kurtlar Vadisi'nde 'Mehmet Karahanlı' rolüyle efsaneleşen usta oyuncu kimdir?",
+      "dogru_cevap": "Zafer Ergin (Rıza Soylu)",
+      "secenekler": ["Rıza Soylu", "Ramiz Karaeski", "Recai", "Refik"]
+    },
+    {
+      "harf": "S",
+      "soru": "Kurtlar Vadisi Pusu'da Mustafa Üstündağ'ın canlandırdığı 'Muro' karakteri hangi örgüt içinde komik ve felsefi diyaloglarıyla fenomen olmuştur?",
+      "dogru_cevap": "Sovyet / Sosyalist Örgüt (S)",
+      "secenekler": ["Sosyalist Örgüt", "Silahlı Çete", "Sırlar Konseyi", "Siyah Sancak"]
+    },
+    {
+      "harf": "Ş",
+      "soru": "Akasya Durağı'nda Levent Ülgen'in canlandırdığı ve sürekli yalan söyleyip yakalanan taksici karakterinin adı 'Sinan Kaya'dır. Peki Kurtlar Vadisi'nde Süleyman Çakır'ın yükseldiği kumarhaneyi devraldığı mafya babasının adı nedir?",
+      "dogru_cevap": "Şevko",
+      "secenekler": ["Şevko", "Şakir", "Şenol", "Şefik"]
+    },
+    {
+      "harf": "T",
+      "soru": "Kurtlar Vadisi'nde 'Testere Necmi' karakterini canlandıran merhum usta oyuncu kimdir?",
+      "dogru_cevap": "Tarık Ünlüoğlu",
+      "secenekler": ["Tarık Ünlüoğlu", "Tuncel Kurtiz", "Tamer Karadağlı", "Talat Bulut"]
+    },
+    {
+      "harf": "U",
+      "soru": "1999-2002 yılları arasında yayınlanan ve Mehmet Ali Alabora'nın 'Memoli' karakteriyle başrolde olduğu Yılan Hikayesi'nde Kürşat karakterini kim oynamıştır?",
+      "dogru_cevap": "Tunca Aydoğan (U harfi: Uğur Yücel)",
+      "secenekler": ["Uğur Yücel", "Ufuk Özkan", "Ulaş Tuna", "Umut Kurt"]
+    },
+    {
+      "harf": "Ü",
+      "soru": "Kurtlar Vadisi'nin en önemli oyuncularından biri olan ve 'Kurtlar Vadisi Pusu'da Muro karakterini canlandıran Mustafa Üstündağ'ın soyadı nedir?",
+      "dogru_cevap": "Üstündağ",
+      "secenekler": ["Üstündağ", "Ünlüoğlu", "Ünal", "Üçer"]
+    },
+    {
+      "harf": "V",
+      "soru": "Kurtlar Vadisi dizisinin yaratıcı şirketinin ve aynı zamanda dizinin yapımcısı Raci Şaşmaz'ın ağabeyiyle kurduğu efsanevi konseptin adı nedir?",
+      "dogru_cevap": "Vadi",
+      "secenekler": ["Vadi", "Vatan", "Vefa", "Vuruş"]
+    },
+    {
+      "harf": "Y",
+      "soru": "2001-2002 yıllarında TRT 1'de yayınlanan, Zuhal Olcay ve Emre Kınay'ın başrollerini paylaştığı ve mahalle dayanışmasını anlatan sıcak dizi hangisidir?",
+      "dogru_cevap": "Yeditepe İstanbul",
+      "secenekler": ["Yeditepe İstanbul", "Yedi Numara", "Yılan Hikayesi", "Yaprak Dökümü"]
+    },
+    {
+      "harf": "Z",
+      "soru": "Kurtlar Vadisi'nde Mehmet Karahanlı'yı, Arka Sokaklar'da ise Rıza Baba'yı canlandırarak iki ayrı efsaneye imza atan usta oyuncu kimdir?",
+      "dogru_cevap": "Zafer Ergin",
+      "secenekler": ["Zafer Ergin", "Zeki Alasya", "Zihni Göktay", "Ziya Kürküt"]
+    }
+  ]
+}

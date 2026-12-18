@@ -1,0 +1,965 @@
+{
+  "kolay": [
+    {
+      "harf": "A",
+      "soru": "Türkiye Cumhuriyeti’nin başkenti hangi şehrimizdir?",
+      "dogru_cevap": "Ankara",
+      "secenekler": [
+        "Ankara",
+        "Adana",
+        "Antalya",
+        "Amasya"
+      ]
+    },
+    {
+      "harf": "B",
+      "soru": "Asya ile Avrupa kıtalarını birbirinden ayıran İstanbul’daki su yolunun adı nedir?",
+      "dogru_cevap": "Boğaziçi",
+      "secenekler": [
+        "Boğaziçi",
+        "Çanakkale",
+        "Süveyş",
+        "Cebelitarık"
+      ]
+    },
+    {
+      "harf": "C",
+      "soru": "Akdeniz’i Atlas Okyanusu’na bağlayan ünlü boğazın adı nedir?",
+      "dogru_cevap": "Cebelitarık",
+      "secenekler": [
+        "Cebelitarık",
+        "Bering",
+        "Hürmüz",
+        "Macellan"
+      ]
+    },
+    {
+      "harf": "Ç",
+      "soru": "On sekiz Mart zaferiyle tarihimize altın harflerle yazılan boğaz ve ilimiz hangisidir?",
+      "dogru_cevap": "Çanakkale",
+      "secenekler": [
+        "Çanakkale",
+        "Çorum",
+        "Çankırı",
+        "Çeşme"
+      ]
+    },
+    {
+      "harf": "D",
+      "soru": "İnsan vücudunu dış etkenlerden koruyan en büyük organımız hangisidir?",
+      "dogru_cevap": "Deri",
+      "secenekler": [
+        "Deri",
+        "Dalak",
+        "Karaciğer",
+        "Akciğer"
+      ]
+    },
+    {
+      "harf": "E",
+      "soru": "Dünya’yı kuzey ve güney yarımküre olarak iki eşit parçaya böldüğü varsayılan çizgi nedir?",
+      "dogru_cevap": "Ekvator",
+      "secenekler": [
+        "Ekvator",
+        "Meridyen",
+        "Yengeç Dönencesi",
+        "Eksen"
+      ]
+    },
+    {
+      "harf": "F",
+      "soru": "Antik Mısır’da ülkeyi yöneten hükümdarlara verilen unvan nedir?",
+      "dogru_cevap": "Firavun",
+      "secenekler": [
+        "Firavun",
+        "Feodal",
+        "Filozof",
+        "Ferman"
+      ]
+    },
+    {
+      "harf": "G",
+      "soru": "Dünya’mızın ısı ve ışık kaynağı olan, sistemimizin merkezindeki yıldız hangisidir?",
+      "dogru_cevap": "Güneş",
+      "secenekler": [
+        "Güneş",
+        "Galaksi",
+        "Sirius",
+        "Kutup Yıldızı"
+      ]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "Türk alfabesinde kelime başında yer almayan, “dağ” ve “yağmur” sözcüklerinde bulunan harf hangisidir?",
+      "dogru_cevap": "Ğ",
+      "secenekler": [
+        "Ğ",
+        "J",
+        "Ş",
+        "Ç"
+      ]
+    },
+    {
+      "harf": "H",
+      "soru": "Uçan balonları şişirmekte de kullanılan, evrende en bol bulunan ikinci element hangisidir?",
+      "dogru_cevap": "Helyum",
+      "secenekler": [
+        "Helyum",
+        "Hidrojen",
+        "Azot",
+        "Oksijen"
+      ]
+    },
+    {
+      "harf": "I",
+      "soru": "Karadeniz Bölgesi’nde Kastamonu ile Çankırı arasında uzanan, kış turizmiyle ünlü dağımız hangisidir?",
+      "dogru_cevap": "Ilgaz Dağı",
+      "secenekler": [
+        "Ilgaz Dağı",
+        "Erciyes Dağı",
+        "Palandöken",
+        "Uludağ"
+      ]
+    },
+    {
+      "harf": "İ",
+      "soru": "Hem Asya hem Avrupa yakasında toprakları bulunan, Türkiye’nin en kalabalık şehri hangisidir?",
+      "dogru_cevap": "İstanbul",
+      "secenekler": [
+        "İstanbul",
+        "İzmir",
+        "Ankara",
+        "Bursa"
+      ]
+    },
+    {
+      "harf": "J",
+      "soru": "Güneş Sistemi’nin hacim ve kütle bakımından en büyük gezegeni hangisidir?",
+      "dogru_cevap": "Jüpiter",
+      "secenekler": [
+        "Jüpiter",
+        "Satürn",
+        "Neptün",
+        "Mars"
+      ]
+    },
+    {
+      "harf": "K",
+      "soru": "Tamamı kendi sınırlarımız içinde doğup Karadeniz’e dökülen, Türkiye’nin en uzun nehri hangisidir?",
+      "dogru_cevap": "Kızılırmak",
+      "secenekler": [
+        "Kızılırmak",
+        "Yeşilırmak",
+        "Sakarya",
+        "Fırat"
+      ]
+    },
+    {
+      "harf": "L",
+      "soru": "Leonardo da Vinci’nin ünlü Mona Lisa tablosu Paris’teki hangi müzede sergilenmektedir?",
+      "dogru_cevap": "Louvre Müzesi",
+      "secenekler": [
+        "Louvre Müzesi",
+        "Prado Müzesi",
+        "British Museum",
+        "Uffizi Galerisi"
+      ]
+    },
+    {
+      "harf": "M",
+      "soru": "Kızıl Gezegen olarak bilinen, Dünya’ya komşu gezegen hangisidir?",
+      "dogru_cevap": "Mars",
+      "secenekler": [
+        "Mars",
+        "Merkür",
+        "Venüs",
+        "Satürn"
+      ]
+    },
+    {
+      "harf": "N",
+      "soru": "Afrika kıtasından doğup Akdeniz’e dökülen, dünyanın en uzun nehirlerinden biri hangisidir?",
+      "dogru_cevap": "Nil Nehri",
+      "secenekler": [
+        "Nil Nehri",
+        "Nijer Nehri",
+        "Tuna Nehri",
+        "Amazon Nehri"
+      ]
+    },
+    {
+      "harf": "O",
+      "soru": "Solunum için hayati öneme sahip olan, kimyasal simgesi O olan element nedir?",
+      "dogru_cevap": "Oksijen",
+      "secenekler": [
+        "Oksijen",
+        "Ozon",
+        "Azot",
+        "Karbon"
+      ]
+    },
+    {
+      "harf": "Ö",
+      "soru": "Bir haritanın üzerindeki uzunlukların gerçek uzunluklara küçültülme oranına ne ad verilir?",
+      "dogru_cevap": "Ölçek",
+      "secenekler": [
+        "Ölçek",
+        "Örüntü",
+        "Önerme",
+        "Yörünge"
+      ]
+    },
+    {
+      "harf": "P",
+      "soru": "Dünya üzerindeki en büyük ve en derin okyanus hangisidir?",
+      "dogru_cevap": "Pasifik Okyanusu",
+      "secenekler": [
+        "Pasifik Okyanusu",
+        "Atlas Okyanusu",
+        "Hint Okyanusu",
+        "Arktik Okyanusu"
+      ]
+    },
+    {
+      "harf": "R",
+      "soru": "Batı müziği nota dizisinde Do notasından hemen sonra gelen nota hangisidir?",
+      "dogru_cevap": "Re",
+      "secenekler": [
+        "Re",
+        "Mi",
+        "Fa",
+        "Sol"
+      ]
+    },
+    {
+      "harf": "S",
+      "soru": "Belirgin ve görkemli halkalarıyla tanınan Güneş Sistemi gezegeni hangisidir?",
+      "dogru_cevap": "Satürn",
+      "secenekler": [
+        "Satürn",
+        "Uranüs",
+        "Merkür",
+        "Venüs"
+      ]
+    },
+    {
+      "harf": "Ş",
+      "soru": "Tarihin bilinen en eski tapınak merkezi Göbeklitepe hangi ilimizin sınırları içindedir?",
+      "dogru_cevap": "Şanlıurfa",
+      "secenekler": [
+        "Şanlıurfa",
+        "Şırnak",
+        "Gaziantep",
+        "Mardin"
+      ]
+    },
+    {
+      "harf": "T",
+      "soru": "Balkan ülkelerinden Arnavutluk’un başkenti hangi şehirdir?",
+      "dogru_cevap": "Tiran",
+      "secenekler": [
+        "Tiran",
+        "Üsküp",
+        "Saraybosna",
+        "Sofya"
+      ]
+    },
+    {
+      "harf": "U",
+      "soru": "Bursa ilimizde yer alan ve kış turizminin en önemli merkezlerinden biri olan dağ hangisidir?",
+      "dogru_cevap": "Uludağ",
+      "secenekler": [
+        "Uludağ",
+        "Erciyes",
+        "Nemrut",
+        "Süphan"
+      ]
+    },
+    {
+      "harf": "Ü",
+      "soru": "Üç kenarı ve üç iç açısı bulunan temel geometrik şekle ne ad verilir?",
+      "dogru_cevap": "Üçgen",
+      "secenekler": [
+        "Üçgen",
+        "Yamuk",
+        "Beşgen",
+        "Kare"
+      ]
+    },
+    {
+      "harf": "V",
+      "soru": "Türkiye’nin yüzölçümü bakımından en büyük gölü hangisidir?",
+      "dogru_cevap": "Van Gölü",
+      "secenekler": [
+        "Van Gölü",
+        "Tuz Gölü",
+        "Beyşehir Gölü",
+        "Eğirdir Gölü"
+      ]
+    },
+    {
+      "harf": "Y",
+      "soru": "Antik Olimpiyat Oyunlarının ve Batı felsefesinin doğduğu Ege komşumuz hangi ülkedir?",
+      "dogru_cevap": "Yunanistan",
+      "secenekler": [
+        "Yunanistan",
+        "İtalya",
+        "Mısır",
+        "Bulgaristan"
+      ]
+    },
+    {
+      "harf": "Z",
+      "soru": "Uzun boynu ve benekli postuyla tanınan, karada yaşayan en uzun boylu hayvan hangisidir?",
+      "dogru_cevap": "Zürafa",
+      "secenekler": [
+        "Zürafa",
+        "Zebra",
+        "Fil",
+        "Devekuşu"
+      ]
+    }
+  ],
+  "orta": [
+    {
+      "harf": "A",
+      "soru": "Güney Amerika’da akan, su taşıma hacmi bakımından dünyanın en büyük nehri hangisidir?",
+      "dogru_cevap": "Amazon Nehri",
+      "secenekler": [
+        "Amazon Nehri",
+        "And Nehri",
+        "Amur Nehri",
+        "Aras Nehri"
+      ]
+    },
+    {
+      "harf": "B",
+      "soru": "Asya ile Kuzey Amerika kıtalarını birbirinden ayıran boğazın adı nedir?",
+      "dogru_cevap": "Bering Boğazı",
+      "secenekler": [
+        "Bering Boğazı",
+        "Babülmendep",
+        "Bosporus",
+        "Bass Boğazı"
+      ]
+    },
+    {
+      "harf": "C",
+      "soru": "Sıcaklığı ölçmekte kullanılan ve suyun donma noktasını sıfır, kaynama noktasını yüz kabul eden ölçek nedir?",
+      "dogru_cevap": "Celsius",
+      "secenekler": [
+        "Celsius",
+        "Candela",
+        "Coulomb",
+        "Kalori"
+      ]
+    },
+    {
+      "harf": "Ç",
+      "soru": "Hititlerin başkenti Hattuşaş’a ve meşhur leblebisine ev sahipliği yapan Karadeniz ilimiz hangisidir?",
+      "dogru_cevap": "Çorum",
+      "secenekler": [
+        "Çorum",
+        "Çankırı",
+        "Çanakkale",
+        "Amasya"
+      ]
+    },
+    {
+      "harf": "D",
+      "soru": "Canlıların kalıtsal özelliklerini taşıyan çift sarmallı molekülün kısaltması nedir?",
+      "dogru_cevap": "DNA",
+      "secenekler": [
+        "DNA",
+        "Doku",
+        "Diyafram",
+        "Enzim"
+      ]
+    },
+    {
+      "harf": "E",
+      "soru": "İzafiyet teorisini geliştiren ve E eşittir m c kare formülüyle tanınan fizikçi kimdir?",
+      "dogru_cevap": "Albert Einstein",
+      "secenekler": [
+        "Albert Einstein",
+        "Thomas Edison",
+        "Öklid",
+        "Michael Faraday"
+      ]
+    },
+    {
+      "harf": "F",
+      "soru": "Bitkilerin güneş ışığı yardımıyla karbondioksit ve sudan besin üretmesi olayına ne ad verilir?",
+      "dogru_cevap": "Fotosentez",
+      "secenekler": [
+        "Fotosentez",
+        "Fermantasyon",
+        "Fisyon",
+        "Fosilleşme"
+      ]
+    },
+    {
+      "harf": "G",
+      "soru": "Dünya çevresindeki uydular aracılığıyla anlık konum belirleyen küresel sistemin kısaltması nedir?",
+      "dogru_cevap": "GPS",
+      "secenekler": [
+        "GPS",
+        "GSM",
+        "GPRS",
+        "Radar"
+      ]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "İçinde bu harfi barındıran, beş bin yüz otuz yedi metreyle Türkiye’nin en yüksek dağı hangisidir?",
+      "dogru_cevap": "Ağrı Dağı",
+      "secenekler": [
+        "Ağrı Dağı",
+        "Kaçkar Dağı",
+        "Cilo Dağı",
+        "Bozdağ"
+      ]
+    },
+    {
+      "harf": "H",
+      "soru": "Mısır uygarlığının papirüs ve tapınak duvarlarında kullandığı resim yazısına ne ad verilir?",
+      "dogru_cevap": "Hiyeroglif",
+      "secenekler": [
+        "Hiyeroglif",
+        "Hat sanatı",
+        "Hattuşaş yazısı",
+        "Harf devrimi"
+      ]
+    },
+    {
+      "harf": "I",
+      "soru": "Trakya’da Karadeniz kıyısına ve Bulgaristan sınırına paralel uzanan Yıldız Dağları’nın diğer adı nedir?",
+      "dogru_cevap": "Istranca Dağları",
+      "secenekler": [
+        "Istranca Dağları",
+        "İsfendiyar Dağları",
+        "Ilgaz Dağları",
+        "Amanos Dağları"
+      ]
+    },
+    {
+      "harf": "İ",
+      "soru": "Bursa ilimize bağlı, hem tarihî surları hem de geleneksel çini sanatıyla dünyaca ünlü ilçemiz hangisidir?",
+      "dogru_cevap": "İznik",
+      "secenekler": [
+        "İznik",
+        "İnegöl",
+        "İnebolu",
+        "İpsala"
+      ]
+    },
+    {
+      "harf": "J",
+      "soru": "Endonezya’nın başkenti Cakarta’nın üzerinde yer aldığı kalabalık ada hangisidir?",
+      "dogru_cevap": "Java",
+      "secenekler": [
+        "Java",
+        "Sumatra",
+        "Borneo",
+        "Sulawesi"
+      ]
+    },
+    {
+      "harf": "K",
+      "soru": "Piramitlere komşu olan ve Nil Nehri kıyısında kurulan Mısır’ın başkenti hangi şehirdir?",
+      "dogru_cevap": "Kahire",
+      "secenekler": [
+        "Kahire",
+        "Kazablanka",
+        "Kartaca",
+        "Kudüs"
+      ]
+    },
+    {
+      "harf": "L",
+      "soru": "Avroya geçmeden önce İtalya’nın kullandığı resmî para biriminin adı neydi?",
+      "dogru_cevap": "Liret",
+      "secenekler": [
+        "Liret",
+        "Sterlin",
+        "Frank",
+        "Mark"
+      ]
+    },
+    {
+      "harf": "M",
+      "soru": "İlk Çağ’da Dicle ve Fırat nehirleri arasında kalan bereketli bölgeye verilen tarihî ad nedir?",
+      "dogru_cevap": "Mezopotamya",
+      "secenekler": [
+        "Mezopotamya",
+        "Makedonya",
+        "Kapadokya",
+        "Likya"
+      ]
+    },
+    {
+      "harf": "N",
+      "soru": "Cisimlerin birbirini kütleleriyle doğru orantılı çektiğini açıklayan yer çekimi yasasını ortaya koyan bilim insanı kimdir?",
+      "dogru_cevap": "Isaac Newton",
+      "secenekler": [
+        "Isaac Newton",
+        "Niels Bohr",
+        "Nikola Tesla",
+        "Alfred Nobel"
+      ]
+    },
+    {
+      "harf": "O",
+      "soru": "Güneş’ten gelen zararlı morötesi ışınları süzerek dünyadaki yaşamı koruyan atmosfer tabakası nedir?",
+      "dogru_cevap": "Ozon tabakası",
+      "secenekler": [
+        "Ozon tabakası",
+        "Oksijen kuşağı",
+        "Orta manto",
+        "Okyanus akıntısı"
+      ]
+    },
+    {
+      "harf": "Ö",
+      "soru": "Geometrinin kurucularından sayılan ve Elemanlar adlı eseriyle tanınan Antik Yunan matematikçisi kimdir?",
+      "dogru_cevap": "Öklid",
+      "secenekler": [
+        "Öklid",
+        "Pisagor",
+        "Arşimet",
+        "Thales"
+      ]
+    },
+    {
+      "harf": "P",
+      "soru": "Kimyasal elementlerin atom numaralarına göre sıralandığı çizelgeye ne ad verilir?",
+      "dogru_cevap": "Periyodik tablo",
+      "secenekler": [
+        "Periyodik tablo",
+        "Prizma dizisi",
+        "Potansiyel eğri",
+        "Polarite cetveli"
+      ]
+    },
+    {
+      "harf": "R",
+      "soru": "On beşinci yüzyılda İtalya’da başlayan, bilim ve sanatta yeniden doğuş anlamına gelen dönem nedir?",
+      "dogru_cevap": "Rönesans",
+      "secenekler": [
+        "Rönesans",
+        "Reform",
+        "Romantizm",
+        "Restorasyon"
+      ]
+    },
+    {
+      "harf": "S",
+      "soru": "Akdeniz ile Kızıldeniz’i birbirine bağlayan insan yapımı su kanalının adı nedir?",
+      "dogru_cevap": "Süveyş Kanalı",
+      "secenekler": [
+        "Süveyş Kanalı",
+        "Panama Kanalı",
+        "Korint Kanalı",
+        "Kiel Kanalı"
+      ]
+    },
+    {
+      "harf": "Ş",
+      "soru": "Mevlânâ Celâleddîn-i Rûmî’nin Konya’da her yıl on yedi Aralık’ta anıldığı kavuşma gecesine ne ad verilir?",
+      "dogru_cevap": "Şeb-i Arûs",
+      "secenekler": [
+        "Şeb-i Arûs",
+        "Şehrâyin",
+        "Şifahane",
+        "Şura"
+      ]
+    },
+    {
+      "harf": "T",
+      "soru": "Osmanlı İmparatorluğu’nda padişahların imzası niteliğindeki sanatsal sembole ne ad verilir?",
+      "dogru_cevap": "Tuğra",
+      "secenekler": [
+        "Tuğra",
+        "Tezhip",
+        "Terman",
+        "Takvim"
+      ]
+    },
+    {
+      "harf": "U",
+      "soru": "Eksen eğikliği yaklaşık doksan sekiz derece olduğu için yörüngesinde adeta yan yatmış gibi dönen gezegen hangisidir?",
+      "dogru_cevap": "Uranüs",
+      "secenekler": [
+        "Uranüs",
+        "Neptün",
+        "Merkür",
+        "Jüpiter"
+      ]
+    },
+    {
+      "harf": "Ü",
+      "soru": "Afrika kıtasının güney ucunda yer alan ve Avrupalı denizcilerin Hindistan yolunda aştıkları ünlü burun hangisidir?",
+      "dogru_cevap": "Ümit Burnu",
+      "secenekler": [
+        "Ümit Burnu",
+        "Üç Burunlar",
+        "Horn Burnu",
+        "Baba Burnu"
+      ]
+    },
+    {
+      "harf": "V",
+      "soru": "Güneş’e en yakın ikinci gezegen olmasına rağmen yoğun sera etkisi nedeniyle en sıcak gezegen olan gök cismi hangisidir?",
+      "dogru_cevap": "Venüs",
+      "secenekler": [
+        "Venüs",
+        "Merkür",
+        "Mars",
+        "Neptün"
+      ]
+    },
+    {
+      "harf": "Y",
+      "soru": "Işığın parlak bir yüzeye çarparak geldiği ortama geri dönmesi olayına fizikte ne ad verilir?",
+      "dogru_cevap": "Yansıma",
+      "secenekler": [
+        "Yansıma",
+        "Yayılma",
+        "Yoğunlaşma",
+        "Yutulma"
+      ]
+    },
+    {
+      "harf": "Z",
+      "soru": "Toprağın işlenmesi ve bitkisel üretimle ilgilenen tarım bilimine ne ad verilir?",
+      "dogru_cevap": "Ziraat",
+      "secenekler": [
+        "Ziraat",
+        "Zooloji",
+        "Jeoloji",
+        "Botanik"
+      ]
+    }
+  ],
+  "zor": [
+    {
+      "harf": "A",
+      "soru": "Güney Kutbu’nu çevreleyen, dünyanın en soğuk ve buzlarla kaplı kıtasının adı nedir?",
+      "dogru_cevap": "Antarktika",
+      "secenekler": [
+        "Antarktika",
+        "Arktika",
+        "Okyanusya",
+        "Grönland"
+      ]
+    },
+    {
+      "harf": "B",
+      "soru": "Güney Amerika’da And Dağları üzerinde yer alan ve idari başkenti La Paz olan ülke hangisidir?",
+      "dogru_cevap": "Bolivya",
+      "secenekler": [
+        "Bolivya",
+        "Brezilya",
+        "Belize",
+        "Butan"
+      ]
+    },
+    {
+      "harf": "C",
+      "soru": "Hem Fizik hem Kimya dalında Nobel Ödülü kazanan ilk bilim insanı olan polonyum ve radyumun kâşifinin soyadı nedir?",
+      "dogru_cevap": "Curie",
+      "secenekler": [
+        "Curie",
+        "Chadwick",
+        "Carnot",
+        "Cavendish"
+      ]
+    },
+    {
+      "harf": "Ç",
+      "soru": "Hitit İmparatorluğu’nun başkenti Hattuşaş’ın kalıntıları bugün hangi ilimiz sınırlarındadır?",
+      "dogru_cevap": "Çorum",
+      "secenekler": [
+        "Çorum",
+        "Çankırı",
+        "Yozgat",
+        "Kırşehir"
+      ]
+    },
+    {
+      "harf": "D",
+      "soru": "Kaşgarlı Mahmud’un on birinci yüzyılda Türk dilini Araplara öğretmek amacıyla yazdığı ilk büyük sözlüğün adı nedir?",
+      "dogru_cevap": "Divânu Lugâti’t-Türk",
+      "secenekler": [
+        "Divânu Lugâti’t-Türk",
+        "Dede Korkut Kitabı",
+        "Kutadgu Bilig",
+        "Atabetü’l-Hakayık"
+      ]
+    },
+    {
+      "harf": "E",
+      "soru": "Dünya’nın çevresini güneş ışınlarının geliş açısını kullanarak ilk kez gerçeğe çok yakın hesaplayan Antik Çağ bilgini kimdir?",
+      "dogru_cevap": "Eratosthenes",
+      "secenekler": [
+        "Eratosthenes",
+        "Epikuros",
+        "Empedokles",
+        "Öklid"
+      ]
+    },
+    {
+      "harf": "F",
+      "soru": "Elektromanyetik indüksiyon yasasını keşfederek elektrik motorunun temelini atan İngiliz bilim insanı kimdir?",
+      "dogru_cevap": "Michael Faraday",
+      "secenekler": [
+        "Michael Faraday",
+        "Enrico Fermi",
+        "Richard Feynman",
+        "Jean Foucault"
+      ]
+    },
+    {
+      "harf": "G",
+      "soru": "Kendi yaptığı teleskopla Jüpiter’in dört büyük uydusunu gözlemleyen İtalyan gökbilimci kimdir?",
+      "dogru_cevap": "Galileo Galilei",
+      "secenekler": [
+        "Galileo Galilei",
+        "Johannes Gutenberg",
+        "Carl Friedrich Gauss",
+        "Luigi Galvani"
+      ]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "İçinde bu harfi barındıran, İshak Paşa Sarayı’na ev sahipliği yapan Ağrı ilçemiz hangisidir?",
+      "dogru_cevap": "Doğubayazıt",
+      "secenekler": [
+        "Doğubayazıt",
+        "Boğazkale",
+        "Söğüt",
+        "Yatağan"
+      ]
+    },
+    {
+      "harf": "H",
+      "soru": "Mezopotamya’da kısasa kısas ilkesine dayanan ünlü yazılı kanunlarıyla tanınan Babil kralı kimdir?",
+      "dogru_cevap": "Hammurabi",
+      "secenekler": [
+        "Hammurabi",
+        "Hattuşili",
+        "Herodotos",
+        "Hannibal"
+      ]
+    },
+    {
+      "harf": "I",
+      "soru": "Aksaray ilimizde Melendiz Çayı’nın oluşturduğu, kaya kiliseleriyle ünlü vadi hangisidir?",
+      "dogru_cevap": "Ihlara Vadisi",
+      "secenekler": [
+        "Ihlara Vadisi",
+        "Işıklı Vadisi",
+        "Munzur Vadisi",
+        "Kelebekler Vadisi"
+      ]
+    },
+    {
+      "harf": "İ",
+      "soru": "Tıp Kanunu adlı eseri yüzyıllarca Avrupa üniversitelerinde ders kitabı olarak okutulan büyük İslam bilgini kimdir?",
+      "dogru_cevap": "İbn Sînâ",
+      "secenekler": [
+        "İbn Sînâ",
+        "İbn Rüşd",
+        "İbn Haldun",
+        "El-Birûnî"
+      ]
+    },
+    {
+      "harf": "J",
+      "soru": "Yüz Yıl Savaşları sırasında Fransız ordusuna önderlik eden ve Orléans Bakiresi olarak anılan ulusal kahraman kimdir?",
+      "dogru_cevap": "Jeanne d’Arc",
+      "secenekler": [
+        "Jeanne d’Arc",
+        "Jean-Jacques Rousseau",
+        "Jules Verne",
+        "Jean Monnet"
+      ]
+    },
+    {
+      "harf": "K",
+      "soru": "Yusuf Has Hacib tarafından on birinci yüzyılda yazılan ve mutluluk veren bilgi anlamına gelen siyasetname hangisidir?",
+      "dogru_cevap": "Kutadgu Bilig",
+      "secenekler": [
+        "Kutadgu Bilig",
+        "Kanunname",
+        "Kabusname",
+        "Keşfü’z-Zünun"
+      ]
+    },
+    {
+      "harf": "L",
+      "soru": "Kütlenin korunumu yasasını ortaya koyarak modern kimyanın babası sayılan Fransız bilim insanı kimdir?",
+      "dogru_cevap": "Antoine Lavoisier",
+      "secenekler": [
+        "Antoine Lavoisier",
+        "Gottfried Leibniz",
+        "Carl Linnaeus",
+        "Louis Pasteur"
+      ]
+    },
+    {
+      "harf": "M",
+      "soru": "Büyük Okyanus’u aşarak Dünya’nın çevresini dolaşan ilk deniz seferine önderlik eden Portekizli kâşif kimdir?",
+      "dogru_cevap": "Ferdinand Macellan",
+      "secenekler": [
+        "Ferdinand Macellan",
+        "Marco Polo",
+        "Vasco da Gama",
+        "Kristof Kolomb"
+      ]
+    },
+    {
+      "harf": "N",
+      "soru": "Dinamiti icat eden ve vasiyetiyle her yıl bilim, edebiyat ve barış ödülleri verilen İsveçli kimyager kimdir?",
+      "dogru_cevap": "Alfred Nobel",
+      "secenekler": [
+        "Alfred Nobel",
+        "Niels Bohr",
+        "Isaac Newton",
+        "John Nash"
+      ]
+    },
+    {
+      "harf": "O",
+      "soru": "Sekizinci yüzyılda Bilge Kağan, Kültigin ve Tonyukuk adına dikilen Türk tarihinin en eski yazılı taş anıtları hangileridir?",
+      "dogru_cevap": "Orhun Yazıtları",
+      "secenekler": [
+        "Orhun Yazıtları",
+        "Oğuzname",
+        "Yenisey Yazıtları",
+        "Karabalgasun Yazıtı"
+      ]
+    },
+    {
+      "harf": "Ö",
+      "soru": "Rubaileri ve Celâlî Takvimi üzerindeki astronomi çalışmalarıyla tanınan İranlı şair ve matematikçi kimdir?",
+      "dogru_cevap": "Ömer Hayyam",
+      "secenekler": [
+        "Ömer Hayyam",
+        "Öklid",
+        "Firdevsî",
+        "Ali Kuşçu"
+      ]
+    },
+    {
+      "harf": "P",
+      "soru": "Kuduz aşısını geliştiren ve mikrobiyolojinin öncülerinden olan Fransız bilim insanı kimdir?",
+      "dogru_cevap": "Louis Pasteur",
+      "secenekler": [
+        "Louis Pasteur",
+        "Max Planck",
+        "Blaise Pascal",
+        "Pisagor"
+      ]
+    },
+    {
+      "harf": "R",
+      "soru": "X ışınlarını keşfederek 1901 yılında tarihin ilk Nobel Fizik Ödülü’nü kazanan Alman fizikçi kimdir?",
+      "dogru_cevap": "Wilhelm Röntgen",
+      "secenekler": [
+        "Wilhelm Röntgen",
+        "Ernest Rutherford",
+        "René Descartes",
+        "Robert Boyle"
+      ]
+    },
+    {
+      "harf": "S",
+      "soru": "Sorgulama yöntemiyle Batı felsefesinin kurucularından sayılan, Platon’un hocası Antik Yunan filozofu kimdir?",
+      "dogru_cevap": "Sokrates",
+      "secenekler": [
+        "Sokrates",
+        "Sofokles",
+        "Seneca",
+        "Spinoza"
+      ]
+    },
+    {
+      "harf": "Ş",
+      "soru": "İranlı şair Firdevsî’nin yaklaşık altmış bin beyitle kaleme aldığı ünlü Fars ulusal destanı hangisidir?",
+      "dogru_cevap": "Şehname",
+      "secenekler": [
+        "Şehname",
+        "Şikâyetname",
+        "Şem ü Pervane",
+        "Mesnevi"
+      ]
+    },
+    {
+      "harf": "T",
+      "soru": "Alternatif akım elektrik sisteminin gelişimine öncülük eden Sırp kökenli mucit ve mühendis kimdir?",
+      "dogru_cevap": "Nikola Tesla",
+      "secenekler": [
+        "Nikola Tesla",
+        "Alan Turing",
+        "Evangelista Torricelli",
+        "Thales"
+      ]
+    },
+    {
+      "harf": "U",
+      "soru": "Semerkant’ta büyük bir rasathane kuran ve yıldız kataloğu Zîc-i Uluğ Bey’i hazırlayan Timur hükümdarı ve astronom kimdir?",
+      "dogru_cevap": "Uluğ Bey",
+      "secenekler": [
+        "Uluğ Bey",
+        "Uzun Hasan",
+        "Urfalı Nabi",
+        "Ömer Hayyam"
+      ]
+    },
+    {
+      "harf": "Ü",
+      "soru": "Platon’un idealar öğretisinden farklı olarak, Osmanlı’da Lale Devri sonrasında 1789’da tahta çıkıp Nizam-ı Cedid yeniliklerini başlatan padişah kimdir?",
+      "dogru_cevap": "Üçüncü Selim",
+      "secenekler": [
+        "Üçüncü Selim",
+        "Üçüncü Murad",
+        "İkinci Mahmud",
+        "Birinci Abdülhamid"
+      ]
+    },
+    {
+      "harf": "V",
+      "soru": "İlk elektrik pilini icat eden ve gerilim birimine soyadını veren İtalyan fizikçi kimdir?",
+      "dogru_cevap": "Alessandro Volta",
+      "secenekler": [
+        "Alessandro Volta",
+        "Antonio Vivaldi",
+        "Voltaire",
+        "Amerigo Vespucci"
+      ]
+    },
+    {
+      "harf": "Y",
+      "soru": "İslamiyet öncesi eski Türk devletlerinde düzenlenen cenaze törenlerine ne ad verilirdi?",
+      "dogru_cevap": "Yuğ",
+      "secenekler": [
+        "Yuğ",
+        "Yasa",
+        "Yarlığ",
+        "Toy"
+      ]
+    },
+    {
+      "harf": "Z",
+      "soru": "Sümerlerin Mezopotamya’da hem tapınak hem gözlemevi olarak kullandıkları çok katlı basamaklı kulelere ne ad verilir?",
+      "dogru_cevap": "Ziggurat",
+      "secenekler": [
+        "Ziggurat",
+        "Zerdüşt",
+        "Zeugma",
+        "Zodyak"
+      ]
+    }
+  ]
+}

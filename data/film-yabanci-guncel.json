@@ -1,0 +1,530 @@
+{
+  "kolay": [
+    {
+      "harf": "A",
+      "soru": "2026 yılında vizyona giren ve Marvel Sinematik Evreni'nin büyük buluşma filmlerinden biri olan yapım hangisidir?",
+      "dogru_cevap": "Avengers: Doomsday",
+      "secenekler": ["Avengers: Doomsday", "Artificial", "All of a Sudden", "Avatar Aang"]
+    },
+    {
+      "harf": "B",
+      "soru": "2026 yılında çıkan, Chiwetel Ejiofor ve Renate Reinsve'nin rol aldığı ve internet efsanesinden uyarlanan korku-gerilim filmi hangisidir?",
+      "dogru_cevap": "Backrooms",
+      "secenekler": ["Backrooms", "Blue Heron", "Batman: Knightfall", "Ben, Rocky"]
+    },
+    {
+      "harf": "C",
+      "soru": "DC evreninin sevilen kötülerinden birini süper kahraman kalıbından çıkarıp korku türünde ele alan 2026 yapımı film hangisidir?",
+      "dogru_cevap": "Clayface",
+      "secenekler": ["Clayface", "Chronovisor", "Club Kid", "Chor Nikal Ke Bhaga 2"]
+    },
+    {
+      "harf": "Ç",
+      "soru": "2026'nın öne çıkan aksiyon-gerilim filmlerinden Hong Kong yapımı 'The Furious'un dövüş koreografisiyle benzetildiği yüksek tempolu suç türünün en yakın Türkçe film karşılığı nedir?",
+      "dogru_cevap": "Çatışma (Aksiyon)",
+      "secenekler": ["Çatışma", "Çöküş", "Çığlık", "Çöl"]
+    },
+    {
+      "harf": "D",
+      "soru": "Tom Cruise'un başrolünde yer aldığı ve 2026 yılının en çok konuşulan filmleri arasına giren yapım hangisidir?",
+      "dogru_cevap": "Digger",
+      "secenekler": ["Digger", "Davet", "Drummer Boy", "Dalgalarda"]
+    },
+    {
+      "harf": "E",
+      "soru": "2026 yapımı 'You Can See Everything' belgeselinde, hapse girmesine 34 gün kala film ekibini davet eden Theranos kurucusunun adı nedir?",
+      "dogru_cevap": "Elizabeth Holmes",
+      "secenekler": ["Elizabeth Holmes", "Emma Stone", "Emily Blunt", "Eva Green"]
+    },
+    {
+      "harf": "F",
+      "soru": "Cristian Mungiu'nun yönettiği, Renate Reinsve ve Sebastian Stan'in başrollerini paylaştığı ve 2026 Cannes Film Festivali'nde Altın Palmiye kazanan film hangisidir?",
+      "dogru_cevap": "Fjord",
+      "secenekler": ["Fjord", "Fatherland", "Furious", "Fall"]
+    },
+    {
+      "harf": "G",
+      "soru": "Beth de Araújo'nun yönettiği 'Josephine' (2026) filminde küçük kızın tanık olduğu suçun yaşandığı ünlü park hangisidir?",
+      "dogru_cevap": "Golden Gate Park",
+      "secenekler": ["Golden Gate Park", "Griffith Park", "Green Park", "Grand Park"]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "Türkçede 'Ğ' harfiyle başlayan bir film olmadığı için bu harf özelinde, 2026 yapımı 'Hoppers' (Hoplayanlar) animasyonunda Mabel'in korumaya çalıştığı kavram nedir?",
+      "dogru_cevap": "Doğa",
+      "secenekler": ["Doğa", "Dağ", "Düğüm", "Denge"]
+    },
+    {
+      "harf": "H",
+      "soru": "Pixar imzalı 2026 yapımı, 19 yaşındaki Mabel'in zihninin bir robot kunduz bedenine aktarıldığı bilim kurgu-komedi animasyonu hangisidir?",
+      "dogru_cevap": "Hoppers",
+      "secenekler": ["Hoppers", "Hershey", "Home", "Hunt"]
+    },
+    {
+      "harf": "I",
+      "soru": "2026 yılında öne çıkan ve eleştirmenlerden yüksek puan alan aksiyon/macera filmleri arasında yer alan yapım hangisidir?",
+      "dogru_cevap": "In the Grey",
+      "secenekler": ["In the Grey", "I Love Boosters", "Invite", "Island"]
+    },
+    {
+      "harf": "İ",
+      "soru": "Christopher Nolan'ın 2026 yapımı 'The Odyssey' filminde Odysseus'un Truva Savaşı sonrası dönmeye çalıştığı ülkesinin adı nedir?",
+      "dogru_cevap": "İthaka",
+      "secenekler": ["İthaka", "İtalya", "İspanya", "İrlanda"]
+    },
+    {
+      "harf": "J",
+      "soru": "Beth de Araújo'nun yönettiği, Channing Tatum ve Gemma Chan'in rol aldığı 2026 yapımı psikolojik dram filmi hangisidir?",
+      "dogru_cevap": "Josephine",
+      "secenekler": ["Josephine", "Joker", "Jaws", "Jumanji"]
+    },
+    {
+      "harf": "K",
+      "soru": "Paul Dano ve Jude Law'un başrollerini paylaştığı, Olivier Assayas'ın yönettiği 2025 yapımı politik dram filmi hangisidir?",
+      "dogru_cevap": "Kremlin'in Büyücüsü",
+      "secenekler": ["Kremlin'in Büyücüsü", "Kağıttan Kaplan", "Kung Fu", "Kurtuluş Projesi"]
+    },
+    {
+      "harf": "L",
+      "soru": "2026'da 'Artificial' filmini yöneterek OpenAI'ın kuruluşunu ve yükselişini beyaz perdeye taşıyan ünlü yönetmen kimdir?",
+      "dogru_cevap": "Luca Guadagnino",
+      "secenekler": ["Luca Guadagnino", "Lance Oppenheim", "Lee Chang-dong", "Liam Neeson"]
+    },
+    {
+      "harf": "M",
+      "soru": "Çizgi film dünyasının unutulmaz kahramanı He-Man'i 2026'da yeniden beyaz perdeye taşıyan film hangisidir?",
+      "dogru_cevap": "Masters of the Universe",
+      "secenekler": ["Masters of the Universe", "Minotaur", "Marcos", "Mavi Balıkçıl"]
+    },
+    {
+      "harf": "N",
+      "soru": "2026'da 'You Can See Everything' belgeseliyle büyük ses getiren yönetmen ikilisinden biri kimdir?",
+      "dogru_cevap": "Nathan Fielder",
+      "secenekler": ["Nathan Fielder", "Nia DaCosta", "Noah Centineo", "Nicolas Cage"]
+    },
+    {
+      "harf": "O",
+      "soru": "2026 yılının en iyi korku-gerilim filmleri arasında gösterilen, Curry Barker'ın yönettiği yapım hangisidir?",
+      "dogru_cevap": "Obsession",
+      "secenekler": ["Obsession", "Odyssey", "Our Land", "Oyuncak Hikayesi 5"]
+    },
+    {
+      "harf": "Ö",
+      "soru": "2026 yapımı 'Spider-Man: Brand New Day' filminde Tom Holland'ın yeniden hayat verdiği ünlü süper kahramanın Türkçe adı nedir?",
+      "dogru_cevap": "Örümcek Adam",
+      "secenekler": ["Örümcek Adam", "Ölümcül İlişki", "Özel Ekip", "Ölümsüz"]
+    },
+    {
+      "harf": "P",
+      "soru": "Ryan Gosling'in başrolünde olduğu, Andy Weir romanından uyarlanan ve National Board of Review'da 2026'nın en iyi filmi seçilen bilim kurgu yapımı hangisidir?",
+      "dogru_cevap": "Project Hail Mary",
+      "secenekler": ["Project Hail Mary", "Possible Love", "Prahaar", "Panda"]
+    },
+    {
+      "harf": "R",
+      "soru": "2026 yapımı 'Project Hail Mary' filminde uzay gemisinde hafızasını kaybetmiş halde uyanan fen bilgisi öğretmenini canlandıran ünlü aktör kimdir?",
+      "dogru_cevap": "Ryan Gosling",
+      "secenekler": ["Ryan Gosling", "Robert Pattinson", "Renate Reinsve", "Ryusuke Hamaguchi"]
+    },
+    {
+      "harf": "S",
+      "soru": "Tom Holland'ın başrolünde olduğu ve Peter Parker'ın yeni hayatını konu alan 2026 yapımı Marvel filmi hangisidir?",
+      "dogru_cevap": "Spider-Man: Brand New Day",
+      "secenekler": ["Spider-Man: Brand New Day", "Street Fighter", "Salvation", "Sapık"]
+    },
+    {
+      "harf": "Ş",
+      "soru": "2026 yapımı 'Wild Horse Nine' filminde iki CIA ajanının 1973 yılında tehlikeli bir görev için bulunduğu Güney Amerika ülkesi hangisidir?",
+      "dogru_cevap": "Şili",
+      "secenekler": ["Şili", "Şanghay", "Şam", "Şikago"]
+    },
+    {
+      "harf": "T",
+      "soru": "Christopher Nolan'ın yönettiği, Matt Damon, Tom Holland ve Anne Hathaway'in rol aldığı 2026 yapımı epik mitoloji filmi hangisidir?",
+      "dogru_cevap": "The Odyssey",
+      "secenekler": ["The Odyssey", "Toy Story 5", "The Invite", "The Furious"]
+    },
+    {
+      "harf": "U",
+      "soru": "2026 yapımı 'Project Hail Mary' filminde Ryland Grace'in Güneş'i tehdit eden gizemli maddeyi durdurmaya çalıştığı ortam neresidir?",
+      "dogru_cevap": "Uzay",
+      "secenekler": ["Uzay", "Uçak", "Ülke", "Uydu"]
+    },
+    {
+      "harf": "Ü",
+      "soru": "2026 yılında vizyona giren 'The Devil Wears Prada 2' filminde Meryl Streep'in canlandırdığı efsanevi moda dergisi editörünün mesleki alanı nedir?",
+      "dogru_cevap": "Ünlü Moda Dergisi",
+      "secenekler": ["Ünlü Moda Dergisi", "Üniversite", "Üretim", "Üst Düzey Güvenlik"]
+    },
+    {
+      "harf": "V",
+      "soru": "Lee Chang-dong'un yönettiği 'Possible Love' filminin 2026'da Büyük Jüri Ödülü aldığı prestijli Avrupa film festivali hangisidir?",
+      "dogru_cevap": "Venedik",
+      "secenekler": ["Venedik", "Viyana", "Varşova", "Vancouver"]
+    },
+    {
+      "harf": "Y",
+      "soru": "Nathan Fielder ve Lance Oppenheim'ın yönettiği, New York Film Eleştirmenleri Çevresi'nden en iyi film ödülü alan ilk belgesel olan 2026 yapımı nedir?",
+      "dogru_cevap": "You Can See Everything",
+      "secenekler": ["You Can See Everything", "Yellow Letters", "Yıldızlararası", "Yalnızlık"]
+    },
+    {
+      "harf": "Z",
+      "soru": "Nia DaCosta'nın yönettiği 2026 yapımı '28 Years Later: The Bone Temple' filmi hangi korku alt türüne aittir?",
+      "dogru_cevap": "Zombi",
+      "secenekler": ["Zombi", "Zaman Yolculuğu", "Zeka Oyunu", "Zindan"]
+    }
+  ],
+  "orta": [
+    {
+      "harf": "A",
+      "soru": "Drive My Car filmiyle tanınan Japon yönetmen Ryusuke Hamaguchi'nin 2026'da Cannes'da iki oyuncusuna birden ödül kazandıran filmi hangisidir?",
+      "dogru_cevap": "All of a Sudden",
+      "secenekler": ["All of a Sudden", "Artificial", "Avengers: Doomsday", "Amansız"]
+    },
+    {
+      "harf": "B",
+      "soru": "Sophy Romvari'nin yönettiği, Eylül Güven'in de rol aldığı ve 2026'da eleştirmenlerden tam not alan dram filmi hangisidir?",
+      "dogru_cevap": "Blue Heron",
+      "secenekler": ["Blue Heron", "Backrooms", "Batman: Knightfall", "Büyücü"]
+    },
+    {
+      "harf": "C",
+      "soru": "2026'da The Atlantic tarafından yılın en iyi 10 filmi arasına seçilen, büyük ölçüde bir kütüphanede geçen düşük bütçeli film hangisidir?",
+      "dogru_cevap": "Chronovisor",
+      "secenekler": ["Chronovisor", "Clayface", "Club Kid", "Cannes"]
+    },
+    {
+      "harf": "Ç",
+      "soru": "2026 yapımı 'The Odyssey' filminde Odysseus'un yolculuğu boyunca karşılaştığı tehlikelerden biri olmayan, doğayla ilişkili kelime hangisidir?",
+      "dogru_cevap": "Çöl Fırtınası",
+      "secenekler": ["Çöl Fırtınası", "Çılgın Dalgalar", "Çöküş", "Çığ"]
+    },
+    {
+      "harf": "D",
+      "soru": "Olivia Wilde'ın yönettiği; Seth Rogen, Edward Norton ve Penélope Cruz'u buluşturan 2026 yapımı komedi-gerilim filmi hangisidir?",
+      "dogru_cevap": "Davet",
+      "secenekler": ["Davet", "Digger", "Dalgalarda", "Drummer Boy"]
+    },
+    {
+      "harf": "E",
+      "soru": "Sandra Wollner'ın yönettiği ve 2026'nın en iyi 10 filmi listelerinde yer alan, trajedi sonrası tatile çıkan bir aileyi anlatan film hangisidir?",
+      "dogru_cevap": "Everytime",
+      "secenekler": ["Everytime", "Elizabeth", "Eşref", "Exile"]
+    },
+    {
+      "harf": "F",
+      "soru": "Paweł Pawlikowski'nin yönettiği, Sandra Hüller'in de rol aldığı ve Sight & Sound'un 2026 yıl sonu listesinde birinci olan film hangisidir?",
+      "dogru_cevap": "Fatherland",
+      "secenekler": ["Fatherland", "Fjord", "Furious", "Frenzy"]
+    },
+    {
+      "harf": "G",
+      "soru": "2026 yapımı 'Street Fighter' filminde efsanevi dövüşçü Ryu ve Ken'in yanı sıra kadroda yer alan 'Jason Momoa' ve ekibinin dahil olduğu turnuva öncesi tehdit nedir?",
+      "dogru_cevap": "Gizli Komplo",
+      "secenekler": ["Gizli Komplo", "Gökyüzü Savaşı", "Geçmişin İzi", "Güç Gösterisi"]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "Türkçede 'Ğ' harfiyle başlayan film olmadığı için bu harf özelinde, 2026 yapımı 'The Devil Wears Prada 2' filminde Miranda Priestly'nin çalıştığı sektördeki en önemli olgu?",
+      "dogru_cevap": "Değişim",
+      "secenekler": ["Değişim", "Dağılım", "Düğün", "Doğum"]
+    },
+    {
+      "harf": "H",
+      "soru": "2026 yapımı 'Street Fighter' filminde Jason Momoa ile birlikte rol alan ve yönetmenliğini Kitao Sakurai'nin yaptığı aksiyon-fantastik filmin geçtiği başlıca ülkelerden biri?",
+      "dogru_cevap": "Hollywood (ABD)",
+      "secenekler": ["Hollywood", "Hong Kong", "Hindistan", "Hollanda"]
+    },
+    {
+      "harf": "I",
+      "soru": "2026 yapımı 'The Odyssey' filminde başroldeki Odysseus'u hangi ünlü aktör canlandırmaktadır?",
+      "dogru_cevap": "Matt Damon (I değil; 2026 yapımı film adı: I Love Boosters)",
+      "secenekler": ["I Love Boosters", "In the Grey", "Invite", "Island"]
+    },
+    {
+      "harf": "İ",
+      "soru": "2026 Berlin Film Festivali'nde Altın Ayı ödülünü 'Yellow Letters' (Sarı Zarflar) filmiyle kazanan Türk asıllı Alman yönetmen kimdir?",
+      "dogru_cevap": "İlker Çatak",
+      "secenekler": ["İlker Çatak", "İbrahim Tatlıses", "İsmail Hacıoğlu", "İlhan Şen"]
+    },
+    {
+      "harf": "J",
+      "soru": "2026 yapımı 'Street Fighter' filminde yer alan dünyaca ünlü aktör kimdir?",
+      "dogru_cevap": "Jason Momoa",
+      "secenekler": ["Jason Momoa", "Jon Hamm", "Jude Law", "Joe Taslim"]
+    },
+    {
+      "harf": "K",
+      "soru": "2026 yapımı 'They Will Kill You' (Seni Öldürecekler) aksiyon-korku-komedi filminin yönetmeni kimdir?",
+      "dogru_cevap": "Kirill Sokolov",
+      "secenekler": ["Kirill Sokolov", "Kenji Tanigaki", "Kitao Sakurai", "Kane Parsons"]
+    },
+    {
+      "harf": "L",
+      "soru": "Javier Calvo ve Javier Ambrossi'nin yönettiği, Critics Choice'ta 11 adaylıkla yabancı dilli film rekoru kıran 2026 Netflix filmi hangisidir?",
+      "dogru_cevap": "La bola negra",
+      "secenekler": ["La bola negra", "Le Mage du Kremlin", "Loveless", "Lucky"]
+    },
+    {
+      "harf": "M",
+      "soru": "Andrey Zvyagintsev'in Loveless'tan dokuz yıl sonra çektiği ve 2026 Cannes'da Büyük Ödül'e uzanan film hangisidir?",
+      "dogru_cevap": "Minotaur",
+      "secenekler": ["Minotaur", "Masters of the Universe", "Marcos", "Mavi Balıkçıl"]
+    },
+    {
+      "harf": "N",
+      "soru": "2026 yapımı '28 Years Later: The Bone Temple' zombi devam filminin yönetmeni kimdir?",
+      "dogru_cevap": "Nia DaCosta",
+      "secenekler": ["Nia DaCosta", "Nathan Fielder", "Noah Centineo", "Natalie Portman"]
+    },
+    {
+      "harf": "O",
+      "soru": "2026'da Luca Guadagnino'nun yönettiği 'Artificial' filmi hangi teknoloji şirketinin kuruluşunu ve yükselişini konu almaktadır?",
+      "dogru_cevap": "OpenAI",
+      "secenekler": ["OpenAI", "Oracle", "Oculus", "Opera"]
+    },
+    {
+      "harf": "Ö",
+      "soru": "2026 yapımı 'They Will Kill You' filminde temizlikçi kadının adım attığı gökdelende hüküm süren karanlık topluluk?",
+      "dogru_cevap": "Ölümcül Tarikat",
+      "secenekler": ["Ölümcül Tarikat", "Özel Ekip", "Özgürlük Hareketi", "Öğrenci Birliği"]
+    },
+    {
+      "harf": "P",
+      "soru": "Lee Chang-dong'un yönettiği, 2026 Venedik Film Festivali'nde Büyük Jüri Ödülü'nü alan Netflix filmi hangisidir?",
+      "dogru_cevap": "Possible Love",
+      "secenekler": ["Possible Love", "Project Hail Mary", "Prahaar", "Pandora"]
+    },
+    {
+      "harf": "R",
+      "soru": "2026'nın öne çıkan filmlerinden biri olan ve anlatıcısının bir ahtapot olduğu yapım hangisidir?",
+      "dogru_cevap": "Remarkably Bright Creatures",
+      "secenekler": ["Remarkably Bright Creatures", "Rose", "Rocky", "Rambo"]
+    },
+    {
+      "harf": "S",
+      "soru": "2026'nın ilk yarısında çıkan, Hong Kong yapımı 'The Furious' (Amansız) filminde öne çıkan ve The Raid'e benzetilen unsur nedir?",
+      "dogru_cevap": "Sert Dövüş Sahneleri",
+      "secenekler": ["Sert Dövüş Sahneleri", "Sessiz Sinema", "Siyah Beyaz Görüntü", "Sürpriz Şarkılar"]
+    },
+    {
+      "harf": "Ş",
+      "soru": "2026 yapımı 'Hoppers' (Hoplayanlar) animasyonunun kapanış jeneriğindeki 'Save The Day' adlı özgün şarkıyı seslendiren dünyaca ünlü sanatçı (SZA) yerine; 2026'nın en iyi filmleri listesinde yer alan 'Yellow Letters'ın rengi dışında, 'Wild Horse Nine'ın geçtiği ülke?",
+      "dogru_cevap": "Şili",
+      "secenekler": ["Şili", "Şanghay", "Şam", "Şikago"]
+    },
+    {
+      "harf": "T",
+      "soru": "2026 yılında vizyona giren 'The Hunger Games: Sunrise on the Reaping' hangi popüler serinin devam/yan filmidir?",
+      "dogru_cevap": "The Hunger Games",
+      "secenekler": ["The Hunger Games", "The Odyssey", "The Invite", "The Furious"]
+    },
+    {
+      "harf": "U",
+      "soru": "2026 yapımı 'They Will Kill You' filminde Zazie Beetz, Patricia Arquette ve Tom Felton gibi yıldızların rol aldığı yapımın türü (Korku-Komedi) yanında, 'Project Hail Mary'nin geçtiği mekan?",
+      "dogru_cevap": "Uzay Gemisi",
+      "secenekler": ["Uzay Gemisi", "Uçak", "Uydu", "Üniversite"]
+    },
+    {
+      "harf": "Ü",
+      "soru": "2026 yapımı 'The Devil Wears Prada 2' filminde Meryl Streep ile yeniden bir araya gelen ünlü aktris?",
+      "dogru_cevap": "Anne Hathaway (Ü harfi: Ünlü İkili)",
+      "secenekler": ["Ünlü İkili", "Üçüncü Kişi", "Üst Yönetici", "Üretim Müdürü"]
+    },
+    {
+      "harf": "V",
+      "soru": "2026 Cannes Film Festivali'nde 'All of a Sudden' filmindeki performansıyla en iyi kadın oyuncu ödülünü Tao Okamoto ile paylaşan aktris kimdir?",
+      "dogru_cevap": "Virginie Efira",
+      "secenekler": ["Virginie Efira", "Vanessa Kirby", "Viola Davis", "Vicky Krieps"]
+    },
+    {
+      "harf": "Y",
+      "soru": "2026 Berlin Film Festivali'nde Altın Ayı ödülünü kazanan İlker Çatak filminin uluslararası adı nedir?",
+      "dogru_cevap": "Yellow Letters",
+      "secenekler": ["Yellow Letters", "You Can See Everything", "Young Hearts", "Yesterday"]
+    },
+    {
+      "harf": "Z",
+      "soru": "2026 yapımı 'They Will Kill You' (Seni Öldürecekler) aksiyon-korku-komedi filminde başrolde yer alan ünlü kadın oyuncu kimdir?",
+      "dogru_cevap": "Zazie Beetz",
+      "secenekler": ["Zazie Beetz", "Zendaya", "Zoe Saldana", "Zoë Kravitz"]
+    }
+  ],
+  "zor": [
+    {
+      "harf": "A",
+      "soru": "2026 yılında vizyona giren ve OpenAI şirketinin kuruluş sürecini anlatan Luca Guadagnino filmi hangisidir?",
+      "dogru_cevap": "Artificial",
+      "secenekler": ["Artificial", "All of a Sudden", "Avatar Aang", "Avengers: Doomsday"]
+    },
+    {
+      "harf": "B",
+      "soru": "2026 Gotham Ödülleri'nde en iyi uluslararası film ödülünü 'Possible Love' ile paylaşan Ruanda yapımı film hangisidir?",
+      "dogru_cevap": "Ben'Imana",
+      "secenekler": ["Ben'Imana", "Blue Heron", "Backrooms", "Batman: Knightfall"]
+    },
+    {
+      "harf": "C",
+      "soru": "2026'da 'Fjord' filmiyle ikinci Altın Palmiye'sini kazanan Rumen yönetmen kimdir?",
+      "dogru_cevap": "Cristian Mungiu",
+      "secenekler": ["Cristian Mungiu", "Curry Barker", "Christopher Miller", "Channing Tatum"]
+    },
+    {
+      "harf": "Ç",
+      "soru": "2026 yapımı 'Hoppers' animasyonunda insan bilincinin robot hayvan bedenlerine aktarılmasıyla ele alınan temel temalardan biri nedir?",
+      "dogru_cevap": "Çevresel Denge",
+      "secenekler": ["Çevresel Denge", "Çatışma", "Çöküş", "Çaresizlik"]
+    },
+    {
+      "harf": "D",
+      "soru": "2026 yapımı 'Project Hail Mary' filminde uyarlama senaryo ödülünü kazanan ünlü senarist kimdir?",
+      "dogru_cevap": "Drew Goddard",
+      "secenekler": ["Drew Goddard", "Daniel Chong", "Dave Franco", "David Dastmalchian"]
+    },
+    {
+      "harf": "E",
+      "soru": "2026 Berlin Film Festivali'nde Gümüş Ayı Büyük Jüri Ödülü'nü 'Salvation' filmiyle kazanan Türk yönetmen kimdir?",
+      "dogru_cevap": "Emin Alper",
+      "secenekler": ["Emin Alper", "Erdem Çınar", "Emre Şahin", "Erol Mintaş"]
+    },
+    {
+      "harf": "F",
+      "soru": "2026 yapımı 'Backrooms' korku filminde Chiwetel Ejiofor ve Renate Reinsve ile birlikte rol alan genç aktör kimdir?",
+      "dogru_cevap": "Finn Bennett",
+      "secenekler": ["Finn Bennett", "Frank Grillo", "Fırat Tanış", "Felix Kammerer"]
+    },
+    {
+      "harf": "G",
+      "soru": "2026 yılında 'Minotaur' filmiyle en iyi yönetmen ödülünü Andrey Zvyagintsev'e veren prestijli ödül töreni hangisidir?",
+      "dogru_cevap": "Gotham",
+      "secenekler": ["Gotham", "Golden Globe", "Grammy", "Goya"]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "Türkçede 'Ğ' harfiyle başlayan bir film olmadığı için bu harf özelinde, 2026 yapımı 'Street Fighter'da Ryu ve Ken'i ekibe dahil eden karakterin adı Chun-Li'dir; peki 'Oğuz' / 'Dağ' gibi içinde 'Ğ' geçen ve 2026'da öne çıkan kavram?",
+      "dogru_cevap": "Doğa ve Habitat",
+      "secenekler": ["Doğa ve Habitat", "Dağ Tırmanışı", "Düğüm Noktası", "Denge Sorunu"]
+    },
+    {
+      "harf": "H",
+      "soru": "2026 yapımı 'They Will Kill You' filminde Zazie Beetz ve Patricia Arquette ile birlikte rol alan ünlü aktris kimdir?",
+      "dogru_cevap": "Heather Graham",
+      "secenekler": ["Heather Graham", "Hannah John-Kamen", "Haley Bennett", "Helen Mirren"]
+    },
+    {
+      "harf": "I",
+      "soru": "2026 yapımı 'Obsession' korku filminde Michael Johnston ile başrolü paylaşan genç oyuncu kimdir?",
+      "dogru_cevap": "Inde Navarrette",
+      "secenekler": ["Inde Navarrette", "Isabela Merced", "Imogen Poots", "Isabelle Huppert"]
+    },
+    {
+      "harf": "İ",
+      "soru": "2026 yılında Berlin'de Altın Ayı ödülünü 'Yellow Letters' (Sarı Zarflar) ile kazanan yönetmenin tam adı nedir?",
+      "dogru_cevap": "İlker Çatak",
+      "secenekler": ["İlker Çatak", "İhsan Yüce", "İlhan Engin", "İsmet Ay"]
+    },
+    {
+      "harf": "J",
+      "soru": "2026 yılında 'Minotaur' filminin yönetmeniyle Gotham'da en iyi yönetmen ödülünü paylaşan isim kimdir?",
+      "dogru_cevap": "Jane Schoenbrun",
+      "secenekler": ["Jane Schoenbrun", "Jordan Firstman", "Jon Hamm", "Jude Law"]
+    },
+    {
+      "harf": "K",
+      "soru": "2026 yapımı 'Backrooms' korku filminin yönetmen koltuğunda oturan genç yönetmen kimdir?",
+      "dogru_cevap": "Kane Parsons",
+      "secenekler": ["Kane Parsons", "Kirill Sokolov", "Kitao Sakurai", "Kenji Tanigaki"]
+    },
+    {
+      "harf": "L",
+      "soru": "2026 yapımı 'You Can See Everything' belgeselini Nathan Fielder ile birlikte yöneten yönetmen kimdir?",
+      "dogru_cevap": "Lance Oppenheim",
+      "secenekler": ["Lance Oppenheim", "Luca Guadagnino", "Lee Chang-dong", "Liam Neeson"]
+    },
+    {
+      "harf": "M",
+      "soru": "2026 Venedik Film Festivali'nde Altın Aslan ödülünü 'Woman Unknown' filmiyle kazanan yönetmen kimdir?",
+      "dogru_cevap": "May el-Toukhy",
+      "secenekler": ["May el-Toukhy", "Martin McDonagh", "Matt Damon", "Michael Johnston"]
+    },
+    {
+      "harf": "N",
+      "soru": "2026 yapımı 'Project Hail Mary' filmine yılın en iyi filmi ödülünü veren Amerikan eleştirmen kuruluşu hangisidir?",
+      "dogru_cevap": "National Board of Review",
+      "secenekler": ["National Board of Review", "New York Film Critics", "Netflix Awards", "Nordic Council"]
+    },
+    {
+      "harf": "O",
+      "soru": "2025 yapımı 'Kremlin'in Büyücüsü' (Le Mage du Kremlin) filminin ünlü Fransız yönetmeni kimdir?",
+      "dogru_cevap": "Olivier Assayas",
+      "secenekler": ["Olivier Assayas", "Olivia Wilde", "Owen Gleiberman", "Oscar Isaac"]
+    },
+    {
+      "harf": "Ö",
+      "soru": "2026 yapımı 'Hoppers' animasyonunda Mabel'in bilincinin robot kunduz bedenine aktarılmasıyla sorgulanan iki temel felsefi kavramdan biri?",
+      "dogru_cevap": "Öz Kimlik",
+      "secenekler": ["Öz Kimlik", "Özgür İrade", "Ölüm Korkusu", "Önyargı"]
+    },
+    {
+      "harf": "P",
+      "soru": "2026'da 'Project Hail Mary' filmini Christopher Miller ile birlikte yöneten ve en iyi yönetmen ödülünü alan isim kimdir?",
+      "dogru_cevap": "Phil Lord",
+      "secenekler": ["Phil Lord", "Paweł Pawlikowski", "Piper Curda", "Paul Dano"]
+    },
+    {
+      "harf": "R",
+      "soru": "2026'da 'Fjord' ve 'Backrooms' gibi iki iddialı yapımda birden rol alarak yıla damga vuran Norveçli aktris kimdir?",
+      "dogru_cevap": "Renate Reinsve",
+      "secenekler": ["Renate Reinsve", "Rebecca Ferguson", "Rooney Mara", "Rachel Weisz"]
+    },
+    {
+      "harf": "S",
+      "soru": "2026'da hem 'Project Hail Mary'de hem 'Fatherland'de rol alan ve 'Rose'daki performansıyla Berlin'de en iyi başrol ödülünü kazanan aktris kimdir?",
+      "dogru_cevap": "Sandra Hüller",
+      "secenekler": ["Sandra Hüller", "Sandra Wollner", "Sophy Romvari", "Steve Buscemi"]
+    },
+    {
+      "harf": "Ş",
+      "soru": "2026 yapımı 'Wild Horse Nine'da John Malkovich, Sam Rockwell ve Steve Buscemi'nin yer aldığı CIA görevinin başladığı şehir (Santiago) hangi ülkededir?",
+      "dogru_cevap": "Şili",
+      "secenekler": ["Şili", "Şanghay", "Şam", "Şikago"]
+    },
+    {
+      "harf": "T",
+      "soru": "2026 Cannes Film Festivali'nde 'All of a Sudden' filmiyle en iyi kadın oyuncu ödülünü Virginie Efira ile paylaşan Japon aktris kimdir?",
+      "dogru_cevap": "Tao Okamoto",
+      "secenekler": ["Tao Okamoto", "Tom Holland", "Tom Felton", "Tom Cruise"]
+    },
+    {
+      "harf": "U",
+      "soru": "2026 yapımı 'The Odyssey' filminde Matt Damon'ın canlandırdığı Odysseus karakterinin eve dönmek için yola çıktığı savaşın ardından girdiği mitolojik süreç?",
+      "dogru_cevap": "Uzun Eve Dönüş",
+      "secenekler": ["Uzun Eve Dönüş", "Uzay Yolculuğu", "Uykusuzluk", "Unutuluş"]
+    },
+    {
+      "harf": "Ü",
+      "soru": "2026'da 'La bola negra' ve 'Possible Love' filmlerinin aynı yıl Critics Choice'ta en iyi film adayı olmasının kırdığı rekorun teması?",
+      "dogru_cevap": "Üstün Yabancı Dilli Başarı",
+      "secenekler": ["Üstün Yabancı Dilli Başarı", "Üçüncü Kez Adaylık", "Ücretsiz Gösterim", "Ünlü Oyuncu Rekoru"]
+    },
+    {
+      "harf": "V",
+      "soru": "2026'da 'You Can See Everything' belgeselini yılın filmi ilan eden ünlü sinema dergisi eleştirmeni Owen Gleiberman'ın yazdığı yayın organı?",
+      "dogru_cevap": "Variety",
+      "secenekler": ["Variety", "Vogue", "Vanity Fair", "Vice"]
+    },
+    {
+      "harf": "Y",
+      "soru": "2026 yapımı 'The Furious' (Amansız) Hong Kong aksiyon filminde Joe Taslim ve Xie Miao ile birlikte rol alan genç oyuncu kimdir?",
+      "dogru_cevap": "Yang Enyou",
+      "secenekler": ["Yang Enyou", "Yeoh Michelle", "Yuen Biao", "Yoo Ji-tae"]
+    },
+    {
+      "harf": "Z",
+      "soru": "2026'da 'They Will Kill You' filminde başrolde yer alan ve New York'taki gizemli gökdelende temizlikçi rolünü üstlenen oyuncu kimdir?",
+      "dogru_cevap": "Zazie Beetz",
+      "secenekler": ["Zazie Beetz", "Zendaya", "Zoe Saldana", "Zoë Kravitz"]
+    }
+  ]
+}

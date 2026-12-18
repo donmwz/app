@@ -1,0 +1,965 @@
+{
+  "kolay": [
+    {
+      "harf": "A",
+      "soru": "Mustafa Kemal'e 1934'te TBMM tarafından verilen soyadı nedir?",
+      "dogru_cevap": "Atatürk",
+      "secenekler": [
+        "Atatürk",
+        "Alparslan",
+        "Abdülhamit",
+        "Akıncı"
+      ]
+    },
+    {
+      "harf": "B",
+      "soru": "Fatih Sultan Mehmet'in 1453'te sona erdirdiği, başkenti Konstantinopolis olan imparatorluk hangisidir?",
+      "dogru_cevap": "Bizans",
+      "secenekler": [
+        "Bizans",
+        "Babil",
+        "Bulgar Krallığı",
+        "Bağdat Halifeliği"
+      ]
+    },
+    {
+      "harf": "C",
+      "soru": "Moğol İmparatorluğu'nu kuran ve 13. yüzyılda Asya'nın büyük bölümünü fetheden hükümdar kimdir?",
+      "dogru_cevap": "Cengiz Han",
+      "secenekler": [
+        "Cengiz Han",
+        "Cem Sultan",
+        "Celaleddin Harezmşah",
+        "Cevdet Paşa"
+      ]
+    },
+    {
+      "harf": "Ç",
+      "soru": "1915'te Osmanlı'nın Boğaz'ı geçmeye çalışan İtilaf donanmasına karşı büyük zafer kazandığı yer neresidir?",
+      "dogru_cevap": "Çanakkale",
+      "secenekler": [
+        "Çanakkale",
+        "Çorum",
+        "Çankırı",
+        "Çeşme"
+      ]
+    },
+    {
+      "harf": "D",
+      "soru": "Atatürk'ün 10 Kasım 1938'de hayatını kaybettiği, İstanbul'da Boğaz kıyısındaki saray hangisidir?",
+      "dogru_cevap": "Dolmabahçe Sarayı",
+      "secenekler": [
+        "Dolmabahçe Sarayı",
+        "Dolmabahçe Camii",
+        "Dikmen Köşkü",
+        "Doğancılar Sarayı"
+      ]
+    },
+    {
+      "harf": "E",
+      "soru": "Osmanlı Devleti'nin 1365'ten 1453'e kadar başkenti olan Trakya'daki şehir neresidir?",
+      "dogru_cevap": "Edirne",
+      "secenekler": [
+        "Edirne",
+        "Erzurum",
+        "Eskişehir",
+        "Erzincan"
+      ]
+    },
+    {
+      "harf": "F",
+      "soru": "1453'te İstanbul'u fetheden Osmanlı padişahı kimdir?",
+      "dogru_cevap": "Fatih Sultan Mehmet",
+      "secenekler": [
+        "Fatih Sultan Mehmet",
+        "Fevzi Çakmak",
+        "Fuat Paşa",
+        "Fazıl Ahmed Paşa"
+      ]
+    },
+    {
+      "harf": "G",
+      "soru": "Dünyanın yedi harikasından günümüze ulaşan tek yapı olan Büyük Piramit hangi şehrin yakınındadır?",
+      "dogru_cevap": "Giza",
+      "secenekler": [
+        "Giza",
+        "Gordion",
+        "Gazze",
+        "Granada"
+      ]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "Rumeli Hisarı ile Anadolu Hisarı'nın karşılıklı yer aldığı, Karadeniz ile Marmara'yı birbirine bağlayan su yolu hangisidir?",
+      "dogru_cevap": "İstanbul Boğazı",
+      "secenekler": [
+        "İstanbul Boğazı",
+        "Çanakkale Boğazı",
+        "Kerç Boğazı",
+        "Cebelitarık Boğazı"
+      ]
+    },
+    {
+      "harf": "H",
+      "soru": "Hz. Muhammed'in 622'de Mekke'den Medine'ye yaptığı göç hangi adla anılır?",
+      "dogru_cevap": "Hicret",
+      "secenekler": [
+        "Hicret",
+        "Hudeybiye",
+        "Hendek",
+        "Huneyn"
+      ]
+    },
+    {
+      "harf": "I",
+      "soru": "Sümerlerin, Babillilerin ve Asurluların yaşadığı Mezopotamya'nın büyük bölümü bugün hangi ülke sınırları içindedir?",
+      "dogru_cevap": "Irak",
+      "secenekler": [
+        "Irak",
+        "Iğdır",
+        "Isparta",
+        "Ihlara"
+      ]
+    },
+    {
+      "harf": "İ",
+      "soru": "Kurtuluş Savaşı'nda Yunan ordusuna karşı 1921'de kazanılan ilk büyük başarı hangi adla anılır?",
+      "dogru_cevap": "İnönü Muharebeleri",
+      "secenekler": [
+        "İnönü Muharebeleri",
+        "İzmir Çıkarması",
+        "İskenderun Antlaşması",
+        "İstiklal Marşı"
+      ]
+    },
+    {
+      "harf": "J",
+      "soru": "1945'te Hiroşima ve Nagazaki'ye atom bombası atılan ülke hangisidir?",
+      "dogru_cevap": "Japonya",
+      "secenekler": [
+        "Japonya",
+        "Jamaika",
+        "Jersey",
+        "Jibuti"
+      ]
+    },
+    {
+      "harf": "K",
+      "soru": "Osmanlı'nın en geniş sınırlarına ulaştığı dönemde tahtta bulunan Süleyman, hukuk düzenlemeleri nedeniyle hangi lakapla anılır?",
+      "dogru_cevap": "Kanuni",
+      "secenekler": [
+        "Kanuni",
+        "Kösem",
+        "Kuyucu",
+        "Karamustafa"
+      ]
+    },
+    {
+      "harf": "L",
+      "soru": "Türkiye'nin sınırlarını belirleyen ve 24 Temmuz 1923'te imzalanan barış antlaşması hangi şehrin adını taşır?",
+      "dogru_cevap": "Lozan",
+      "secenekler": [
+        "Lozan",
+        "Londra",
+        "Lahey",
+        "Locarno"
+      ]
+    },
+    {
+      "harf": "M",
+      "soru": "1071'de Alparslan'ın Bizans'ı yenerek Anadolu'nun kapılarını Türklere açtığı savaş hangisidir?",
+      "dogru_cevap": "Malazgirt Savaşı",
+      "secenekler": [
+        "Malazgirt Savaşı",
+        "Mohaç Savaşı",
+        "Miryokefalon Savaşı",
+        "Mercidabık Savaşı"
+      ]
+    },
+    {
+      "harf": "N",
+      "soru": "Waterloo'da yenilip Saint Helena Adası'na sürgüne gönderilen Fransız imparatoru kimdir?",
+      "dogru_cevap": "Napolyon",
+      "secenekler": [
+        "Napolyon",
+        "Nelson",
+        "Nikolay",
+        "Necip Paşa"
+      ]
+    },
+    {
+      "harf": "O",
+      "soru": "Osmanlı Devleti'nin kurucusu kimdir?",
+      "dogru_cevap": "Osman Bey",
+      "secenekler": [
+        "Osman Bey",
+        "Orhan Bey",
+        "Oğuz Kağan",
+        "Osman Hamdi Bey"
+      ]
+    },
+    {
+      "harf": "Ö",
+      "soru": "Hem takvim çalışmalarıyla hem de \"Rubailer\"iyle tanınan Selçuklu dönemi bilgini kimdir?",
+      "dogru_cevap": "Ömer Hayyam",
+      "secenekler": [
+        "Ömer Hayyam",
+        "Ömer Seyfettin",
+        "Özdemir Asaf",
+        "Ömer Halisdemir"
+      ]
+    },
+    {
+      "harf": "P",
+      "soru": "1513'te Amerika kıtasını da gösteren ünlü dünya haritasını çizen Osmanlı denizcisi kimdir?",
+      "dogru_cevap": "Piri Reis",
+      "secenekler": [
+        "Piri Reis",
+        "Pir Sultan Abdal",
+        "Pargalı İbrahim Paşa",
+        "Pertev Paşa"
+      ]
+    },
+    {
+      "harf": "R",
+      "soru": "Romulus ve Remus efsanesiyle anılan, antik çağın en büyük imparatorluklarından birinin başkenti hangi şehirdir?",
+      "dogru_cevap": "Roma",
+      "secenekler": [
+        "Roma",
+        "Rodos",
+        "Ravenna",
+        "Reims"
+      ]
+    },
+    {
+      "harf": "S",
+      "soru": "Mustafa Kemal'in komutasında 22 gün 22 gece süren ve Yunan ilerleyişini durduran 1921 muharebesi hangisidir?",
+      "dogru_cevap": "Sakarya Meydan Muharebesi",
+      "secenekler": [
+        "Sakarya Meydan Muharebesi",
+        "Sivas Kongresi",
+        "Sevr Antlaşması",
+        "Sarıkamış Harekâtı"
+      ]
+    },
+    {
+      "harf": "Ş",
+      "soru": "1514'te Yavuz Sultan Selim'in Çaldıran'da yendiği Safevi hükümdarı kimdir?",
+      "dogru_cevap": "Şah İsmail",
+      "secenekler": [
+        "Şah İsmail",
+        "Şeyh Bedreddin",
+        "Şemsi Paşa",
+        "Şehzade Mustafa"
+      ]
+    },
+    {
+      "harf": "T",
+      "soru": "Homeros'un İlyada destanına konu olan, Çanakkale yakınlarındaki antik kent hangisidir?",
+      "dogru_cevap": "Truva",
+      "secenekler": [
+        "Truva",
+        "Tarsus",
+        "Tuşpa",
+        "Tlos"
+      ]
+    },
+    {
+      "harf": "U",
+      "soru": "Van Gölü çevresinde krallık kuran ve başkenti Tuşpa olan Anadolu uygarlığı hangisidir?",
+      "dogru_cevap": "Urartular",
+      "secenekler": [
+        "Urartular",
+        "Uygurlar",
+        "Umeyyadlar",
+        "Uruk Krallığı"
+      ]
+    },
+    {
+      "harf": "Ü",
+      "soru": "Edirne'de II. Murad döneminde yapılan ve dönemin mimari yeniliklerini taşıyan cami hangisidir?",
+      "dogru_cevap": "Üç Şerefeli Cami",
+      "secenekler": [
+        "Üç Şerefeli Cami",
+        "Üsküdar Mihrimah Sultan Camii",
+        "Üsküdar Atik Valide Camii",
+        "Üsküdar Çinili Camii"
+      ]
+    },
+    {
+      "harf": "V",
+      "soru": "Osmanlı ordusunun 1529'da ve 1683'te iki kez kuşattığı Avrupa başkenti hangisidir?",
+      "dogru_cevap": "Viyana",
+      "secenekler": [
+        "Viyana",
+        "Venedik",
+        "Varşova",
+        "Versay"
+      ]
+    },
+    {
+      "harf": "Y",
+      "soru": "Mısır'ı fethedip halifeliği Osmanlı'ya getiren padişah kimdir?",
+      "dogru_cevap": "Yavuz Sultan Selim",
+      "secenekler": [
+        "Yavuz Sultan Selim",
+        "Yıldırım Bayezid",
+        "Yusuf Has Hacip",
+        "Yahya Kemal"
+      ]
+    },
+    {
+      "harf": "Z",
+      "soru": "Mustafa Kemal Atatürk'ün annesinin adı nedir?",
+      "dogru_cevap": "Zübeyde Hanım",
+      "secenekler": [
+        "Zübeyde Hanım",
+        "Zeynep Hanım",
+        "Zehra Hanım",
+        "Zeliha Hanım"
+      ]
+    }
+  ],
+  "orta": [
+    {
+      "harf": "A",
+      "soru": "Sokrates, Platon ve Aristoteles'in yaşadığı, demokrasinin doğduğu antik şehir devleti hangisidir?",
+      "dogru_cevap": "Atina",
+      "secenekler": [
+        "Atina",
+        "Argos",
+        "Apollonia",
+        "Abdera"
+      ]
+    },
+    {
+      "harf": "B",
+      "soru": "14. yüzyılda Avrupa'da nüfusun yaklaşık üçte birinin ölümüne yol açan salgın hastalık hangisidir?",
+      "dogru_cevap": "Büyük Veba",
+      "secenekler": [
+        "Büyük Veba",
+        "Bulaşıcı Çiçek",
+        "Boğmaca",
+        "Beriberi"
+      ]
+    },
+    {
+      "harf": "C",
+      "soru": "Fatih Sultan Mehmet'in ölümünden sonra kardeşi II. Bayezid ile taht mücadelesine giren şehzade kimdir?",
+      "dogru_cevap": "Cem Sultan",
+      "secenekler": [
+        "Cem Sultan",
+        "Cihangir",
+        "Cüneyt Bey",
+        "Canbazoğlu Ali Paşa"
+      ]
+    },
+    {
+      "harf": "Ç",
+      "soru": "Yavuz Sultan Selim ile Şah İsmail arasında 1514'te yapılan ve Doğu Anadolu'nun Osmanlı'ya geçmesini sağlayan savaş hangisidir?",
+      "dogru_cevap": "Çaldıran Savaşı",
+      "secenekler": [
+        "Çaldıran Savaşı",
+        "Çıldır Savaşı",
+        "Çanakkale Savaşı",
+        "Çeşme Baskını"
+      ]
+    },
+    {
+      "harf": "D",
+      "soru": "1071'den sonra Anadolu'da Sivas, Tokat ve Niksar çevresinde hüküm süren Türk beyliği hangisidir?",
+      "dogru_cevap": "Danişmendliler",
+      "secenekler": [
+        "Danişmendliler",
+        "Dulkadiroğulları",
+        "Dilmaçoğulları",
+        "Dımışk Atabeyliği"
+      ]
+    },
+    {
+      "harf": "E",
+      "soru": "Mustafa Kemal'in 1919'da ulusal egemenlik vurgusunu yaptığı, Doğu Anadolu'daki ilk büyük kongre hangisidir?",
+      "dogru_cevap": "Erzurum Kongresi",
+      "secenekler": [
+        "Erzurum Kongresi",
+        "Edirne Kongresi",
+        "Elazığ Kongresi",
+        "Eskişehir Kongresi"
+      ]
+    },
+    {
+      "harf": "F",
+      "soru": "Alfabeyi yayarak Akdeniz'de ticaret yapan, bugünkü Lübnan kıyılarında yaşamış uygarlık hangisidir?",
+      "dogru_cevap": "Fenikeliler",
+      "secenekler": [
+        "Fenikeliler",
+        "Frigler",
+        "Franklar",
+        "Firavunlar"
+      ]
+    },
+    {
+      "harf": "G",
+      "soru": "Kesilemeyen düğüm efsanesini Büyük İskender'in kılıcıyla çözdüğü, Frig başkenti hangisidir?",
+      "dogru_cevap": "Gordion",
+      "secenekler": [
+        "Gordion",
+        "Göbeklitepe",
+        "Gavur Kalesi",
+        "Gediz"
+      ]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "Büyük Selçuklu Devleti'nin kurucusu hangi beydir?",
+      "dogru_cevap": "Tuğrul Bey",
+      "secenekler": [
+        "Tuğrul Bey",
+        "Oğuz Kağan",
+        "Buğra Han",
+        "Ertuğrul Gazi"
+      ]
+    },
+    {
+      "harf": "H",
+      "soru": "Roma'ya karşı Alpler'i fillerle aşan ünlü Kartacalı komutan kimdir?",
+      "dogru_cevap": "Hannibal",
+      "secenekler": [
+        "Hannibal",
+        "Hamilkar",
+        "Hasdrubal",
+        "Herakleios"
+      ]
+    },
+    {
+      "harf": "I",
+      "soru": "1856'da Kırım Savaşı sonrasında ilan edilen ve gayrimüslimlere eşitlik tanıyan ferman hangisidir?",
+      "dogru_cevap": "Islahat Fermanı",
+      "secenekler": [
+        "Islahat Fermanı",
+        "İmtiyaz Fermanı",
+        "İskân Fermanı",
+        "Isparta Nizamnamesi"
+      ]
+    },
+    {
+      "harf": "İ",
+      "soru": "Lozan Barış Görüşmeleri'nde Türk heyetinin başkanlığını yapan isim kimdir?",
+      "dogru_cevap": "İsmet İnönü",
+      "secenekler": [
+        "İsmet İnönü",
+        "İbrahim Şinasi",
+        "İsmail Hakkı Tonguç",
+        "İhsan Doğramacı"
+      ]
+    },
+    {
+      "harf": "J",
+      "soru": "1908'de II. Meşrutiyet'in ilanına zemin hazırlayan, Avrupa'da örgütlenen Osmanlı aydın hareketi hangisidir?",
+      "dogru_cevap": "Jön Türkler",
+      "secenekler": [
+        "Jön Türkler",
+        "Jön Osmanlılar",
+        "Jakobenler",
+        "Jezuitler"
+      ]
+    },
+    {
+      "harf": "K",
+      "soru": "Osmanlı'nın Avrupa'da büyük çaplı ilk toprak kaybına yol açan 1699 antlaşması hangisidir?",
+      "dogru_cevap": "Karlofça Antlaşması",
+      "secenekler": [
+        "Karlofça Antlaşması",
+        "Küçük Kaynarca Antlaşması",
+        "Kasr-ı Şirin Antlaşması",
+        "Kapitülasyonlar"
+      ]
+    },
+    {
+      "harf": "L",
+      "soru": "\"Devlet benim\" sözüyle bilinen ve Versay Sarayı'nı yaptıran Fransız kral kimdir?",
+      "dogru_cevap": "Louis XIV",
+      "secenekler": [
+        "Louis XIV",
+        "Lorenzo de Medici",
+        "Leopold I",
+        "Ludwig II"
+      ]
+    },
+    {
+      "harf": "M",
+      "soru": "Edirne'deki Selimiye ve İstanbul'daki Süleymaniye camilerinin mimarı kimdir?",
+      "dogru_cevap": "Mimar Sinan",
+      "secenekler": [
+        "Mimar Sinan",
+        "Mimar Kemaleddin",
+        "Mimar Vedat Tek",
+        "Mimar Muzaffer"
+      ]
+    },
+    {
+      "harf": "N",
+      "soru": "III. Selim'in Avrupa tarzında kurmaya çalıştığı yeni ordu hangi adla anılır?",
+      "dogru_cevap": "Nizam-ı Cedid",
+      "secenekler": [
+        "Nizam-ı Cedid",
+        "Nizamiye Mahkemeleri",
+        "Nizamname",
+        "Nişan-ı Hümayun"
+      ]
+    },
+    {
+      "harf": "O",
+      "soru": "Osmanlı'nın başkentini Bursa yapan ve ilk Osmanlı sikkesini bastıran bey kimdir?",
+      "dogru_cevap": "Orhan Bey",
+      "secenekler": [
+        "Orhan Bey",
+        "Osman Bey",
+        "Oğuz Han",
+        "Orhan Pamuk"
+      ]
+    },
+    {
+      "harf": "Ö",
+      "soru": "Cengiz Han'ın ölümünden sonra Moğol İmparatorluğu'nun ikinci büyük hanı olan oğlu kimdir?",
+      "dogru_cevap": "Ögedey Han",
+      "secenekler": [
+        "Ögedey Han",
+        "Özbek Han",
+        "Öljeytü",
+        "Ömer Hayyam"
+      ]
+    },
+    {
+      "harf": "P",
+      "soru": "Kırım Savaşı'nı sona erdiren 1856 antlaşması hangi şehrin adıyla anılır?",
+      "dogru_cevap": "Paris",
+      "secenekler": [
+        "Paris",
+        "Prag",
+        "Potsdam",
+        "Portsmouth"
+      ]
+    },
+    {
+      "harf": "R",
+      "soru": "14. yüzyılda İtalya'da başlayan ve antik çağın sanat ile bilimini yeniden keşfeden akım hangisidir?",
+      "dogru_cevap": "Rönesans",
+      "secenekler": [
+        "Rönesans",
+        "Reform",
+        "Romantizm",
+        "Realizm"
+      ]
+    },
+    {
+      "harf": "S",
+      "soru": "Osmanlı'nın parçalanmasını öngören ve TBMM tarafından tanınmayan 1920 antlaşması hangisidir?",
+      "dogru_cevap": "Sevr Antlaşması",
+      "secenekler": [
+        "Sevr Antlaşması",
+        "Sykes-Picot Anlaşması",
+        "Saint-Germain Antlaşması",
+        "Sadabat Paktı"
+      ]
+    },
+    {
+      "harf": "Ş",
+      "soru": "I. Mehmed (Çelebi) döneminde eşitlikçi düşünceleriyle ayaklanan din ve hukuk âlimi kimdir?",
+      "dogru_cevap": "Şeyh Bedreddin",
+      "secenekler": [
+        "Şeyh Bedreddin",
+        "Şeyh Edebali",
+        "Şemseddin Sami",
+        "Şah Sultan"
+      ]
+    },
+    {
+      "harf": "T",
+      "soru": "1839'da Gülhane Parkı'nda okunan ve hukuk önünde eşitlik ile can, mal güvenliği getiren ferman hangisidir?",
+      "dogru_cevap": "Tanzimat Fermanı",
+      "secenekler": [
+        "Tanzimat Fermanı",
+        "Teşkilât-ı Esasiye Kanunu",
+        "Tuna Nizamnamesi",
+        "Tevhid-i Tedrisat Kanunu"
+      ]
+    },
+    {
+      "harf": "U",
+      "soru": "İstanbul'un fethinde surlara ilk bayrağı diktiği söylenen genç yeniçeri kimdir?",
+      "dogru_cevap": "Ulubatlı Hasan",
+      "secenekler": [
+        "Ulubatlı Hasan",
+        "Uluğ Bey",
+        "Umur Bey",
+        "Urfalı Ali"
+      ]
+    },
+    {
+      "harf": "Ü",
+      "soru": "Kanuni'nin kızı Mihrimah Sultan için Mimar Sinan'ın yaptığı camilerden biri hangi semttedir?",
+      "dogru_cevap": "Üsküdar",
+      "secenekler": [
+        "Üsküdar",
+        "Ümraniye",
+        "Üsküp",
+        "Ürgüp"
+      ]
+    },
+    {
+      "harf": "V",
+      "soru": "Napolyon'un yenilgisinden sonra 1815'te Avrupa'nın siyasi haritasını yeniden düzenleyen kongre hangi şehirde toplanmıştır?",
+      "dogru_cevap": "Viyana",
+      "secenekler": [
+        "Viyana",
+        "Versay",
+        "Vestfalya",
+        "Varşova"
+      ]
+    },
+    {
+      "harf": "Y",
+      "soru": "1396'da Niğbolu Savaşı'nda Haçlı ordusunu yenen Osmanlı padişahı kimdir?",
+      "dogru_cevap": "Yıldırım Bayezid",
+      "secenekler": [
+        "Yıldırım Bayezid",
+        "Yavuz Sultan Selim",
+        "Yusuf Adil Şah",
+        "Yakup Çelebi"
+      ]
+    },
+    {
+      "harf": "Z",
+      "soru": "Fırat kıyısında bulunan ve \"Çingene Kızı\" mozaiğiyle ünlü antik kent hangisidir?",
+      "dogru_cevap": "Zeugma",
+      "secenekler": [
+        "Zeugma",
+        "Zela",
+        "Zerzevan",
+        "Zincirli"
+      ]
+    }
+  ],
+  "zor": [
+    {
+      "harf": "A",
+      "soru": "5. yüzyılda Avrupa Hunları'nın başına geçen ve \"Tanrı'nın Kırbacı\" lakabıyla anılan hükümdar kimdir?",
+      "dogru_cevap": "Atilla",
+      "secenekler": [
+        "Atilla",
+        "Alarik",
+        "Aetius",
+        "Arminius"
+      ]
+    },
+    {
+      "harf": "B",
+      "soru": "İkinci Balkan Savaşı'nı sona erdiren 1913 antlaşması hangi şehrin adını taşır?",
+      "dogru_cevap": "Bükreş Antlaşması",
+      "secenekler": [
+        "Bükreş Antlaşması",
+        "Belgrad Antlaşması",
+        "Brest-Litovsk Antlaşması",
+        "Berlin Antlaşması"
+      ]
+    },
+    {
+      "harf": "C",
+      "soru": "16. yüzyılın sonunda başlayıp 17. yüzyılda yayılan, Anadolu'da vergi ve düzen bozukluğuyla çıkan büyük ayaklanmalar hangi adla anılır?",
+      "dogru_cevap": "Celali İsyanları",
+      "secenekler": [
+        "Celali İsyanları",
+        "Canbolatoğlu Ayaklanması",
+        "Cebel-i Lübnan Olayları",
+        "Cezayir Ayaklanması"
+      ]
+    },
+    {
+      "harf": "Ç",
+      "soru": "11. yüzyılda İzmir merkezli ilk Türk donanmasını kuran Selçuklu komutanı kimdir?",
+      "dogru_cevap": "Çaka Bey",
+      "secenekler": [
+        "Çaka Bey",
+        "Çağrı Bey",
+        "Çavlı Bey",
+        "Çandarlı Halil Paşa"
+      ]
+    },
+    {
+      "harf": "D",
+      "soru": "1040'ta Gazneliler'i yenerek Büyük Selçuklu Devleti'nin kuruluşunu sağlayan savaş hangisidir?",
+      "dogru_cevap": "Dandanakan Savaşı",
+      "secenekler": [
+        "Dandanakan Savaşı",
+        "Dorylaion Muharebesi",
+        "Dumlupınar Meydan Muharebesi",
+        "Dömeke Savaşı"
+      ]
+    },
+    {
+      "harf": "E",
+      "soru": "Kanuni döneminde hukuku şeriatla uyumlu hale getiren ünlü şeyhülislam kimdir?",
+      "dogru_cevap": "Ebussuud Efendi",
+      "secenekler": [
+        "Ebussuud Efendi",
+        "Ebu Hanife",
+        "Evliya Çelebi",
+        "Esrar Dede"
+      ]
+    },
+    {
+      "harf": "F",
+      "soru": "Bağdat'ta yaşamış, \"Leyla ile Mecnun\" mesnevisinin yazarı olan Divan şairi kimdir?",
+      "dogru_cevap": "Fuzuli",
+      "secenekler": [
+        "Fuzuli",
+        "Figani",
+        "Fitnat Hanım",
+        "Fehim-i Kadim"
+      ]
+    },
+    {
+      "harf": "G",
+      "soru": "Hindistan'a on yedi sefer düzenleyen ve Gazneli Devleti'ni en geniş sınırlarına ulaştıran hükümdar kimdir?",
+      "dogru_cevap": "Gazneli Mahmud",
+      "secenekler": [
+        "Gazneli Mahmud",
+        "Gıyaseddin Keyhüsrev",
+        "Gazi Osman Paşa",
+        "Gülnuş Sultan"
+      ]
+    },
+    {
+      "harf": "Ğ",
+      "soru": "III. Mehmed'in katıldığı Haçova Meydan Muharebesi'ni de içeren 1596 Macaristan seferi hangi adla anılır?",
+      "dogru_cevap": "Eğri Seferi",
+      "secenekler": [
+        "Eğri Seferi",
+        "Boğdan Seferi",
+        "Doğu Seferi",
+        "Bağdat Seferi"
+      ]
+    },
+    {
+      "harf": "H",
+      "soru": "11. yüzyılda Alamut Kalesi'ni merkez edinen ve Nizamülmülk'ü de suikastla öldüren gizli örgüt hangisidir?",
+      "dogru_cevap": "Haşhaşiler",
+      "secenekler": [
+        "Haşhaşiler",
+        "Hâricîler",
+        "Hürremîler",
+        "Hanbeliler"
+      ]
+    },
+    {
+      "harf": "I",
+      "soru": "Büyük Selçuklu Devleti'nin dağılmasından sonra Hemedan merkezli hüküm süren kol hangisidir?",
+      "dogru_cevap": "Irak Selçukluları",
+      "secenekler": [
+        "Irak Selçukluları",
+        "İldenizliler",
+        "İlhanlılar",
+        "İnaloğulları"
+      ]
+    },
+    {
+      "harf": "İ",
+      "soru": "325'te Hristiyan inancının temel ilkelerini belirleyen konsilin toplandığı Anadolu kenti neresidir?",
+      "dogru_cevap": "İznik",
+      "secenekler": [
+        "İznik",
+        "İzmir",
+        "İstanbul",
+        "İskenderun"
+      ]
+    },
+    {
+      "harf": "J",
+      "soru": "Yüzyıl Savaşları'nda Fransız ordusuna komuta eden ve 1431'de yakılan genç kadın kimdir?",
+      "dogru_cevap": "Jeanne d'Arc",
+      "secenekler": [
+        "Jeanne d'Arc",
+        "Jane Seymour",
+        "Joséphine",
+        "Juana la Loca"
+      ]
+    },
+    {
+      "harf": "K",
+      "soru": "Anadolu Selçuklu Devleti'nin Moğollara yenilerek gerilemeye başladığı 1243 savaşı hangisidir?",
+      "dogru_cevap": "Kösedağ Savaşı",
+      "secenekler": [
+        "Kösedağ Savaşı",
+        "Kadeş Savaşı",
+        "Kırım Savaşı",
+        "Kosova Savaşı"
+      ]
+    },
+    {
+      "harf": "L",
+      "soru": "Osmanlı'nın barış zamanında yabancı savaş gemilerine Boğazları kapatma ilkesini kabul ettiği 1841 sözleşmesi hangisidir?",
+      "dogru_cevap": "Londra Boğazlar Sözleşmesi",
+      "secenekler": [
+        "Londra Boğazlar Sözleşmesi",
+        "Lozan Boğazlar Sözleşmesi",
+        "Lahey Sözleşmesi",
+        "Locarno Antlaşması"
+      ]
+    },
+    {
+      "harf": "M",
+      "soru": "1936'da Türkiye'ye Boğazlar üzerindeki egemenliği geri veren sözleşme hangi kentte imzalanmıştır?",
+      "dogru_cevap": "Montrö",
+      "secenekler": [
+        "Montrö",
+        "Moskova",
+        "Münih",
+        "Milano"
+      ]
+    },
+    {
+      "harf": "N",
+      "soru": "Büyük Selçuklu veziri olarak Nizamiye Medreseleri'ni kuran ve Siyasetname'yi yazan devlet adamı kimdir?",
+      "dogru_cevap": "Nizamülmülk",
+      "secenekler": [
+        "Nizamülmülk",
+        "Nureddin Zengi",
+        "Namık Kemal",
+        "Nedim"
+      ]
+    },
+    {
+      "harf": "O",
+      "soru": "476'da Batı Roma İmparatorluğu'nun son imparatorunu tahttan indirerek imparatorluğa son veren Germen komutan kimdir?",
+      "dogru_cevap": "Odoaker",
+      "secenekler": [
+        "Odoaker",
+        "Orestes",
+        "Oktavyanus",
+        "Otto"
+      ]
+    },
+    {
+      "harf": "Ö",
+      "soru": "14. yüzyılda İslam'ı Altın Orda Devleti'nin resmî dini yapan han kimdir?",
+      "dogru_cevap": "Özbek Han",
+      "secenekler": [
+        "Özbek Han",
+        "Öljeytü",
+        "Ögedey Han",
+        "Ömer Şeyh"
+      ]
+    },
+    {
+      "harf": "P",
+      "soru": "Barbaros Hayreddin Paşa'nın 1538'de Haçlı donanmasını yendiği deniz savaşı hangisidir?",
+      "dogru_cevap": "Preveze Deniz Savaşı",
+      "secenekler": [
+        "Preveze Deniz Savaşı",
+        "Plevne Savaşı",
+        "Pınarbaşı Muharebesi",
+        "Petrovaradin Savaşı"
+      ]
+    },
+    {
+      "harf": "R",
+      "soru": "Kanuni Sultan Süleyman'ın 1522'de fethederek Sen Jan Şövalyeleri'nin elinden aldığı Akdeniz adası hangisidir?",
+      "dogru_cevap": "Rodos",
+      "secenekler": [
+        "Rodos",
+        "Réunion",
+        "Rügen",
+        "Rab"
+      ]
+    },
+    {
+      "harf": "S",
+      "soru": "1869'da açılarak Akdeniz'i Kızıldeniz'e bağlayan Mısır'daki yapay su yolu hangisidir?",
+      "dogru_cevap": "Süveyş Kanalı",
+      "secenekler": [
+        "Süveyş Kanalı",
+        "Sicilya Kanalı",
+        "Sina Kanalı",
+        "Singapur Boğazı"
+      ]
+    },
+    {
+      "harf": "Ş",
+      "soru": "I. Dünya Savaşı'nda 1916'da Osmanlı'ya karşı Arap İsyanı'nı başlatan Mekke Emiri kimdir?",
+      "dogru_cevap": "Şerif Hüseyin",
+      "secenekler": [
+        "Şerif Hüseyin",
+        "Şeyh Şamil",
+        "Şeyh Said",
+        "Şehzade Korkut"
+      ]
+    },
+    {
+      "harf": "T",
+      "soru": "İstanbul'un kara surlarını 5. yüzyılda yaptıran Doğu Roma imparatoru kimdir?",
+      "dogru_cevap": "Theodosius",
+      "secenekler": [
+        "Theodosius",
+        "Trajan",
+        "Tiberius",
+        "Titus"
+      ]
+    },
+    {
+      "harf": "U",
+      "soru": "Fatih Sultan Mehmet'e 1473'te Otlukbeli'nde yenilen Akkoyunlu hükümdarı kimdir?",
+      "dogru_cevap": "Uzun Hasan",
+      "secenekler": [
+        "Uzun Hasan",
+        "Uluğ Bey",
+        "Umur Bey",
+        "Uğurlu Mehmed"
+      ]
+    },
+    {
+      "harf": "Ü",
+      "soru": "I. Murad'ın şehit düştüğü Kosova Savaşı sonrasında 1392'de Osmanlı'ya katılan Makedonya şehri hangisidir?",
+      "dogru_cevap": "Üsküp",
+      "secenekler": [
+        "Üsküp",
+        "Üsküdar",
+        "Ürgüp",
+        "Ümraniye"
+      ]
+    },
+    {
+      "harf": "V",
+      "soru": "II. Mahmud'un 1826'da Yeniçeri Ocağı'nı kaldırdığı olay hangi adla anılır?",
+      "dogru_cevap": "Vaka-i Hayriye",
+      "secenekler": [
+        "Vaka-i Hayriye",
+        "Vaka-i Hümayun",
+        "Vaka-i Vakvakiye",
+        "Vahdettin Olayı"
+      ]
+    },
+    {
+      "harf": "Y",
+      "soru": "Anadolu Selçuklu Sultanı Alaeddin Keykubad'ın 1230'da Celaleddin Harezmşah'ı yendiği savaş hangisidir?",
+      "dogru_cevap": "Yassıçemen Muharebesi",
+      "secenekler": [
+        "Yassıçemen Muharebesi",
+        "Yarmuk Muharebesi",
+        "Yenişehir Muharebesi",
+        "Yıldırım Harekâtı"
+      ]
+    },
+    {
+      "harf": "Z",
+      "soru": "Kartacalı Hannibal'in Romalı komutan Scipio'ya yenildiği MÖ 202 savaşı hangisidir?",
+      "dogru_cevap": "Zama Muharebesi",
+      "secenekler": [
+        "Zama Muharebesi",
+        "Zela Muharebesi",
+        "Zenta Muharebesi",
+        "Zürih Muharebesi"
+      ]
+    }
+  ]
+}

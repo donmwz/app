@@ -1,0 +1,196 @@
+/* Yarışma Arenası — GENEL KÜLTÜR (themes/arena-general.css)
+   Kozmik altın amfitiyatro sahnesi + sahneye özel yarı saydam soru paneli ve ışıklı podyum şıkları.
+   Yalnızca Genel Kültür yarışması ve sonuç ekranında uygulanır; diğer kategori ve temaları etkilemez. */
+body.theme-general:has(#resultScreen:not(.hidden)){
+  background-color:#080c18;
+  background-image:linear-gradient(180deg,rgba(7,10,22,.46) 0%,rgba(8,12,26,.62) 52%,rgba(6,9,18,.8) 100%),url('/assets/general-arena.jpg');
+  background-position:center center;background-size:cover;background-attachment:fixed
+}
+body.theme-general.in-game{
+  --accent:#ffd479;--panel:rgba(10,14,28,.78);
+  background-color:#080c18;
+  background-image:linear-gradient(90deg,rgba(6,9,20,.18),rgba(8,12,26,.28) 45%,rgba(6,9,20,.18)),linear-gradient(180deg,rgba(6,9,20,.24),rgba(8,12,24,.1) 48%,rgba(6,8,18,.42)),url('/assets/general-arena.jpg');
+  background-position:center center;background-size:cover;background-attachment:fixed
+}
+body.theme-general.in-game:before{
+  opacity:.16;
+  background-image:radial-gradient(circle,#ffe6ad 0 1px,transparent 2px),radial-gradient(circle,#9fd8ff 0 1px,transparent 2px);
+  background-size:152px 152px,218px 218px;background-position:12px 18px,74px 96px;
+  animation:generalArenaStars 46s linear infinite
+}
+body.theme-general.in-game:after{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:1;
+  background:radial-gradient(ellipse at 50% 0%,#9ac8ff1a,transparent 44%),radial-gradient(ellipse at 50% 78%,#f7bd5918,transparent 46%);
+  box-shadow:inset 0 0 90px #04071280
+}
+
+body.theme-general.in-game .game-screen{width:min(100%,1580px);max-width:none;min-height:100svh;padding:24px clamp(20px,4vw,72px) 38px;display:flex;flex-direction:column;justify-content:center}
+body.theme-general.in-game .game-top{position:relative;width:min(100%,1340px);min-height:54px;margin:0 auto 30px;padding:0;display:grid;grid-template-columns:1fr auto 1fr;gap:14px;border:0;border-radius:0;background:transparent;box-shadow:none;backdrop-filter:none}
+body.theme-general.in-game .game-top:before{content:"";position:absolute;left:50%;bottom:-14px;width:min(100%,480px);height:1px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,#e6b45c99 20%,#ffe8b0 50%,#e6b45c99 80%,transparent);opacity:.72}
+body.theme-general.in-game .back-button{justify-self:start;width:max-content;white-space:nowrap;flex:none;display:inline-flex;align-items:center;gap:8px;min-height:38px;padding:0 16px;border:1px solid #f2ca7852;border-radius:999px;background:linear-gradient(120deg,#0f162bc7,#0b10209e);backdrop-filter:blur(10px);color:#f7e4bc;font-size:12px;font-weight:700;box-shadow:0 6px 18px #0006,inset 0 1px #fff3;transition:.2s}
+body.theme-general.in-game .back-button:hover{transform:translateX(-2px);border-color:#ffe09c;box-shadow:0 0 20px #f5c15636}
+body.theme-general.in-game .game-category{position:relative;justify-self:center;display:flex;align-items:center;gap:10px;max-width:min(56vw,620px);padding:9px 22px;border:1px solid #f4ca7566;border-radius:999px;background:linear-gradient(100deg,#121a33d6,#1b203cd9 52%,#121930d6);backdrop-filter:blur(10px);color:#ffe7b0;font-size:10px;font-weight:800;letter-spacing:1.35px;text-align:center;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:0 8px 24px #0007,0 0 22px #f2b84b24,inset 0 1px #fff3;text-shadow:0 0 16px #ffb94855}
+body.theme-general.in-game .game-category:before{content:"✦";flex:none;color:#ffd370;font-size:12px;text-shadow:0 0 12px #ffca5caa}
+body.theme-general.in-game .game-top-right{justify-self:end;display:flex;align-items:center;gap:10px}
+body.theme-general.in-game .live-tag{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border:1px solid #88d8ff40;border-radius:999px;background:#0c1c34a6;backdrop-filter:blur(8px);color:#c4edff;font-size:9px;font-weight:800;letter-spacing:1.15px;white-space:nowrap}
+body.theme-general.in-game .live-tag i{background:#ffd370;box-shadow:0 0 11px #ffd370}
+body.theme-general.in-game .game-top .icon-button{width:38px;height:38px;border-color:#f2ca7866;background:linear-gradient(145deg,#232e50,#10162a);color:#ffe4a6;box-shadow:0 4px 15px #0006,0 0 15px #f0be5929}
+
+/* 29 Harf kozmik altın halka */
+body.theme-general.in-game .game-layout{width:min(100%,1340px);max-width:none;grid-template-columns:minmax(280px,.76fr) minmax(0,1.55fr);gap:clamp(34px,6vw,104px);margin:auto;align-items:center}
+body.theme-general.in-game .ring-wrap{width:min(33vw,430px);filter:drop-shadow(0 0 30px #f2b95538)}
+body.theme-general.in-game .progress-ring{filter:drop-shadow(0 0 6px #ffd47980)}
+body.theme-general.in-game .ring-track{stroke:#ffe2a629;stroke-width:2.5}
+body.theme-general.in-game .ring-progress{stroke:#ffd87d;stroke-width:3.6;filter:drop-shadow(0 0 9px #ffc554)}
+body.theme-general.in-game .ring-wrap:before{content:"";position:absolute;inset:9%;border:1.2px solid #f5cb7866;border-radius:50%;box-shadow:0 0 0 8px #ffd47912,0 0 34px #efb54e2b,inset 0 0 30px #7cc4ff1c;animation:generalRingHalo 4s ease-in-out infinite;pointer-events:none}
+body.theme-general.in-game .ring-letter{width:clamp(24px,2vw,31px);height:clamp(24px,2vw,31px);background:linear-gradient(145deg,#1d2848eb,#0e1428f2);border:1px solid #ecc6786b;color:#f5e4bf;box-shadow:0 3px 9px #0009;font-size:11px}
+body.theme-general.in-game .ring-letter.done{background:linear-gradient(145deg,#f4c76c,#a66a28);border-color:#ffebb5;color:#23160a;box-shadow:0 0 14px #ffca6280}
+body.theme-general.in-game .ring-letter.current{width:38px;height:38px;color:#241608;background:radial-gradient(circle at 35% 25%,#fff8cf,#ffd26a 60%,#cf8332);border:1.5px solid #fff5c4;box-shadow:0 0 0 5px #ffd06733,0 0 28px #ffd067e6;font-size:15px;animation:generalCurrent 1.9s ease-in-out infinite}
+body.theme-general.in-game .ring-center{inset:19%;border:1.2px solid #f4cc7b55;border-radius:50%;background:radial-gradient(circle at 50% 34%,#2b3d7052,#0b1022db 74%);backdrop-filter:blur(8px);box-shadow:inset 0 0 32px #ffd06724,0 0 34px #0008}
+body.theme-general.in-game .ring-kicker{color:#e0cc9f;font-size:9px;letter-spacing:2px}
+body.theme-general.in-game .ring-center strong{color:#ffe6a6;font-size:clamp(76px,8vw,112px);text-shadow:0 2px 0 #7a4b1e,0 0 30px #ffc254a6}
+body.theme-general.in-game .ring-index{color:#eef3ff;font-size:14px}
+body.theme-general.in-game .live-score{margin-top:26px;padding:14px 26px;border:1px solid #f2ca785e;border-radius:999px;background:linear-gradient(145deg,#10172ed9,#181930d9);backdrop-filter:blur(10px);box-shadow:0 12px 30px #0007,0 0 22px #f2bc571f,inset 0 1px #fff3;min-width:164px}
+body.theme-general.in-game .live-score>span{color:#dec99f;letter-spacing:1.6px}
+body.theme-general.in-game .live-score strong{color:#ffe5a3;font-size:24px}
+
+/* Sahneye özel Soru & Cevap Tasarımı — Kozmik Altın Amfitiyatro Cam Sahnesi */
+body.theme-general.in-game .question-column{width:100%;position:relative}
+body.theme-general.in-game .question-meta{align-items:center;color:#ffe6a6;letter-spacing:2px;margin:0 0 13px;font-size:10px}
+body.theme-general.in-game .question-meta span:first-child{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid #f2ca784a;border-radius:999px;background:linear-gradient(100deg,#121a33cc,#1a1f3acc);backdrop-filter:blur(8px);box-shadow:0 4px 14px #0005}
+body.theme-general.in-game .question-meta span:first-child:before{content:"✦";color:#ffd26e;text-shadow:0 0 10px #ffc958}
+body.theme-general.in-game .question-meta span:last-child{padding:6px 14px;border:1px solid #8acbff42;border-radius:999px;background:#0e1830cc;backdrop-filter:blur(8px);color:#cfeaff;box-shadow:0 4px 14px #0005}
+
+body.theme-general.in-game .timer-row{margin:0 0 16px;gap:15px}
+body.theme-general.in-game .timer-track{height:7px;border-radius:999px;background:#0b1124b8;border:1px solid #f4cc7b3b;box-shadow:inset 0 1px 4px #0009}
+body.theme-general.in-game .timer-track>div{background:linear-gradient(90deg,#6bc6ff 0%,#f5be55 52%,#fff2b2 100%);box-shadow:0 0 14px #ffd063ad;border-radius:999px}
+body.theme-general.in-game .timer-row>span{color:#ffe9b3;font:800 14px Manrope,sans-serif;text-shadow:0 0 12px #f5be5566}
+
+body.theme-general.in-game .question-card{
+  position:relative;isolation:isolate;overflow:hidden;min-height:376px;
+  padding:clamp(28px,3vw,44px);
+  border:1.5px solid #f2c36b9e;border-radius:28px;
+  background:
+    radial-gradient(ellipse 68% 42% at 50% 0%,#ffd27a21,transparent 70%),
+    radial-gradient(ellipse 55% 48% at 92% 18%,#7baeff1c,transparent 68%),
+    linear-gradient(155deg,rgba(14,20,40,.8) 0%,rgba(9,13,27,.84) 55%,rgba(17,18,36,.82) 100%);
+  backdrop-filter:blur(14px) saturate(135%);
+  color:#faf4e8;
+  box-shadow:0 26px 70px #020510b8,0 0 0 1px #fff3d11f inset,0 0 42px #f0b84f1f
+}
+body.theme-general.in-game .question-card:before{
+  content:"";position:absolute;z-index:-1;inset:10px;
+  border:1px solid #f5cf8238;border-radius:20px;
+  background:
+    linear-gradient(90deg,transparent 10%,#ffe6a899 50%,transparent 90%) top/76% 1.5px no-repeat,
+    linear-gradient(90deg,transparent 18%,#f2be5c66 50%,transparent 82%) bottom/62% 1px no-repeat;
+  pointer-events:none
+}
+body.theme-general.in-game .question-card:after{
+  content:"";position:absolute;z-index:-1;right:-46px;top:-46px;width:210px;height:210px;border-radius:50%;
+  border:1px dashed #ffd98e24;
+  box-shadow:inset 0 0 0 24px #ffd98e08,0 0 0 22px #7ec4ff08;
+  pointer-events:none
+}
+body.theme-general.in-game .question-label{
+  display:inline-flex;align-items:center;gap:8px;padding:5px 13px;
+  border:1px solid #f4ca764a;border-radius:999px;
+  background:linear-gradient(90deg,#f5c25b21,#79bcff14);
+  color:#ffe5a8;font-size:9.5px;font-weight:800;letter-spacing:2px
+}
+body.theme-general.in-game .question-label span:first-child{margin:0;width:6px;height:6px;background:#ffd36e;box-shadow:0 0 10px #ffd36e}
+body.theme-general.in-game .question-card h2{
+  max-width:960px;margin:22px 0 30px;
+  color:#fff9ee;font:700 clamp(23px,2.7vw,36px)/1.3 Manrope,sans-serif;
+  letter-spacing:-.8px;text-shadow:0 4px 22px #000b
+}
+
+/* Amfitiyatro ışıklı podyum cevap kapsülleri */
+body.theme-general.in-game .answers{gap:13px}
+body.theme-general.in-game .answer-button{
+  position:relative;overflow:hidden;min-height:62px;gap:14px;padding:12px 18px 12px 14px;
+  border:1.2px solid #eab96366;border-radius:16px;
+  background:linear-gradient(120deg,rgba(22,31,58,.86) 0%,rgba(12,17,34,.9) 62%,rgba(25,22,42,.88) 100%);
+  color:#fbf3e4;font:600 14px/1.3 "DM Sans",sans-serif;
+  box-shadow:0 10px 24px #02050f8c,inset 0 1px #fff3d629,inset 3px 0 0 #f4c26480;
+  transition:transform .2s,border-color .2s,box-shadow .2s,background .2s
+}
+body.theme-general.in-game .answer-button:hover:not(:disabled){
+  transform:translateY(-2px);
+  border-color:#ffe5a3;
+  background:linear-gradient(120deg,rgba(38,50,88,.92) 0%,rgba(22,28,52,.94) 60%,rgba(46,35,24,.9) 100%);
+  box-shadow:0 14px 28px #0009,0 0 22px #f7c45c36,inset 0 1px #fff6dc45,inset 3px 0 0 #ffe29a
+}
+body.theme-general.in-game .answer-key{
+  width:32px;height:32px;border:1.2px solid #ffebb299;border-radius:50%;
+  background:radial-gradient(circle at 32% 25%,#fff3c4,#e3a849 58%,#965b1e);
+  color:#241506;font:800 12px/1 Manrope,sans-serif;
+  box-shadow:0 0 14px #f5be5845,inset 0 1px #fff9
+}
+body.theme-general.in-game .answer-button.correct{
+  border-color:#6ef0b2;
+  background:linear-gradient(110deg,rgba(18,72,54,.92),rgba(11,46,36,.94));
+  box-shadow:0 0 26px #49e09859,inset 3px 0 0 #74f7b8
+}
+body.theme-general.in-game .answer-button.correct .answer-key{background:radial-gradient(circle at 32% 25%,#dcffef,#45d994 62%,#16784d);border-color:#c6ffe4;color:#052617}
+body.theme-general.in-game .answer-button.wrong{
+  border-color:#f07e72;
+  background:linear-gradient(110deg,rgba(88,30,34,.92),rgba(48,17,22,.94));
+  box-shadow:0 0 24px #e85f5255,inset 3px 0 0 #ff8d82
+}
+body.theme-general.in-game .answer-button.wrong .answer-key{background:radial-gradient(circle at 32% 25%,#ffd8d4,#df6258 62%,#872722);border-color:#ffc2bc;color:#2b0907}
+
+body.theme-general.in-game .question-actions{padding:15px 6px 0}
+body.theme-general.in-game .skip-button{padding:7px 14px;border:1px solid #f2ca7840;border-radius:999px;background:#0e1529b3;backdrop-filter:blur(8px);color:#ffe4a4;font-size:12px;font-weight:700}
+body.theme-general.in-game .skip-button:hover{border-color:#ffe29c;background:#1a2444cc}
+body.theme-general.in-game .keyboard-tip{color:#d5def2;font-size:9px}
+body.theme-general.in-game kbd{color:#fff2cf;border-color:#ecc67859;background:#10172cd9;border-radius:5px;padding:4px 6px}
+body.theme-general.in-game .answer-feedback{margin-top:14px;padding:9px 14px;border-radius:12px;background:#0b1124bd;border:1px solid #f2ca7838;color:#ffe6a8;font-size:12px}
+
+@keyframes generalArenaStars{to{background-position:164px 170px,-144px 314px}}
+@keyframes generalRingHalo{0%,100%{box-shadow:0 0 0 8px #ffd47912,0 0 24px #efb54e20,inset 0 0 22px #7cc4ff14}50%{box-shadow:0 0 0 12px #ffd4791c,0 0 40px #efb54e4d,inset 0 0 34px #7cc4ff26}}
+@keyframes generalCurrent{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.12)}}
+
+@media(max-width:900px){
+  body.theme-general.in-game .game-screen{padding:14px 18px 28px}
+  body.theme-general.in-game .game-top{margin-bottom:18px;min-height:54px;padding:0 14px}
+  body.theme-general.in-game .game-layout{grid-template-columns:1fr;gap:15px;max-width:720px}
+  body.theme-general.in-game .ring-panel{display:grid;grid-template-columns:minmax(170px,250px) 1fr;gap:16px;align-items:center}
+  body.theme-general.in-game .ring-wrap{width:min(34vw,240px)}
+  body.theme-general.in-game .live-score{position:static;margin:0;justify-self:start}
+  body.theme-general.in-game .question-card{min-height:0}
+}
+@media(max-width:700px){body.theme-general:has(#resultScreen:not(.hidden)){background-attachment:scroll}}
+@media(max-width:560px){
+  body.theme-general.in-game{background-position:center;background-size:cover;background-attachment:scroll}
+  body.theme-general.in-game .game-screen{padding:10px 12px calc(18px + env(safe-area-inset-bottom));min-height:100svh;justify-content:flex-start}
+  body.theme-general.in-game .game-top{min-height:48px;margin-bottom:23px;padding:0;gap:6px}
+  body.theme-general.in-game .game-top:before{bottom:-10px}
+  body.theme-general.in-game .back-button{min-height:34px;padding:0 10px;font-size:9px;gap:4px}
+  body.theme-general.in-game .game-category{max-width:48vw;padding:8px 10px;font-size:7px;letter-spacing:.45px;gap:5px}
+  body.theme-general.in-game .game-category:before{font-size:9px}
+  body.theme-general.in-game .game-top-right{gap:5px}
+  body.theme-general.in-game .live-tag{gap:4px;padding:7px 6px;font-size:6px;letter-spacing:.35px}
+  body.theme-general.in-game .game-top .icon-button{width:34px;height:34px;font-size:15px}
+  body.theme-general.in-game .ring-panel{grid-template-columns:minmax(128px,39vw) 1fr;gap:10px}
+  body.theme-general.in-game .ring-wrap{width:min(39vw,185px)}
+  body.theme-general.in-game .ring-letter{width:21px;height:21px;font-size:8px}
+  body.theme-general.in-game .ring-letter.current{width:29px;height:29px;font-size:12px}
+  body.theme-general.in-game .ring-center strong{font-size:63px}
+  body.theme-general.in-game .ring-kicker{font-size:6px;letter-spacing:1px}
+  body.theme-general.in-game .ring-index{font-size:10px;margin-top:4px}
+  body.theme-general.in-game .live-score{min-width:0;padding:11px 16px}
+  body.theme-general.in-game .live-score strong{font-size:20px}
+  body.theme-general.in-game .question-meta{font-size:8px;margin-bottom:10px}
+  body.theme-general.in-game .timer-row{margin-bottom:11px}
+  body.theme-general.in-game .question-card{padding:22px 18px 18px;border-radius:20px}
+  body.theme-general.in-game .question-card:before{inset:6px;border-radius:14px}
+  body.theme-general.in-game .question-card h2{font-size:clamp(20px,5.6vw,27px);margin:16px 0 20px}
+  body.theme-general.in-game .answers{grid-template-columns:1fr;gap:8px}
+  body.theme-general.in-game .answer-button{min-height:48px;padding:9px 12px;font-size:12px;border-radius:13px}
+  body.theme-general.in-game .answer-key{width:26px;height:26px;font-size:11px}
+  body.theme-general.in-game .question-actions{padding-top:9px}
+  body.theme-general.in-game .keyboard-tip{font-size:7px}
+  body.theme-general.in-game .question-actions kbd{padding:2px 4px}
+}
+@media(prefers-reduced-motion:reduce){body.theme-general.in-game:before,body.theme-general.in-game .ring-wrap:before,body.theme-general.in-game .ring-letter.current{animation:none!important}}
