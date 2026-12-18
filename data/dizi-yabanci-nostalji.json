@@ -4,175 +4,320 @@
       "harf": "A",
       "soru": "1983-1987 yılları arasında yayınlanan, haksız yere suçlanan dört eski askerin paralı askerlik maceralarını anlatan efsanevi 80'ler dizisi hangisidir?",
       "dogru_cevap": "A Takımı",
-      "secenekler": ["A Takımı", "Airwolf", "ALF", "Altın Kızlar"]
+      "secenekler": [
+        "Airwolf",
+        "ALF",
+        "Altın Kızlar",
+        "A Takımı"
+      ]
     },
     {
       "harf": "B",
       "soru": "1989'da başlayan, David Hasselhoff ve Pamela Anderson'ın cankurtaranları oynadığı dünyaca ünlü sahil dizisinin orijinal adı nedir?",
       "dogru_cevap": "Baywatch",
-      "secenekler": ["Baywatch", "Buffy the Vampire Slayer", "Beverly Hills 90210", "Blue Thunder"]
+      "secenekler": [
+        "Baywatch",
+        "Bizim Aile",
+        "Behzat Ç.",
+        "Bahar"
+      ]
     },
     {
       "harf": "C",
       "soru": "Friends dizisinde altı arkadaşın sürekli buluşup kahve içtiği ikonik kafenin adı nedir?",
       "dogru_cevap": "Central Perk",
-      "secenekler": ["Central Perk", "Cafe Nervosa", "Cheers", "Coffee House"]
+      "secenekler": [
+        "Coffee House",
+        "Central Perk",
+        "Cafe Nervosa",
+        "Cheers"
+      ]
     },
     {
       "harf": "Ç",
-      "soru": "1980'lerde yayınlanan Kara Şimşek, Hava Kurdu ve A Takımı gibi dizilerin TRT'de tek kanal döneminde yayınlanmasıyla oluşan dönemin genel adı nedir?",
-      "dogru_cevap": "Çocukluk Klasikleri",
-      "secenekler": ["Çocukluk Klasikleri", "Çok Kanallı Dönem", "Çizgi Kuşak", "Çağdaş Yayın"]
+      "soru": "Bölümler hâlinde yayımlanan çizim tabanlı animasyon yapımlarına ne denir?",
+      "dogru_cevap": "Çizgi dizi",
+      "secenekler": [
+        "Çizgi dizi",
+        "Çizgi roman",
+        "Çocuk filmi",
+        "Çeşit programı"
+      ]
     },
     {
       "harf": "D",
       "soru": "Kara Şimşek (Knight Rider) dizisinde Michael Knight karakterine hayat veren ve sonrasında Sahil Güvenlik'te de başrol oynayan ünlü aktör kimdir?",
       "dogru_cevap": "David Hasselhoff",
-      "secenekler": ["David Hasselhoff", "Don Johnson", "David Duchovny", "Danny DeVito"]
+      "secenekler": [
+        "Don Johnson",
+        "David Duchovny",
+        "Danny DeVito",
+        "David Hasselhoff"
+      ]
     },
     {
       "harf": "E",
-      "soru": "Efsanevi petrol ailesi Ewinglerin entrika dolu hayatını anlatan 1978-1991 yapımı 'Dallas' dizisinin en ünlü kötü karakteri kimdir?",
-      "dogru_cevap": "Ewing (J.R. Ewing)",
-      "secenekler": ["Ewing", "Ellis", "Edwards", "Evans"]
+      "soru": "Dallas dizisindeki petrolcü ailenin soyadı nedir?",
+      "dogru_cevap": "Ewing",
+      "secenekler": [
+        "Ewing",
+        "Edwards",
+        "Emerson",
+        "Elliott"
+      ]
     },
     {
       "harf": "F",
       "soru": "1994-2004 yılları arasında yayınlanan, New York'ta yaşayan altı yakın arkadaşın (Ross, Rachel, Monica, Chandler, Joey, Phoebe) hayatını anlatan sit-com hangisidir?",
       "dogru_cevap": "Friends",
-      "secenekler": ["Friends", "Frasier", "Full House", "Fresh Prince"]
+      "secenekler": [
+        "Friends",
+        "Frasier",
+        "Fazilet Hanım ve Kızları",
+        "Fatma"
+      ]
     },
     {
       "harf": "G",
-      "soru": "The X-Files (Gizli Dosyalar) dizisinde David Duchovny'nin canlandırdığı ve uzaylılara inanan FBI ajanının soyadı 'Mulder'dır; peki Gillian Anderson'ın canlandırdığı ortağı?",
-      "dogru_cevap": "Gillian (Scully)",
-      "secenekler": ["Gillian", "Grace", "Gina", "Gloria"]
+      "soru": "Gizli Dosyalar dizisinde Dana Scully karakterini canlandıran oyuncu kimdir?",
+      "dogru_cevap": "Gillian Anderson",
+      "secenekler": [
+        "Gillian Anderson",
+        "Glenn Close",
+        "Gwyneth Paltrow",
+        "Geena Davis"
+      ]
     },
     {
       "harf": "Ğ",
-      "soru": "Türkçede 'Ğ' harfiyle başlayan bir dizi olmadığı için bu harf özelinde, Kara Şimşek'te Michael Knight ve KITT'in görev aldığı kuruluşun doğası nedir?",
-      "dogru_cevap": "Bağımsız Vakıf",
-      "secenekler": ["Bağımsız Vakıf", "Büyük Ordu", "Bilgi Bürosu", "Başkanlık"]
+      "soru": "İçinde “Ğ” geçen cevap. Sam ve Dean Winchester kardeşlerin maceralarını anlatan Supernatural başlığının Türkçe karşılığı nedir?",
+      "dogru_cevap": "Doğaüstü",
+      "secenekler": [
+        "Bağımsız Vakıf",
+        "Çağdaş Yayın",
+        "Hayat Ağacı",
+        "Doğaüstü"
+      ]
     },
     {
       "harf": "H",
       "soru": "1984-1987 yılları arasında yayınlanan ve süpersonik gizli bir helikopterin maceralarını anlatan efsanevi dizinin Türkçe adı nedir?",
       "dogru_cevap": "Hava Kurdu",
-      "secenekler": ["Hava Kurdu", "Herkül", "Hanedan", "Hayat Ağacı"]
+      "secenekler": [
+        "Hanedan",
+        "Hayat Ağacı",
+        "Hava Kurdu",
+        "Herkül"
+      ]
     },
     {
       "harf": "I",
       "soru": "The X-Files dizisinin tüm dünyada bilinen efsanevi sloganı nedir?",
       "dogru_cevap": "I Want to Believe",
-      "secenekler": ["I Want to Believe", "In the Dark", "Into the Wild", "Inside Out"]
+      "secenekler": [
+        "Inside Out",
+        "I Want to Believe",
+        "In the Dark",
+        "Into the Wild"
+      ]
     },
     {
       "harf": "İ",
-      "soru": "1980'lerde Kara Şimşek ve A Takımı gibi dizilerin ülkemizde milyonları ekran başına kilitlediği kanal hangisidir?",
-      "dogru_cevap": "İstanbul Radyo ve TV (TRT)",
-      "secenekler": ["İlk Kanal (TRT)", "İkinci Kanal", "İzmir TV", "İnternet TV"]
+      "soru": "Sherlock Holmes öykülerinin ve 1980’lerdeki televizyon uyarlamasının büyük bölümü hangi ülkede geçer?",
+      "dogru_cevap": "İngiltere",
+      "secenekler": [
+        "İngiltere",
+        "İrlanda",
+        "İskoçya",
+        "İspanya"
+      ]
     },
     {
       "harf": "J",
       "soru": "1980'lerin efsanesi Dallas dizisinde Larry Hagman'ın canlandırdığı ve tüm dünyada nefret edilen ama çok sevilen kötü karakter kimdir?",
       "dogru_cevap": "J.R. Ewing",
-      "secenekler": ["J.R. Ewing", "John Ross", "Jack Bauer", "Joey Tribbiani"]
+      "secenekler": [
+        "John Ross",
+        "Jack Bauer",
+        "Joey Tribbiani",
+        "J.R. Ewing"
+      ]
     },
     {
       "harf": "K",
       "soru": "1982-1986 yılları arasında yayınlanan, Michael Knight ile konuşabilen akıllı araba KITT'in maceralarını anlatan kült dizinin Türkçe adı nedir?",
       "dogru_cevap": "Kara Şimşek",
-      "secenekler": ["Kara Şimşek", "Kanun Namına", "Kökler", "Küçük Ev"]
+      "secenekler": [
+        "Kara Şimşek",
+        "Kibar Feyzo",
+        "Kurtlar Vadisi",
+        "Kiralık Aşk"
+      ]
     },
     {
       "harf": "L",
       "soru": "2004-2010 yılları arasında yayınlanan, bir uçak kazası sonrası gizemli bir adada mahsur kalan yolcuların hikayesini anlatan kült dizi hangisidir?",
       "dogru_cevap": "Lost",
-      "secenekler": ["Lost", "Law & Order", "Lois & Clark", "Lassie"]
+      "secenekler": [
+        "Lost",
+        "Leyla ile Mecnun",
+        "Leyla",
+        "Léon"
+      ]
     },
     {
       "harf": "M",
       "soru": "1985-1992 yılları arasında yayınlanan ve baş karakterinin silah kullanmak yerine sadece zekası ve çakısıyla her türlü sorundan kurtulduğu dizi hangisidir?",
       "dogru_cevap": "MacGyver",
-      "secenekler": ["MacGyver", "Magnum P.I.", "Mavi Ay", "Married with Children"]
+      "secenekler": [
+        "MacGyver",
+        "Magnum P.I.",
+        "Mavi Ay",
+        "Married with Children"
+      ]
     },
     {
       "harf": "N",
       "soru": "1990'ların efsane sit-com dizileri Friends ve Seinfeld'in geçtiği ikonik şehir hangisidir?",
       "dogru_cevap": "New York",
-      "secenekler": ["New York", "New Orleans", "Nashville", "New Jersey"]
+      "secenekler": [
+        "New Orleans",
+        "Nashville",
+        "New Jersey",
+        "New York"
+      ]
     },
     {
       "harf": "O",
       "soru": "2003-2007 yılları arasında yayınlanan, Newport Beach'te zengin gençlerin hayatını anlatan ve Türkiye'de de çok sevilen gençlik dizisi hangisidir?",
       "dogru_cevap": "O.C. (The O.C.)",
-      "secenekler": ["O.C.", "One Tree Hill", "Oz", "Outer Limits"]
+      "secenekler": [
+        "One Tree Hill",
+        "Oz",
+        "O.C. (The O.C.)",
+        "O.C."
+      ]
     },
     {
       "harf": "Ö",
-      "soru": "1990'larda yayınlanan The X-Files, Buffy ve Twin Peaks gibi dizilerin ortak özelliği olan atmosfer?",
-      "dogru_cevap": "Öteki Dünya / Gizem",
-      "secenekler": ["Öteki Dünya", "Öğrenci Hayatı", "Özel Okul", "Ödül Töreni"]
+      "soru": "Magnum P.I. dizisinde Thomas Magnum’un mesleği nedir?",
+      "dogru_cevap": "Özel dedektif",
+      "secenekler": [
+        "Özel dedektif",
+        "Öğretmen",
+        "Öykü yazarı",
+        "Özel güvenlik görevlisi"
+      ]
     },
     {
       "harf": "P",
       "soru": "Kara Şimşek dizisindeki efsanevi siyah otomobil KITT'in gerçekteki araba markası ve modeli nedir?",
       "dogru_cevap": "Pontiac Firebird Trans Am",
-      "secenekler": ["Pontiac Firebird Trans Am", "Porsche 911", "Peugeot 205", "Plymouth Fury"]
+      "secenekler": [
+        "Pontiac Firebird Trans Am",
+        "Porsche 911",
+        "Peugeot 205",
+        "Plymouth Fury"
+      ]
     },
     {
       "harf": "R",
       "soru": "Friends dizisinde David Schwimmer'ın canlandırdığı ve 'We were on a break!' repliğiyle hafızalara kazınan paleontolog karakter kimdir?",
       "dogru_cevap": "Ross Geller",
-      "secenekler": ["Ross Geller", "Rachel Green", "Richard Burke", "Ryan"]
+      "secenekler": [
+        "Rachel Green",
+        "Richard Burke",
+        "Ryan",
+        "Ross Geller"
+      ]
     },
     {
       "harf": "S",
       "soru": "1989-1998 yılları arasında yayınlanan ve 'hiçbir şey hakkında bir dizi' olarak tanımlanan efsanevi komedi dizisi hangisidir?",
       "dogru_cevap": "Seinfeld",
-      "secenekler": ["Seinfeld", "Sabrina", "Sliders", "Stargate"]
+      "secenekler": [
+        "Seinfeld",
+        "Selvi Boylum Al Yazmalım",
+        "Sen Anlat Karadeniz",
+        "Sadakatsiz"
+      ]
     },
     {
       "harf": "Ş",
       "soru": "Kara Şimşek'in orijinal adı olan 'Knight Rider'daki 'Knight' kelimesinin Türkçe karşılığı nedir?",
       "dogru_cevap": "Şövalye",
-      "secenekler": ["Şövalye", "Şahin", "Şimşek", "Şoför"]
+      "secenekler": [
+        "Şoför",
+        "Şövalye",
+        "Şahin",
+        "Şimşek"
+      ]
     },
     {
       "harf": "T",
       "soru": "David Lynch'in yarattığı, 'Laura Palmer'ı kim öldürdü?' sorusuyla 1990'ların başında televizyon tarihini değiştiren gizem dizisi hangisidir?",
       "dogru_cevap": "Twin Peaks",
-      "secenekler": ["Twin Peaks", "The X-Files", "The Sopranos", "The Simpsons"]
+      "secenekler": [
+        "Twin Peaks",
+        "Tosun Paşa",
+        "Tatlı Hayat",
+        "Terzi"
+      ]
     },
     {
       "harf": "U",
       "soru": "1986-1990 yılları arasında yayınlanan 'ALF' dizisinde baş karakter Melmac gezegeninden gelen sevimli bir...?",
       "dogru_cevap": "Uzaylı",
-      "secenekler": ["Uzaylı", "Uçak Pilotu", "Uydu Görevlisi", "Usta"]
+      "secenekler": [
+        "Uçak Pilotu",
+        "Uydu Görevlisi",
+        "Usta",
+        "Uzaylı"
+      ]
     },
     {
       "harf": "Ü",
       "soru": "1990'ların popüler fantastik dizisi 'Charmed' (Büyülü), üç kız kardeşin cadılık güçlerini konu aldığı için hangi unvanla bilinir?",
       "dogru_cevap": "Üçlü Güç",
-      "secenekler": ["Üçlü Güç", "Üstün Zeka", "Üçüncü Göz", "Ünlü Ekip"]
+      "secenekler": [
+        "Üçüncü Göz",
+        "Ünlü Ekip",
+        "Üçlü Güç",
+        "Üstün Zeka"
+      ]
     },
     {
       "harf": "V",
       "soru": "1994-1995 yılında yayınlanan ve özel bir spor araba etrafında dönen, Kara Şimşek esintili 90'lar aksiyon dizisi hangisidir?",
       "dogru_cevap": "Viper",
-      "secenekler": ["Viper", "Vegas", "Vikings", "Voyager"]
+      "secenekler": [
+        "Voyager",
+        "Viper",
+        "Vegas",
+        "Vikings"
+      ]
     },
     {
       "harf": "Y",
-      "soru": "1990'larda yayınlanan ve kraliçeliği, kılıç dövüşlerini konu alan 'Zeyna: Savaşçı Prenses' dizisinin ortak evreni paylaştığı mitolojik dizi?",
-      "dogru_cevap": "Yunan Mitolojisi (Herkül)",
-      "secenekler": ["Yunan Mitolojisi", "Yıldız Gemisi", "Yeni Dünya", "Yeraltı"]
+      "soru": "Herkül ve Zeyna dizilerine esin veren tanrı ve kahramanların öyküleri hangi mitolojiye dayanır?",
+      "dogru_cevap": "Yunan mitolojisi",
+      "secenekler": [
+        "Yunan mitolojisi",
+        "Yoruba mitolojisi",
+        "Yahudi mitolojisi",
+        "Yörük efsaneleri"
+      ]
     },
     {
       "harf": "Z",
       "soru": "Lucy Lawless'ın başrolünü üstlendiği ve 1995-2001 yılları arasında yayınlanan efsanevi savaşçı prenses dizisinin Türkçe adı nedir?",
       "dogru_cevap": "Zeyna",
-      "secenekler": ["Zeyna", "Zorlu İkili", "Zorro", "Zaman Yolcusu"]
+      "secenekler": [
+        "Zorlu İkili",
+        "Zorro",
+        "Zaman Yolcusu",
+        "Zeyna"
+      ]
     }
   ],
   "orta": [
@@ -180,175 +325,320 @@
       "harf": "A",
       "soru": "1986-1990 yılları arasında yayınlanan ve Tanner ailesinin evine düşen kedi yemeye bayılan uzaylıyı konu alan sit-com hangisidir?",
       "dogru_cevap": "ALF",
-      "secenekler": ["ALF", "Airwolf", "A Takımı", "Altın Kızlar"]
+      "secenekler": [
+        "A Takımı",
+        "Altın Kızlar",
+        "ALF",
+        "Airwolf"
+      ]
     },
     {
       "harf": "B",
       "soru": "A Takımı dizisinde Mr. T'nin canlandırdığı, altın kolyeleriyle ve uçak korkusuyla meşhur olan karakterin adı nedir?",
       "dogru_cevap": "B.A. Baracus",
-      "secenekler": ["B.A. Baracus", "Burt", "Bob", "Bruce"]
+      "secenekler": [
+        "Bruce",
+        "B.A. Baracus",
+        "Burt",
+        "Bob"
+      ]
     },
     {
       "harf": "C",
       "soru": "1984-1989 yılları arasında yayınlanan 'Kanun Namına' (Miami Vice) dizisinde Don Johnson'ın canlandırdığı ünlü dedektif kimdir?",
       "dogru_cevap": "Crockett (Sonny Crockett)",
-      "secenekler": ["Crockett", "Columbo", "Crane", "Castle"]
+      "secenekler": [
+        "Crockett (Sonny Crockett)",
+        "Crockett",
+        "Columbo",
+        "Crane"
+      ]
     },
     {
       "harf": "Ç",
       "soru": "1985-1992 yılları arasında yayınlanan MacGyver dizisinin baş karakterinin her türlü icadı yapmak için yanında taşıdığı efsanevi alet nedir?",
       "dogru_cevap": "Çakı (İsviçre Çakısı)",
-      "secenekler": ["Çakı", "Çekiç", "Çengel", "Çivili Sopa"]
+      "secenekler": [
+        "Çakı",
+        "Çekiç",
+        "Çengel",
+        "Çakı (İsviçre Çakısı)"
+      ]
     },
     {
       "harf": "D",
       "soru": "1985-1986 yıllarında Türkiye'de 'Zorlu İkili' adıyla yayınlanan, İngiliz polis ve Amerikalı partnerin maceralarını anlatan dizinin orijinal adı nedir?",
       "dogru_cevap": "Dempsey & Makepeace",
-      "secenekler": ["Dempsey & Makepeace", "Dallas", "Dynasty", "Diff'rent Strokes"]
+      "secenekler": [
+        "Dynasty",
+        "Diff'rent Strokes",
+        "Dempsey & Makepeace",
+        "Dallas"
+      ]
     },
     {
       "harf": "E",
       "soru": "Kara Şimşek dizisinde FLAG Vakfı'nın yöneticisi olan ve Michael Knight'a görevlerini veren Devon Miles'ı canlandıran aktör kimdir?",
       "dogru_cevap": "Edward Mulhare",
-      "secenekler": ["Edward Mulhare", "Eric Estrada", "Ed O'Neill", "Emilio Estevez"]
+      "secenekler": [
+        "Emilio Estevez",
+        "Edward Mulhare",
+        "Eric Estrada",
+        "Ed O'Neill"
+      ]
     },
     {
       "harf": "F",
       "soru": "Magnum P.I. dizisinde Tom Selleck'in canlandırdığı özel dedektif Thomas Magnum'un Hawaii'de kullandığı ikonik kırmızı spor araba hangisidir?",
       "dogru_cevap": "Ferrari 308 GTS",
-      "secenekler": ["Ferrari 308 GTS", "Ford Mustang", "Fiat 124", "Firebird"]
+      "secenekler": [
+        "Ferrari 308 GTS",
+        "Ford Mustang",
+        "Fiat 124",
+        "Firebird"
+      ]
     },
     {
       "harf": "G",
       "soru": "Kara Şimşek (Knight Rider) ve Battlestar Galactica gibi 70'ler ve 80'lerin en büyük efsanelerini yaratan yapımcı kimdir?",
       "dogru_cevap": "Glen A. Larson",
-      "secenekler": ["Glen A. Larson", "George Peppard", "Gary Coleman", "Gene Roddenberry"]
+      "secenekler": [
+        "George Peppard",
+        "Gary Coleman",
+        "Gene Roddenberry",
+        "Glen A. Larson"
+      ]
     },
     {
       "harf": "Ğ",
-      "soru": "Türkçede 'Ğ' harfiyle başlayan bir dizi olmadığı için bu harf özelinde, 1980'lerde yayınlanan A Takımı'nın 'Planın tıkır tıkır işlemesini severim' diyen lideri Hannibal Smith'in sürekli ağzında tuttuğu nesne?",
-      "dogru_cevap": "Puro (Bağımlılık / Alışkanlık)",
-      "secenekler": ["Bağımlılık", "Bağlantı", "Beğeni", "Bölge"]
+      "soru": "İçinde “Ğ” geçen cevap. Sam ve Dean Winchester kardeşlerin maceralarını anlatan Supernatural başlığının Türkçe karşılığı nedir?",
+      "dogru_cevap": "Doğaüstü",
+      "secenekler": [
+        "Bağlantı",
+        "Beğeni",
+        "Doğaüstü",
+        "Bağımlılık"
+      ]
     },
     {
       "harf": "H",
       "soru": "A Takımı dizisinde George Peppard'ın canlandırdığı ve kılık değiştirme ustası olan ekip liderinin lakabı nedir?",
       "dogru_cevap": "Hannibal",
-      "secenekler": ["Hannibal", "Hawkeye", "Harry", "Homer"]
+      "secenekler": [
+        "Hannibal",
+        "Hababam Sınıfı",
+        "Hababam Sınıfı Sınıfta Kaldı",
+        "Hoppers"
+      ]
     },
     {
       "harf": "I",
-      "soru": "1985-1989 yılları arasında yayınlanan Mavi Ay (Moonlighting) dizisinde Bruce Willis'in canlandırdığı dedektiflik bürosunun bulunduğu şehir? (Los Angeles dışında I harfi: 1960'lar-70'ler klasik dedektif dizisi Ironside)",
+      "soru": "Raymond Burr’un tekerlekli sandalye kullanan başkarakteri canlandırdığı polisiye dizinin adı nedir?",
       "dogru_cevap": "Ironside",
-      "secenekler": ["Ironside", "I Dream of Jeannie", "I Love Lucy", "Island"]
+      "secenekler": [
+        "I Dream of Jeannie",
+        "I Love Lucy",
+        "Island",
+        "Ironside"
+      ]
     },
     {
       "harf": "İ",
-      "soru": "1974-1983 yılları arasında yayınlanan ve Minnesota'da geçen 'Küçük Ev' (Little House on the Prairie) dizisinde Ingalls ailesinin hayatının anlatıldığı karakterlerin soyadı nedir?",
-      "dogru_cevap": "Ingalls",
-      "secenekler": ["Ingalls", "Irving", "Isaac", "Ivan"]
+      "soru": "David Lynch’in Twin Peaks dizisinin adının Türkçe karşılığı nedir?",
+      "dogru_cevap": "İkiz Tepeler",
+      "secenekler": [
+        "İkinci Kanal",
+        "İzmir TV",
+        "İnternet TV",
+        "İkiz Tepeler"
+      ]
     },
     {
       "harf": "J",
-      "soru": "1990'ların efsanevi polisiye/draması The X-Files'ta Fox Mulder ve Dana Scully'nin görev yaptığı FBI'ın yanı sıra, 'A Takımı'nın 80'lerdeki klasik sloganı? (J harfi: Dallas'ın unutulmaz kötü karakteri)",
+      "soru": "Dallas dizisinde Larry Hagman’ın canlandırdığı petrol patronunun adı nedir?",
       "dogru_cevap": "J.R. Ewing",
-      "secenekler": ["J.R. Ewing", "John Hannibal", "Jack Tripper", "Jerry Seinfeld"]
+      "secenekler": [
+        "Jerry Seinfeld",
+        "John Hannibal",
+        "J.R. Ewing",
+        "Jack Tripper"
+      ]
     },
     {
       "harf": "K",
       "soru": "1984-1989 yılları arasında yayınlanan ve Don Johnson'ın başrolünde olduğu 'Miami Vice' dizisinin Türkiye'de bilinen adı nedir?",
       "dogru_cevap": "Kanun Namına",
-      "secenekler": ["Kanun Namına", "Kara Şimşek", "Kökler", "Küçük Ev"]
+      "secenekler": [
+        "Küçük Ev",
+        "Kanun Namına",
+        "Kara Şimşek",
+        "Kökler"
+      ]
     },
     {
       "harf": "L",
       "soru": "1995-2001 yılları arasında yayınlanan 'Zeyna: Savaşçı Prenses' dizisinde Zeyna karakterini canlandıran Yeni Zelandalı aktris kimdir?",
       "dogru_cevap": "Lucy Lawless",
-      "secenekler": ["Lucy Lawless", "Linda Carter", "Lisa Kudrow", "Laura Dern"]
+      "secenekler": [
+        "Lucy Lawless",
+        "Linda Carter",
+        "Lisa Kudrow",
+        "Laura Dern"
+      ]
     },
     {
       "harf": "M",
       "soru": "1985-1989 yılları arasında yayınlanan, Bruce Willis ve Cybill Shepherd'ın başrollerini paylaştığı romantik dedektiflik dizisinin Türkçe adı nedir?",
       "dogru_cevap": "Mavi Ay",
-      "secenekler": ["Mavi Ay", "MacGyver", "Magnum P.I.", "Miami Vice"]
+      "secenekler": [
+        "Mavi Ay",
+        "Muhsin Bey",
+        "Mucize Doktor",
+        "Muhteşem Yüzyıl"
+      ]
     },
     {
       "harf": "N",
       "soru": "1982-1986 yılları arasında yayınlanan Kara Şimşek dizisinin Amerika Birleşik Devletleri'nde yayınlandığı orijinal televizyon kanalı hangisidir?",
       "dogru_cevap": "NBC",
-      "secenekler": ["NBC", "Netflix", "Nickelodeon", "CBS"]
+      "secenekler": [
+        "Nickelodeon",
+        "New York",
+        "NBC",
+        "Netflix"
+      ]
     },
     {
       "harf": "O",
-      "soru": "1980'lerde yayınlanan Kara Şimşek dizisinde KITT'in ön tamponunda sağa sola gidip gelen ikonik ışık şeridi hangi renktedir?",
-      "dogru_cevap": "Kırmızı (Orijinal Renk)",
-      "secenekler": ["Orijinal Kırmızı", "Orta Mavi", "Opal Yeşil", "Okyanus Laciverti"]
+      "soru": "HBO’nun 1997’de başlayan ve Oswald cezaevinde geçen dizisi hangisidir?",
+      "dogru_cevap": "Oz",
+      "secenekler": [
+        "Oz",
+        "Orta Direk Şaban",
+        "Oppenheimer",
+        "Ozark"
+      ]
     },
     {
       "harf": "Ö",
-      "soru": "1980'lerin efsanevi dizisi Kara Şimşek'te Michael Knight'ın asıl amacı kimleri korumaktır?",
-      "dogru_cevap": "Özgür ve Masumlar",
-      "secenekler": ["Özgür ve Masumlar", "Özel Askerler", "Ödül Avcıları", "Öğrenciler"]
+      "soru": "Tom Selleck’in Hawaii’de yaşayan özel dedektifi canlandırdığı dizinin Türkçe adı nedir?",
+      "dogru_cevap": "Özel Dedektif Magnum",
+      "secenekler": [
+        "Özel Dedektif Magnum",
+        "Ömer",
+        "Öyle Bir Geçer Zaman ki",
+        "Ölü Ozanlar Derneği"
+      ]
     },
     {
       "harf": "P",
       "soru": "1989 yapımı Sahil Güvenlik (Baywatch) dizisinin 90'larda dünya çapında en ünlü yıldızlarından biri haline gelen sarışın aktrisi kimdir?",
       "dogru_cevap": "Pamela Anderson",
-      "secenekler": ["Pamela Anderson", "Patricia McPherson", "Phoebe Cates", "Peggy Bundy"]
+      "secenekler": [
+        "Patricia McPherson",
+        "Phoebe Cates",
+        "Peggy Bundy",
+        "Pamela Anderson"
+      ]
     },
     {
       "harf": "R",
       "soru": "1985-1992 yılları arasında yayınlanan MacGyver dizisinde başrol karakteri Angus MacGyver'ı canlandıran aktör kimdir?",
       "dogru_cevap": "Richard Dean Anderson",
-      "secenekler": ["Richard Dean Anderson", "Richard Basehart", "Robert Urich", "Roy Scheider"]
+      "secenekler": [
+        "Robert Urich",
+        "Roy Scheider",
+        "Richard Dean Anderson",
+        "Richard Basehart"
+      ]
     },
     {
       "harf": "S",
       "soru": "1985 yılında yayınlanan, süper hızlı siyah bir motosikletin maceralarını anlatan ve Kara Şimşek benzeri konseptiyle bilinen dizi hangisidir?",
       "dogru_cevap": "Street Hawk",
-      "secenekler": ["Street Hawk", "Seinfeld", "Sliders", "Star Trek"]
+      "secenekler": [
+        "Star Trek",
+        "Street Hawk",
+        "Seinfeld",
+        "Sliders"
+      ]
     },
     {
       "harf": "Ş",
-      "soru": "1980'lerin efsanevi dizisi Kara Şimşek'te KITT'i yöneten Michael Knight'ın kullandığı 'Şahsi' yüksek teknolojili otomobilin Türkçedeki meşhur sıfatı nedir?",
-      "dogru_cevap": "Şeytani Değil Akıllı (Şimşek)",
-      "secenekler": ["Şimşek", "Şehirli", "Şık", "Şüpheli"]
+      "soru": "Fame dizisinin Türkçe adı nedir?",
+      "dogru_cevap": "Şöhret",
+      "secenekler": [
+        "Şehirli",
+        "Şık",
+        "Şöhret",
+        "Şimşek"
+      ]
     },
     {
       "harf": "T",
       "soru": "1980-1988 yılları arasında yayınlanan Magnum P.I. dizisinde bıyıkları ve Hawaii gömlekleriyle ikonikleşen başrol oyuncusu kimdir?",
       "dogru_cevap": "Tom Selleck",
-      "secenekler": ["Tom Selleck", "Tony Danza", "Ted Danson", "Tim Allen"]
+      "secenekler": [
+        "Tony Danza",
+        "Ted Danson",
+        "Tim Allen",
+        "Tom Selleck"
+      ]
     },
     {
       "harf": "U",
       "soru": "Kara Şimşek dizisinin çekildiği ve Universal Stüdyoları'nda KITT'in orijinal kopyalarından birinin sergilendiği dev stüdyo hangisidir?",
       "dogru_cevap": "Universal",
-      "secenekler": ["Universal", "United Artists", "UPN", "USA Network"]
+      "secenekler": [
+        "UPN",
+        "USA Network",
+        "Universal",
+        "United Artists"
+      ]
     },
     {
       "harf": "Ü",
       "soru": "1990'ların en sevilen dizileri arasında yer alan 'Friends', 'Seinfeld' ve 'The X-Files'ın ortak yayın başarısı?",
       "dogru_cevap": "Üst Düzey Reyting",
-      "secenekler": ["Üst Düzey Reyting", "Üçüncü Kuşak", "Ücretsiz Yayın", "Ülke Sınırı"]
+      "secenekler": [
+        "Ülke Sınırı",
+        "Üst Düzey Reyting",
+        "Üçüncü Kuşak",
+        "Ücretsiz Yayın"
+      ]
     },
     {
       "harf": "V",
       "soru": "1983 yılında yayınlanan ve dünya üzerinde devasa uzay gemilerinin belirmesiyle başlayan ünlü bilim kurgu mini dizisinin adı nedir?",
       "dogru_cevap": "V",
-      "secenekler": ["V", "Viper", "Vegas", "Voyager"]
+      "secenekler": [
+        "V",
+        "Vesikalı Yarim",
+        "Vurun Kahpeye",
+        "Vatanım Sensin"
+      ]
     },
     {
       "harf": "Y",
       "soru": "Kara Şimşek dizisinde KITT'in kendi kendine hareket etmesini ve Michael ile konuşmasını sağlayan teknolojik sistem nedir?",
       "dogru_cevap": "Yapay Zeka",
-      "secenekler": ["Yapay Zeka", "Yakıt Hücresi", "Yükleme Sistemi", "Yol Bilgisayarı"]
+      "secenekler": [
+        "Yakıt Hücresi",
+        "Yükleme Sistemi",
+        "Yol Bilgisayarı",
+        "Yapay Zeka"
+      ]
     },
     {
       "harf": "Z",
       "soru": "1985-1986 yıllarında İngiliz polis ve Amerikalı bir kadının maceralarını anlatan 'Dempsey & Makepeace' dizisinin TRT'deki adı nedir?",
       "dogru_cevap": "Zorlu İkili",
-      "secenekler": ["Zorlu İkili", "Zeyna", "Zorro", "Zaman Yolcusu"]
+      "secenekler": [
+        "Zorro",
+        "Zaman Yolcusu",
+        "Zorlu İkili",
+        "Zeyna"
+      ]
     }
   ],
   "zor": [
@@ -356,175 +646,320 @@
       "harf": "A",
       "soru": "Kara Şimşek dizisinin 2. sezonunda Dr. Bonnie Barstow geçici olarak diziden ayrıldığında onun yerine KITT'in baş teknisyeni olan karakterin adı nedir?",
       "dogru_cevap": "April Curtis",
-      "secenekler": ["April Curtis", "Amanda", "Alice", "Annie"]
+      "secenekler": [
+        "Annie",
+        "April Curtis",
+        "Amanda",
+        "Alice"
+      ]
     },
     {
       "harf": "B",
       "soru": "Kara Şimşek dizisinde 1, 3 ve 4. sezonlarda KITT'in baş teknisyenliğini yapan ve Patricia McPherson tarafından canlandırılan karakter kimdir?",
       "dogru_cevap": "Bonnie Barstow",
-      "secenekler": ["Bonnie Barstow", "Barbara", "Betty", "Brenda"]
+      "secenekler": [
+        "Bonnie Barstow",
+        "Barbara",
+        "Betty",
+        "Brenda"
+      ]
     },
     {
       "harf": "C",
       "soru": "1982-1986 yılları arasında yayınlanan Kara Şimşek dizisinden esinlenilerek 1985'te yapılan ve Vietnam gazisi David Dalton'ın maceralarını anlatan yan dizinin adı nedir?",
       "dogru_cevap": "Code of Vengeance",
-      "secenekler": ["Code of Vengeance", "Cagney & Lacey", "CHiPs", "Columbo"]
+      "secenekler": [
+        "Cagney & Lacey",
+        "CHiPs",
+        "Columbo",
+        "Code of Vengeance"
+      ]
     },
     {
       "harf": "Ç",
-      "soru": "Kara Şimşek dizisinde KITT'in neredeyse yok edilemez olan dış gövdesinin kaplandığı kurgusal maddenin temel özelliği nedir?",
-      "dogru_cevap": "Çelikten Sağlam Moleküler Bağ",
-      "secenekler": ["Çelikten Sağlam Moleküler Bağ", "Çift Katmanlı Boya", "Çabuk Erime", "Çizilmez Cam"]
+      "soru": "1976’da başlayan Charlie’s Angels dizisinin Türkçe adı nedir?",
+      "dogru_cevap": "Çarli’nin Melekleri",
+      "secenekler": [
+        "Çizilmez Cam",
+        "Çift Katmanlı Boya",
+        "Çarli’nin Melekleri",
+        "Çabuk Erime"
+      ]
     },
     {
       "harf": "D",
       "soru": "Kara Şimşek (Knight Rider) dizisinde Edward Mulhare'in canlandırdığı FLAG yöneticisinin tam adı nedir?",
       "dogru_cevap": "Devon Miles",
-      "secenekler": ["Devon Miles", "David Dalton", "Dan Tanna", "Don Johnson"]
+      "secenekler": [
+        "Don Johnson",
+        "Devon Miles",
+        "David Dalton",
+        "Dan Tanna"
+      ]
     },
     {
       "harf": "E",
       "soru": "1982-1986 yılları arasında yayınlanan Kara Şimşek dizisinde Devon Miles karakterini canlandıran İrlandalı aktör kimdir?",
       "dogru_cevap": "Edward Mulhare",
-      "secenekler": ["Edward Mulhare", "Ed O'Neill", "Ernest Borgnine", "Elliott Gould"]
+      "secenekler": [
+        "Edward Mulhare",
+        "Ed O'Neill",
+        "Ernest Borgnine",
+        "Elliott Gould"
+      ]
     },
     {
       "harf": "F",
       "soru": "Kara Şimşek dizisinde Wilton Knight'ın kurduğu ve Michael Knight ile KITT'in bağlı olduğu 'Kanun ve Hükümet Vakfı'nın kısaltması nedir?",
       "dogru_cevap": "FLAG",
-      "secenekler": ["FLAG", "FBI", "FEDRA", "FORCE"]
+      "secenekler": [
+        "FBI",
+        "FEDRA",
+        "FORCE",
+        "FLAG"
+      ]
     },
     {
       "harf": "G",
       "soru": "Kara Şimşek dizisinde KITT'in ikiz/kötü ikizi olan ve kırmızı yerine sarı tarayıcıya sahip aracın adı KARR iken, dizinin efsanevi yaratıcısı kimdir?",
       "dogru_cevap": "Glen A. Larson",
-      "secenekler": ["Glen A. Larson", "Gary David Goldberg", "George Lucas", "Gene Roddenberry"]
+      "secenekler": [
+        "George Lucas",
+        "Gene Roddenberry",
+        "Glen A. Larson",
+        "Gary David Goldberg"
+      ]
     },
     {
       "harf": "Ğ",
-      "soru": "Türkçede 'Ğ' harfiyle başlayan bir dizi olmadığı için bu harf özelinde, 1982 yapımı Kara Şimşek dizisinin açılış jeneriğindeki 'Michael Knight, tehlikeli bir dünyada yalnız bir savaşçı' sözlerinin seslendirmesini yapan aktörün soyadı Basehart'tır. Dizide KITT'in koruduğu değerler arasında yer alan kavram?",
-      "dogru_cevap": "Doğruluk ve Adalet",
-      "secenekler": ["Doğruluk ve Adalet", "Dış Güçler", "Denge", "Duygusallık"]
+      "soru": "İçinde “Ğ” geçen cevap. Sam ve Dean Winchester kardeşlerin maceralarını anlatan Supernatural başlığının Türkçe karşılığı nedir?",
+      "dogru_cevap": "Doğaüstü",
+      "secenekler": [
+        "Bağımsız Vakıf",
+        "Doğaüstü",
+        "Doğruluk ve Adalet",
+        "Çağdaş Yayın"
+      ]
     },
     {
       "harf": "H",
       "soru": "1983-1986 yılları arasında yayınlanan ve 'Hardcastle and McCormick' dizisinde kullanılan özel spor arabanın adı Coyote iken, A Takımı'nın efsanevi 'H.M.' lakaplı pilotu kimdir?",
       "dogru_cevap": "Howling Mad Murdock",
-      "secenekler": ["Howling Mad Murdock", "Hannibal Smith", "Harry Orwell", "Hulk Hogan"]
+      "secenekler": [
+        "Howling Mad Murdock",
+        "Hannibal Smith",
+        "Harry Orwell",
+        "Hulk Hogan"
+      ]
     },
     {
       "harf": "I",
       "soru": "Kara Şimşek (Knight Rider) dizisinin 2008-2009 yılları arasındaki yeni versiyonunda Ford Mustang KITT'i seslendiren ünlü aktör Val Kilmer iken, 1982-1986 orijinal dizisindeki KITT'in İngilizce açılımında yer alan 'Endüstriler' kelimesi nedir?",
       "dogru_cevap": "Industries (Knight Industries Two Thousand)",
-      "secenekler": ["Industries", "Intelligence", "Interface", "Innovation"]
+      "secenekler": [
+        "Industries",
+        "Intelligence",
+        "Interface",
+        "Industries (Knight Industries Two Thousand)"
+      ]
     },
     {
       "harf": "İ",
-      "soru": "1982-1986 yılları arasında yayınlanan Kara Şimşek dizisinde toplam kaç sezon ve bölüm çekilmiştir?",
-      "dogru_cevap": "İki Değil 4 Sezon 90 Bölüm",
-      "secenekler": ["4 Sezon 90 Bölüm", "İki Sezon 40 Bölüm", "Üç Sezon 60 Bölüm", "Beş Sezon 110 Bölüm"]
+      "soru": "Kara Şimşek’te April Curtis’in Bonnie Barstow’un yerine geçtiği dönem hangi sezondur?",
+      "dogru_cevap": "İkinci sezon",
+      "secenekler": [
+        "İki Sezon 40 Bölüm",
+        "İkinci sezon",
+        "İkinci Kanal",
+        "İzmir TV"
+      ]
     },
     {
       "harf": "J",
       "soru": "2008 yapımı yeni Kara Şimşek (Knight Rider) dizisinde Michael Knight'ın oğlu Mike Traceur karakterini canlandıran aktör kimdir?",
       "dogru_cevap": "Justin Bruening",
-      "secenekler": ["Justin Bruening", "John Schneider", "James Garner", "Jack Lord"]
+      "secenekler": [
+        "Jack Lord",
+        "Justin Bruening",
+        "John Schneider",
+        "James Garner"
+      ]
     },
     {
       "harf": "K",
       "soru": "Kara Şimşek dizisinde KITT'in tam açılımı 'Knight Industries Two Thousand' iken, KITT'in ilk prototipi olan ve kötüye dönüşen aracın kısaltması nedir?",
       "dogru_cevap": "KARR",
-      "secenekler": ["KARR", "KITT 2", "KENT", "KING"]
+      "secenekler": [
+        "KARR",
+        "KITT 2",
+        "KENT",
+        "KING"
+      ]
     },
     {
       "harf": "L",
       "soru": "1982-1986 yılları arasında yayınlanan Kara Şimşek'in ilk pilot bölümünde vurularak yüzü yeniden yapılandırılan ve Michael Knight kimliğini alan polis memurunun eski soyadı nedir?",
       "dogru_cevap": "Long (Michael Long)",
-      "secenekler": ["Long", "Larson", "Lane", "Lee"]
+      "secenekler": [
+        "Long",
+        "Larson",
+        "Lane",
+        "Long (Michael Long)"
+      ]
     },
     {
       "harf": "M",
-      "soru": "Kara Şimşek dizisinde KITT'in hasar gördüğü meşhur bölümlerden birinde, KITT'in 'Goliath' adlı dev bir tırla kapışmasının ardından yeniden onarıldığı iki bölümlük bölümün başrol karakteri (Michael Knight'ın kötü ikizi) kimdir?",
-      "dogru_cevap": "Garth Knight (M harfi: Michael Long)",
-      "secenekler": ["Michael Long", "Miles", "Murdock", "Magnum"]
+      "soru": "Kara Şimşek dizisinde David Hasselhoff’un canlandırdığı kahramanın adı nedir?",
+      "dogru_cevap": "Michael Knight",
+      "secenekler": [
+        "Miles",
+        "Murdock",
+        "Michael Knight",
+        "Michael Long"
+      ]
     },
     {
       "harf": "N",
-      "soru": "1980'lerde NBC kanalında yayınlanan Kara Şimşek dizisinin 'Knight Rider 2000' adlı 1991 televizyon filminde KITT'in yerleştirildiği kırmızı konsept otomobilin taklit ettiği model?",
-      "dogru_cevap": "Pontiac Banshee (N harfi: New Knight 4000)",
-      "secenekler": ["New Knight 4000", "Nitro 2000", "Nova", "Navigator"]
+      "soru": "Kara Şimşek dizisi ABD’de hangi televizyon kanalında yayımlandı?",
+      "dogru_cevap": "NBC",
+      "secenekler": [
+        "Nova",
+        "NBC",
+        "New Knight 4000",
+        "Nitro 2000"
+      ]
     },
     {
       "harf": "O",
-      "soru": "Kara Şimşek dizisi bittikten yıllar sonra 1997-1998'de beş akıllı araç ve ajandan oluşan ekibi konu alan yan dizinin adı 'Team Knight Rider' iken, KITT'in '82 yapımı orijinal seslendirmeni William Daniels hangi hastane dizisinde aynı anda rol alıyordu?",
-      "dogru_cevap": "St. Elsewhere (O harfi: Orijinal Ses)",
-      "secenekler": ["Orijinal Ses", "Old Time TV", "Outer Space", "On Air"]
+      "soru": "Oswald cezaevinde geçen, 1997’de başlayan HBO dizisinin adı nedir?",
+      "dogru_cevap": "Oz",
+      "secenekler": [
+        "Oz",
+        "Orta Direk Şaban",
+        "Oppenheimer",
+        "Ozark"
+      ]
     },
     {
       "harf": "Ö",
-      "soru": "1982 yapımı Kara Şimşek dizisinde KITT'in ana bilgisayarına entegre edilmiş ve onu diğer tüm bilgisayarlardan ayıran temel etik kural nedir?",
-      "dogru_cevap": "Ölümleri ve İnsan Zararını Önleme",
-      "secenekler": ["Ölümleri ve İnsan Zararını Önleme", "Ödül Toplama", "Özgür Hareket Etme", "Özel Yarış Kazanma"]
+      "soru": "1975 yapımı S.W.A.T. dizisinin adının Türkçe karşılığı nedir?",
+      "dogru_cevap": "Özel Tim",
+      "secenekler": [
+        "Ödül Toplama",
+        "Özgür Hareket Etme",
+        "Özel Yarış Kazanma",
+        "Özel Tim"
+      ]
     },
     {
       "harf": "P",
       "soru": "Kara Şimşek dizisinin 4. sezonunda FLAG mobil tırının sürücüsü ve Michael ile KITT'in ortağı olarak ekibe katılan 'RC3' karakterini kim canlandırmıştır?",
       "dogru_cevap": "Peter Parros",
-      "secenekler": ["Peter Parros", "Paul Michael Glaser", "Pierce Brosnan", "Patrick Duffy"]
+      "secenekler": [
+        "Pierce Brosnan",
+        "Patrick Duffy",
+        "Peter Parros",
+        "Paul Michael Glaser"
+      ]
     },
     {
       "harf": "R",
       "soru": "Kara Şimşek dizisinin açılış ve kapanışındaki ikonik anlatımı ('Bir adam fark yaratabilir, Michael') seslendiren ve Wilton Knight'ı canlandıran usta aktör kimdir?",
       "dogru_cevap": "Richard Basehart",
-      "secenekler": ["Richard Basehart", "Richard Dean Anderson", "Robert Wagner", "Roy Thinnes"]
+      "secenekler": [
+        "Roy Thinnes",
+        "Richard Basehart",
+        "Richard Dean Anderson",
+        "Robert Wagner"
+      ]
     },
     {
       "harf": "S",
       "soru": "1980'lerde Kara Şimşek'in açılış müziğini besteleyen ve dizi tarihinin en ikonik synth-wave temalarından birine imza atan besteci Stu Phillips'tir. Peki 4. sezonda KITT'in ekstra yüksek hıza ulaşmasını sağlayan açılır kanatlı modun adı nedir?",
       "dogru_cevap": "Super Pursuit Mode",
-      "secenekler": ["Super Pursuit Mode", "Speed Boost", "Stealth Mode", "Sky Jump"]
+      "secenekler": [
+        "Super Pursuit Mode",
+        "Speed Boost",
+        "Stealth Mode",
+        "Sky Jump"
+      ]
     },
     {
       "harf": "Ş",
-      "soru": "Kara Şimşek dizisinde KITT'in engellerin üzerinden zıplamasını sağlayan 'Turbo Boost' butonuna basıldığında ekranda yaratılan görsel etki?",
-      "dogru_cevap": "Şimşek Hızında Sıçrayış",
-      "secenekler": ["Şimşek Hızında Sıçrayış", "Şeffaflaşma", "Şerit Değiştirme", "Şarj Olma"]
+      "soru": "1982’de başlayan Fame dizisinin Türkçe adı nedir?",
+      "dogru_cevap": "Şöhret",
+      "secenekler": [
+        "Şeffaflaşma",
+        "Şerit Değiştirme",
+        "Şarj Olma",
+        "Şöhret"
+      ]
     },
     {
       "harf": "T",
       "soru": "1997-1998 yıllarında yayınlanan ve beş farklı akıllı aracı konu alan Kara Şimşek yan dizisinin (spin-off) adı nedir?",
       "dogru_cevap": "Team Knight Rider",
-      "secenekler": ["Team Knight Rider", "Thunder in Paradise", "The Highwayman", "The Fall Guy"]
+      "secenekler": [
+        "The Highwayman",
+        "The Fall Guy",
+        "Team Knight Rider",
+        "Thunder in Paradise"
+      ]
     },
     {
       "harf": "U",
       "soru": "Kara Şimşek dizisindeki efsanevi siyah araç KITT'in günümüzde orijinal teşhir kopyalarından birinin sergilendiği dünyaca ünlü eğlence parkı hangisidir?",
       "dogru_cevap": "Universal Stüdyoları",
-      "secenekler": ["Universal Stüdyoları", "United Park", "Urban Center", "Utopia Land"]
+      "secenekler": [
+        "Utopia Land",
+        "Universal Stüdyoları",
+        "United Park",
+        "Urban Center"
+      ]
     },
     {
       "harf": "Ü",
-      "soru": "1980'lerin efsanevi süper araç dizileri (Kara Şimşek, Hava Kurdu, Mavi Yıldırım) televizyon tarihinde nasıl bir etki yaratmıştır?",
-      "dogru_cevap": "Üstün Teknoloji Modası",
-      "secenekler": ["Üstün Teknoloji Modası", "Ücretsiz Yayın", "Üç Boyutlu Çekim", "Ünlü Oyuncu Krizi"]
+      "soru": "John Lithgow’un başrolünde yer aldığı 3rd Rock from the Sun dizisinin İngilizce adındaki 3rd Türkçede hangi sıra sayısıdır?",
+      "dogru_cevap": "Üçüncü",
+      "secenekler": [
+        "Ünlü Oyuncu Krizi",
+        "Üçüncü",
+        "Ücretsiz Yayın",
+        "Üç Boyutlu Çekim"
+      ]
     },
     {
       "harf": "V",
       "soru": "2008 yılında yeniden çekilen Kara Şimşek (Knight Rider) dizisinde yeni nesil KITT'i (Knight Industries Three Thousand) seslendiren ünlü Hollywood yıldızı kimdir?",
       "dogru_cevap": "Val Kilmer",
-      "secenekler": ["Val Kilmer", "Vin Diesel", "Vigo Mortensen", "Vince Vaughn"]
+      "secenekler": [
+        "Vin Diesel",
+        "Vigo Mortensen",
+        "Vince Vaughn",
+        "Val Kilmer"
+      ]
     },
     {
       "harf": "Y",
       "soru": "1982-1986 yılları arasında yayınlanan Kara Şimşek dizisinde KITT'in kendi başına hareket edebilmesini ve analiz yapmasını sağlayan en önemli özelliği?",
       "dogru_cevap": "Yapay Zeka",
-      "secenekler": ["Yapay Zeka", "Yüksek Kapasite", "Yol Tutuşu", "Yavaş Çekim"]
+      "secenekler": [
+        "Yol Tutuşu",
+        "Yavaş Çekim",
+        "Yapay Zeka",
+        "Yüksek Kapasite"
+      ]
     },
     {
       "harf": "Z",
-      "soru": "Kara Şimşek dizisinin başrol oyuncusu David Hasselhoff'un başrolünü üstlendiği 1980'ler ve 90'lar dizileri arasında; 1985-1986 yapımı ve İngiliz-Amerikan ortak yapımı polisiye 'Zorlu İkili' hangi iki dedektifi anlatır?",
-      "dogru_cevap": "Zıt Karakterli İkili (Dempsey ve Makepeace)",
-      "secenekler": ["Zıt Karakterli İkili", "Zengin Kardeşler", "Zaman Yolcuları", "Zindan Gardiyanları"]
+      "soru": "Lucy Lawless’ın savaşçı bir kahramanı canlandırdığı 1995’te başlayan dizinin Türkiye’deki adı nedir?",
+      "dogru_cevap": "Zeyna",
+      "secenekler": [
+        "Zaman Yolcuları",
+        "Zıt Karakterli İkili",
+        "Zengin Kardeşler",
+        "Zeyna"
+      ]
     }
   ]
 }

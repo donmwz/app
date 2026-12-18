@@ -2,13 +2,13 @@
   "kolay": [
     {
       "harf": "A",
-      "soru": "Koşu, atlama ve atma branşlarını kapsayan temel olimpiyat sporuna ne ad verilir?",
+      "soru": "Koşu, atlama ve atma branşlarını kapsayan spor dalı hangisidir?",
       "dogru_cevap": "Atletizm",
       "secenekler": [
         "Atletizm",
-        "Atıcılık",
-        "Binicilik",
-        "Okçuluk"
+        "Artistik jimnastik",
+        "Alp disiplini",
+        "Atlı spor"
       ]
     },
     {
@@ -57,24 +57,24 @@
     },
     {
       "harf": "E",
-      "soru": "Kılıç, flöre ve epe adlı silahlarla yapılan olimpik savunma ve saldırı sporu hangisidir?",
-      "dogru_cevap": "Eskrim",
+      "soru": "Atletizmde koşucuların belirli engelleri aşarak yarıştığı branş hangisidir?",
+      "dogru_cevap": "Engelli koşu",
       "secenekler": [
-        "Eskrim",
-        "Egzersiz",
         "Engelli koşu",
-        "Kürek"
+        "Eskrim",
+        "Eşli tenis",
+        "Ekstrem kayak"
       ]
     },
     {
       "harf": "F",
-      "soru": "On birer kişilik iki takım arasında topla oynanan, dünyanın en popüler sporu hangisidir?",
+      "soru": "On birer kişilik iki takımın topu rakip kaleye göndermeye çalıştığı spor hangisidir?",
       "dogru_cevap": "Futbol",
       "secenekler": [
         "Futbol",
         "Futsal",
-        "Ragbi",
-        "Hentbol"
+        "Futsal ligi",
+        "Futbol ligi"
       ]
     },
     {
@@ -112,13 +112,13 @@
     },
     {
       "harf": "I",
-      "soru": "Sporcuların maç veya antrenman öncesinde sakatlanmamak için yaptıkları hazırlık hareketlerine ne denir?",
+      "soru": "Spor öncesi vücudu etkinliğe hazırlayan hareketlere ne denir?",
       "dogru_cevap": "Isınma",
       "secenekler": [
         "Isınma",
         "Iska",
-        "İdman",
-        "İvmelenme"
+        "Isınma koşusu",
+        "Isınma hareketi"
       ]
     },
     {
@@ -134,13 +134,13 @@
     },
     {
       "harf": "J",
-      "soru": "Japonya kökenli, rakibi dengesini bozarak mindere düşürmeye dayalı savunma sporu hangisidir?",
+      "soru": "Japonya kökenli, rakibi minderde dengesiz bırakma ve yere indirmeye dayanan spor hangisidir?",
       "dogru_cevap": "Judo",
       "secenekler": [
         "Judo",
         "Jiu-jitsu",
         "Jimnastik",
-        "Cirit"
+        "Jokeylik"
       ]
     },
     {
@@ -156,13 +156,13 @@
     },
     {
       "harf": "L",
-      "soru": "Takımların sezon boyunca birbirleriyle puan usulü karşılaştıkları yarışma düzenine ne ad verilir?",
+      "soru": "Takımların sezon boyunca puan topladığı yarışma düzenine ne denir?",
       "dogru_cevap": "Lig",
       "secenekler": [
         "Lig",
-        "Loca",
-        "Kulvar",
-        "Kupa"
+        "Luge",
+        "Lunge",
+        "Libero"
       ]
     },
     {
@@ -288,13 +288,13 @@
     },
     {
       "harf": "V",
-      "soru": "Altışar kişilik iki takımın yüksek bir file üzerinden topu elle aşırarak oynadığı spor hangisidir?",
+      "soru": "Altışar kişilik iki takımın topu filenin üzerinden karşı sahaya geçirdiği spor hangisidir?",
       "dogru_cevap": "Voleybol",
       "secenekler": [
         "Voleybol",
-        "Sutopu",
-        "Vücut geliştirme",
-        "Velodrom"
+        "Vole",
+        "Velodrom",
+        "Vücut geliştirme"
       ]
     },
     {
@@ -345,13 +345,13 @@
     },
     {
       "harf": "C",
-      "soru": "Atletizmde ucu sivri uzun bir mızrağı en uzağa fırlatmaya dayanan atma branşı hangisidir?",
-      "dogru_cevap": "Cirit atma",
+      "soru": "Buz üzerinde taşların hedefe doğru kaydırıldığı takım sporu hangisidir?",
+      "dogru_cevap": "Curling",
       "secenekler": [
-        "Cirit atma",
-        "Çekiç atma",
-        "Disk atma",
-        "Gülle atma"
+        "Curling",
+        "Cimnastik",
+        "Crossfit",
+        "Caz dansı"
       ]
     },
     {
@@ -438,8 +438,8 @@
       "secenekler": [
         "Iska",
         "Isınma",
-        "İhlal",
-        "İtiraz"
+        "Isınma turu",
+        "Isınma koşusu"
       ]
     },
     {
@@ -472,18 +472,18 @@
         "Korner",
         "Kontratak",
         "Kademe",
-        "Baraj"
+        "Kaleci vuruşu"
       ]
     },
     {
       "harf": "L",
-      "soru": "Voleybolda farklı renkte forma giyen ve savunma ile servis karşılamada uzmanlaşmış oyuncuya ne denir?",
+      "soru": "Voleybolda savunma ve servis karşılamada uzmanlaşan oyuncuya ne denir?",
       "dogru_cevap": "Libero",
       "secenekler": [
         "Libero",
         "Lider",
-        "Smaçör",
-        "Pasör"
+        "Libero oyuncu",
+        "Ligde kaptan"
       ]
     },
     {
@@ -499,13 +499,13 @@
     },
     {
       "harf": "N",
-      "soru": "Voleybol ve teniste topun maç sırasında filenin üst bandına çarpmasına hangi terimle işaret edilir?",
+      "soru": "Teniste ve voleybolda iki tarafı ayıran filenin İngilizce karşılığı nedir?",
       "dogru_cevap": "Net",
       "secenekler": [
         "Net",
-        "Nizami pas",
-        "Nokta vuruşu",
-        "Numaralı saha"
+        "No-look pas",
+        "Nötr bölge",
+        "Nizami alan"
       ]
     },
     {
@@ -521,13 +521,13 @@
     },
     {
       "harf": "Ö",
-      "soru": "Futbolda duran toptan, yani faul, korner veya taçtan başlatılan pozisyonlara genel olarak ne denir?",
+      "soru": "Basketbolda oyun durduğunda topun canlı olmadığı duruma ne denir?",
       "dogru_cevap": "Ölü top",
       "secenekler": [
         "Ölü top",
+        "Ön eleme",
         "Ön alan",
-        "Özel idman",
-        "Öncü koşu"
+        "Ön pas"
       ]
     },
     {
@@ -592,8 +592,8 @@
       "secenekler": [
         "Uzun atlama",
         "Uçurtma sörfü",
-        "Üç adım atlama",
-        "Ultramaraton"
+        "Ultramaraton",
+        "Uzak mesafe koşusu"
       ]
     },
     {
@@ -699,24 +699,24 @@
     },
     {
       "harf": "E",
-      "soru": "Eskrimde tüm vücudun geçerli hedef sayıldığı ve yalnızca dürtüşle sayı alınan silah türü hangisidir?",
-      "dogru_cevap": "Epe",
+      "soru": "Atletizmde takım üyelerinin sırayla koştuğu yarış türüne ne denir?",
+      "dogru_cevap": "Estafet",
       "secenekler": [
-        "Epe",
-        "Flöre",
-        "Kılıç",
-        "Estafet"
+        "Estafet",
+        "Engelli koşu",
+        "Eskrim",
+        "Eşli tenis"
       ]
     },
     {
       "harf": "F",
-      "soru": "Eskrimde yalnızca gövdenin geçerli hedef sayıldığı, esnek ve hafif silah türü hangisidir?",
-      "dogru_cevap": "Flöre",
+      "soru": "Çok yakın bitişlerde sıralamayı belirlemek için bitiş çizgisinde çekilen görüntüye ne denir?",
+      "dogru_cevap": "Fotofiniş",
       "secenekler": [
-        "Flöre",
-        "Fodepar",
-        "Frikik",
-        "Finiş"
+        "Fotofiniş",
+        "Finiş",
+        "Falso",
+        "Formasyon"
       ]
     },
     {
@@ -758,9 +758,9 @@
       "dogru_cevap": "Isınma turu",
       "secenekler": [
         "Isınma turu",
-        "Işık sinyali",
-        "İç çizgi",
-        "İlk sektör"
+        "Isınma koşusu",
+        "Iska",
+        "Isınma seansı"
       ]
     },
     {
@@ -798,13 +798,13 @@
     },
     {
       "harf": "L",
-      "soru": "Kış Olimpiyatları’nda sporcunun kızağa sırtüstü uzanarak ayakları önde buz kanalından indiği branş nedir?",
+      "soru": "Kış sporlarında sporcunun sırtüstü uzanıp kızakla buz pistinden indiği branş hangisidir?",
       "dogru_cevap": "Luge",
       "secenekler": [
         "Luge",
-        "Skeleton",
-        "Bobsled",
-        "Slalom"
+        "Long track",
+        "Loppet",
+        "Laser sınıfı"
       ]
     },
     {

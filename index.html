@@ -17,7 +17,43 @@
   <link id="auroraStoryStyles" rel="stylesheet" href="themes/zeno-aurora/story.css" disabled />
   <link rel="stylesheet" href="themes/istanbul-home.css" />
 </head>
-<body>
+<body class="opening-active">
+  <section id="openingScreen" class="zeno-opening" role="status" aria-label="Zeno yükleniyor" aria-live="polite">
+    <div class="opening-grain" aria-hidden="true"></div>
+    <div class="opening-stage" aria-hidden="true">
+      <span class="opening-wing wing-left"></span><span class="opening-wing wing-right"></span>
+      <span class="opening-beam beam-one"></span><span class="opening-beam beam-two"></span>
+      <span class="opening-tile tile-one">T</span><span class="opening-tile tile-two">E</span><span class="opening-tile tile-three">Ü</span>
+      <span class="opening-tile tile-four">O</span><span class="opening-tile tile-five">Y</span><span class="opening-tile tile-six">S</span>
+    </div>
+    <div class="opening-inner">
+      <div class="opening-hero">
+        <div class="opening-visual" aria-hidden="true">
+          <div class="opening-halo"></div>
+          <svg class="opening-mark" viewBox="0 0 360 260" focusable="false">
+            <defs>
+              <linearGradient id="openingMetal" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#fff8bb"/><stop offset=".25" stop-color="#ffe388"/><stop offset=".52" stop-color="#ffc84a"/><stop offset=".78" stop-color="#f7a12e"/><stop offset="1" stop-color="#ffda72"/></linearGradient>
+              <linearGradient id="openingEdge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd977"/><stop offset=".5" stop-color="#cb7022"/><stop offset="1" stop-color="#a7501c"/></linearGradient>
+              <linearGradient id="openingShine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".7"/><stop offset=".5" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+              <clipPath id="openingFaceClip"><path d="M72 46H272V72L141 174H276V207H70V180L201 78H72Z"/></clipPath>
+            </defs>
+            <path d="M72 46H272L284 58V84L153 186H276L288 198V219H82L70 207V180L201 78H72Z" fill="url(#openingEdge)"/>
+            <path d="M272 46L284 58V84L272 72ZM141 174H276L288 186H153ZM276 174L288 186V219L276 207ZM70 207L82 219H288L276 207Z" fill="#ba6625"/>
+            <path d="M72 46H272V72L141 174H276V207H70V180L201 78H72Z" fill="url(#openingMetal)" stroke="#fff0a0" stroke-width="1.4" stroke-linejoin="round"/>
+            <g clip-path="url(#openingFaceClip)"><path d="M42 21H315L97 220H-20Z" fill="url(#openingShine)"/><path d="M55 48H280M64 204H286" stroke="#fff" stroke-opacity=".38"/></g>
+          </svg>
+        </div>
+        <div class="opening-copy">
+          <h1 id="openingTitle">ZENO</h1>
+          <p>Bilgi Yarışması</p>
+        </div>
+        <div class="opening-progress-area">
+          <div class="opening-progress" id="openingProgress" role="progressbar" aria-label="Yükleme ilerlemesi" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+          <div class="opening-status"><span id="openingStatus">Yükleniyor</span><span id="openingPercent">0%</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
   <svg class="zeno-svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
     <defs>
       <linearGradient id="zenoPageFill" gradientUnits="userSpaceOnUse" x1="0" y1="10" x2="0" y2="43">
@@ -577,6 +613,7 @@
         <span class="quick-play-copy"><strong>Kaydet ve Geri Dön</strong><small>Seçimlerin tüm yarışma modlarında anında geçerli olur</small></span>
         <b>TAMAM →</b>
       </button>
+      <button type="button" id="openCredits" class="credits-open">Katkıda Bulunanlar</button>
     </section>
 
     <section id="gameScreen" class="screen game-screen hidden">
@@ -640,7 +677,7 @@
       </header>
       <div class="radio-player-now">
         <div class="radio-player-now-copy"><strong id="radioNowTitle">Bir parça seç</strong><span id="radioNowArtist">Osman İşmen Orkestrası</span></div>
-        <div class="radio-player-progress"><span id="radioTimeNow">0:00</span><div class="radio-player-bar" id="radioBar"><i id="radioBarFill"></i></div><span>0:15</span></div>
+        <div class="radio-player-progress"><span id="radioTimeNow">0:00</span><div class="radio-player-bar" id="radioBar"><i id="radioBarFill"></i></div><span id="radioTimeTotal">0:15</span></div>
         <div class="radio-player-controls">
           <button id="radioPrev" type="button" aria-label="Önceki parça"><svg viewBox="0 0 24 24"><path d="M6 5h2.2v14H6zM19 5.5v13L9.5 12z" fill="currentColor"/></svg></button>
           <button id="radioPlay" class="radio-play" type="button" aria-label="Oynat"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg></button>
@@ -652,8 +689,24 @@
     </div>
   </div>
   <div id="previewBar" class="preview-bar hidden" role="region" aria-label="Tema önizlemesi"><span class="preview-label"><i></i>ÖNİZLEME<b id="previewTitle"></b></span><button id="previewHome" type="button">Ana ekran</button><button id="previewStory" type="button">Harf Yolu</button><button id="previewClose" class="preview-close" type="button">Bitir</button></div>
+  <dialog id="creditsCinema" class="credits-cinema" aria-labelledby="creditsCinemaTitle">
+    <h2 id="creditsCinemaTitle" class="sr-only">Katkıda Bulunanlar</h2>
+    <button type="button" id="closeCredits" class="cinema-close" aria-label="Jeneriği kapat">✕</button>
+    <div class="credits-stage" id="creditsStage">
+      <div class="credits-roll">
+      <section class="credits-slide"><small>Yapımcı</small><p>Eren Dönmez</p></section>
+      <section class="credits-slide"><small>Yazılım geliştirme</small><p>Eren Dönmez</p></section>
+      <section class="credits-slide"><small>Kod geliştirme desteği</small><p>OpenAI Codex</p></section>
+      <section class="credits-slide"><small>Geliştirme araçları</small><p>Cursor · Grok Builds</p></section>
+      <section class="credits-slide"><small>Müzik</small><p>Google Lyria</p></section>
+      <section class="credits-slide"><small>Seslendirme</small><p>Google Gemini</p></section>
+      <section class="credits-slide"><small>Zeno</small><p>Oynadığınız için teşekkürler.</p><p class="credits-copyright">© 2027 Zeno. Tüm hakları saklıdır.</p></section>
+      </div>
+    </div>
+  </dialog>
   <div class="toast hidden" id="toast" role="status"></div>
   <script src="themes/zeno-aurora/theme.js"></script>
   <script src="app.js"></script>
+  <script src="credits.js"></script>
 </body>
 </html>

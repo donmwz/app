@@ -26,6 +26,7 @@ const files = new Map([
   ['/themes/zeno-aurora/theme.css', ['themes/zeno-aurora/theme.css', 'text/css; charset=utf-8']],
   ['/themes/zeno-aurora/theme.js', ['themes/zeno-aurora/theme.js', 'text/javascript; charset=utf-8']],
   ['/app.js', ['app.js', 'text/javascript; charset=utf-8']],
+  ['/credits.js', ['credits.js', 'text/javascript; charset=utf-8']],
   ['/assets/cinema-theater.png', ['assets/cinema-theater.png', 'image/png']],
   ['/assets/general-arena.jpg', ['assets/general-arena.jpg', 'image/jpeg']],
   ['/assets/sport-arena.jpg', ['assets/sport-arena.jpg', 'image/jpeg']],
@@ -45,7 +46,8 @@ const files = new Map([
   ['/data/dizi-yabanci-guncel.json', ['data/dizi-yabanci-guncel.json', 'application/json; charset=utf-8']],
   ['/data/dizi-yabanci-nostalji.json', ['data/dizi-yabanci-nostalji.json', 'application/json; charset=utf-8']],
 ]);
-const musicFolders = new Set(['zeno', 'oyun', 'film/yerli/nostalji']);
+const musicFolders = new Set(['zeno', 'oyun', 'film/yerli/nostalji',
+  'radyo/Osman İşmen Radyosu', 'radyo/Karayip Korsanları Radyosu']);
 
 async function serveMusicList(request, response) {
   const folder = new URL(request.url, 'http://localhost').searchParams.get('folder') || '';

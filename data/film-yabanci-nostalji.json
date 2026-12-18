@@ -4,175 +4,320 @@
       "harf": "A",
       "soru": "1979 yapımı, Ridley Scott'ın yönettiği ve uzay gemisi Nostromo mürettebatının ölümcül bir uzaylı yaratıkla mücadelesini anlatan efsane korku-bilim kurgu filmi hangisidir?",
       "dogru_cevap": "Alien",
-      "secenekler": ["Alien", "Amadeus", "Annie Hall", "Apocalypse Now"]
+      "secenekler": [
+        "Alien",
+        "Amadeus",
+        "Adı Vasfiye",
+        "Aşk-ı Memnu"
+      ]
     },
     {
       "harf": "B",
       "soru": "1985 yapımı, Marty McFly ve Doktor Brown'ın DeLorean ile zamanda yolculuk yaptığı kült bilim kurgu serisinin orijinal adı nedir?",
       "dogru_cevap": "Back to the Future",
-      "secenekler": ["Back to the Future", "Blade Runner", "Breakfast at Tiffany's", "Braveheart"]
+      "secenekler": [
+        "Breakfast at Tiffany's",
+        "Braveheart",
+        "Back to the Future",
+        "Blade Runner"
+      ]
     },
     {
       "harf": "C",
       "soru": "1942 yapımı, Humphrey Bogart ve Ingrid Bergman'ın başrollerini paylaştığı ve 'Senin şerefine çocuk' repliğiyle ölümsüzleşen klasik aşk filmi hangisidir?",
       "dogru_cevap": "Casablanca",
-      "secenekler": ["Casablanca", "Citizen Kane", "Chinatown", "Carrie"]
+      "secenekler": [
+        "Casablanca",
+        "Citizen Kane",
+        "Cennet Mahallesi",
+        "Civil War"
+      ]
     },
     {
       "harf": "Ç",
       "soru": "1996 yapımı, Wes Craven'ın yönettiği ve ikonik Ghostface maskesiyle korku sinemasına damga vuran gençlik gerilim filminin Türkçe adı nedir?",
       "dogru_cevap": "Çığlık",
-      "secenekler": ["Çığlık", "Çöl Aslanı", "Çakal", "Çizgili Pijamalı Çocuk"]
+      "secenekler": [
+        "Çığlık",
+        "Çöl Aslanı",
+        "Çakal",
+        "Çizgili Pijamalı Çocuk"
+      ]
     },
     {
       "harf": "D",
       "soru": "1988 yapımı, Bruce Willis'in polis memuru John McClane'i canlandırdığı ve Nakatomi Plaza'da geçen efsanevi aksiyon filminin orijinal adı nedir?",
       "dogru_cevap": "Die Hard",
-      "secenekler": ["Die Hard", "Dirty Dancing", "Dracula", "Dune"]
+      "secenekler": [
+        "Die Hard",
+        "Dirty Dancing",
+        "Davaro",
+        "Deli Yürek"
+      ]
     },
     {
       "harf": "E",
       "soru": "1982 yapımı, Steven Spielberg'in yönettiği ve dünyada mahsur kalan sevimli bir uzaylının evine dönme çabasını anlatan klasik film hangisidir?",
       "dogru_cevap": "E.T.",
-      "secenekler": ["E.T.", "Excalibur", "Edward Scissorhands", "Evil Dead"]
+      "secenekler": [
+        "E.T.",
+        "Edward Scissorhands",
+        "Excalibur",
+        "Eşkıya"
+      ]
     },
     {
       "harf": "F",
       "soru": "1994 yapımı, Tom Hanks'in başrolünü oynadığı ve 'Hayat bir kutu çikolata gibidir' repliğiyle hafızalara kazınan Oscarlı film hangisidir?",
       "dogru_cevap": "Forrest Gump",
-      "secenekler": ["Forrest Gump", "Fargo", "Flashdance", "Footloose"]
+      "secenekler": [
+        "Forrest Gump",
+        "Fargo",
+        "Fazilet Hanım ve Kızları",
+        "Fatma"
+      ]
     },
     {
       "harf": "G",
       "soru": "1972 yapımı, Francis Ford Coppola'nın yönettiği, Marlon Brando ve Al Pacino'nun oynadığı mafya klasiğinin orijinal adı nedir?",
       "dogru_cevap": "Godfather",
-      "secenekler": ["Godfather", "Grease", "Ghostbusters", "Goodfellas"]
+      "secenekler": [
+        "Godfather",
+        "Goodfellas",
+        "Gelin",
+        "Gırgıriye"
+      ]
     },
     {
       "harf": "Ğ",
-      "soru": "Türkçede 'Ğ' harfiyle başlayan film olmadığı için bu harf özelinde, 1980 yapımı 'The Shining' (Cinnet) filminde Jack Torrance'ın ailesiyle kış boyunca kaldığı ıssız otelin bulunduğu coğrafi alan neresidir?",
-      "dogru_cevap": "Dağ",
-      "secenekler": ["Dağ", "Düzlük", "Dere", "Diyar"]
+      "soru": "İçinde “Ğ” geçen cevap. Dustin Hoffman ve Tom Cruise’un başrollerini paylaştığı Rain Man filminin Türkçe adı nedir?",
+      "dogru_cevap": "Yağmur Adam",
+      "secenekler": [
+        "Yağmur Adam",
+        "Dağ",
+        "Ağır Roman",
+        "Dağ II"
+      ]
     },
     {
       "harf": "H",
       "soru": "1990 yapımı, küçük Kevin'ın ailesi tarafından yılbaşı tatilinde evde unutulmasını ve iki hırsızla mücadelesini anlatan komedi klasiğinin orijinal adı nedir?",
       "dogru_cevap": "Home Alone",
-      "secenekler": ["Home Alone", "Hook", "Halloween", "Heat"]
+      "secenekler": [
+        "Home Alone",
+        "Heat",
+        "Hababam Sınıfı",
+        "Hababam Sınıfı Sınıfta Kaldı"
+      ]
     },
     {
       "harf": "I",
       "soru": "1981 yapımı 'Raiders of the Lost Ark' ile başlayan, Harrison Ford'un kırbaçlı arkeolog karakterine hayat verdiği efsanevi macera serisi hangisidir?",
       "dogru_cevap": "Indiana Jones",
-      "secenekler": ["Indiana Jones", "Independence Day", "It's a Wonderful Life", "Interview with the Vampire"]
+      "secenekler": [
+        "Interview with the Vampire",
+        "Indiana Jones",
+        "Independence Day",
+        "It's a Wonderful Life"
+      ]
     },
     {
       "harf": "İ",
       "soru": "1966 yapımı, Sergio Leone'nin yönettiği ve Clint Eastwood'un başrolünde yer aldığı spagetti western başyapıtının Türkçe adı nedir?",
       "dogru_cevap": "İyi, Kötü ve Çirkin",
-      "secenekler": ["İyi, Kötü ve Çirkin", "İhtiyarlara Yer Yok", "İçerideki Adam", "İkiz Tepeler"]
+      "secenekler": [
+        "İyi, Kötü ve Çirkin",
+        "İbo ile Güllüşah",
+        "İkinci Bahar",
+        "İstanbullu Gelin"
+      ]
     },
     {
       "harf": "J",
       "soru": "1975 yapımı, Steven Spielberg'in yönettiği ve dev bir beyaz köpekbalığının yarattığı dehşeti anlatan gerilim klasiği hangisidir?",
       "dogru_cevap": "Jaws",
-      "secenekler": ["Jaws", "Jurassic Park", "Jumanji", "JFK"]
+      "secenekler": [
+        "Jaws",
+        "Jurassic Park",
+        "Jumanji",
+        "JFK"
+      ]
     },
     {
       "harf": "K",
       "soru": "1984 yapımı, Daniel LaRusso'nun Bay Miyagi'den dövüş sanatları öğrenerek turnuvaya hazırlandığı efsanevi gençlik filmi hangisidir?",
       "dogru_cevap": "Karate Kid",
-      "secenekler": ["Karate Kid", "King Kong", "Kuzuların Sessizliği", "Kapıdaki Düşman"]
+      "secenekler": [
+        "Karate Kid",
+        "Kuzuların Sessizliği",
+        "Kibar Feyzo",
+        "Kurtlar Vadisi"
+      ]
     },
     {
       "harf": "L",
       "soru": "1994 yapımı, Jean Reno ve Natalie Portman'ın başrollerini paylaştığı, bir tetikçi ile küçük bir kızın dostluğunu anlatan kült film hangisidir?",
       "dogru_cevap": "Léon",
-      "secenekler": ["Léon", "Labyrinth", "Lethal Weapon", "Lawrence of Arabia"]
+      "secenekler": [
+        "Léon",
+        "Lawrence of Arabia",
+        "Leyla ile Mecnun",
+        "Leyla"
+      ]
     },
     {
       "harf": "M",
       "soru": "1999 yapımı, Keanu Reeves'in Neo karakteriyle makinelerin simülasyonuna karşı savaştığı kült bilim kurgu filmi hangisidir?",
       "dogru_cevap": "Matrix",
-      "secenekler": ["Matrix", "Maske", "Mavi Kadife", "Misery"]
+      "secenekler": [
+        "Matrix",
+        "Misery",
+        "Muhsin Bey",
+        "Mavi Ay"
+      ]
     },
     {
       "harf": "N",
       "soru": "1984 yapımı, Wes Craven'ın yarattığı Freddy Krueger karakterinin gençlerin rüyalarına girdiği korku klasiğinin orijinal adı nedir?",
       "dogru_cevap": "Nightmare on Elm Street",
-      "secenekler": ["Nightmare on Elm Street", "Notting Hill", "Natural Born Killers", "Network"]
+      "secenekler": [
+        "Notting Hill",
+        "Natural Born Killers",
+        "Network",
+        "Nightmare on Elm Street"
+      ]
     },
     {
       "harf": "O",
       "soru": "1995 yapımı, Kevin Spacey'nin Keyser Söze karakteriyle sinema tarihine geçtiği gizem ve suç filminin Türkçe adı nedir?",
       "dogru_cevap": "Olağan Şüpheliler",
-      "secenekler": ["Olağan Şüpheliler", "Otomatik Portakal", "Oz Büyücüsü", "Otel Ruanda"]
+      "secenekler": [
+        "Oz Büyücüsü",
+        "Otel Ruanda",
+        "Olağan Şüpheliler",
+        "Otomatik Portakal"
+      ]
     },
     {
       "harf": "Ö",
       "soru": "1989 yapımı, Robin Williams'ın edebiyat öğretmeni John Keating'i canlandırdığı ve 'Carpe Diem' sözüyle hatırlanan klasik film hangisidir?",
       "dogru_cevap": "Ölü Ozanlar Derneği",
-      "secenekler": ["Ölü Ozanlar Derneği", "Özel Bir Kadın", "Ölümcül Cazibe", "Özgür Willy"]
+      "secenekler": [
+        "Ölü Ozanlar Derneği",
+        "Özel Bir Kadın",
+        "Ömer",
+        "Öyle Bir Geçer Zaman ki"
+      ]
     },
     {
       "harf": "P",
       "soru": "1994 yapımı, Quentin Tarantino'nun yönettiği ve John Travolta ile Samuel L. Jackson'ın başrollerini paylaştığı kült suç filminin orijinal adı nedir?",
       "dogru_cevap": "Pulp Fiction",
-      "secenekler": ["Pulp Fiction", "Psycho", "Pretty Woman", "Platoon"]
+      "secenekler": [
+        "Pulp Fiction",
+        "Psycho",
+        "Petrol Kralları",
+        "Payitaht Abdülhamid"
+      ]
     },
     {
       "harf": "R",
       "soru": "1976 yapımı, Sylvester Stallone'un Philadelphia'lı bir boksörün şampiyonluk mücadelesini anlattığı Oscarlı klasik film hangisidir?",
       "dogru_cevap": "Rocky",
-      "secenekler": ["Rocky", "Rambo", "Rain Man", "Rear Window"]
+      "secenekler": [
+        "Rocky",
+        "Rear Window",
+        "Ramo",
+        "Rashomon"
+      ]
     },
     {
       "harf": "S",
       "soru": "1977 yapımı 'A New Hope' ile başlayan, George Lucas'ın yarattığı efsanevi galaktik macera serisi hangisidir?",
       "dogru_cevap": "Star Wars",
-      "secenekler": ["Star Wars", "Scarface", "Stand by Me", "Speed"]
+      "secenekler": [
+        "Star Wars",
+        "Selvi Boylum Al Yazmalım",
+        "Sen Anlat Karadeniz",
+        "Sadakatsiz"
+      ]
     },
     {
       "harf": "Ş",
       "soru": "1993 yapımı, Steven Spielberg'in yönettiği ve II. Dünya Savaşı'nda binden fazla Yahudiyi kurtaran bir iş adamının hikayesini anlatan başyapıt hangisidir?",
       "dogru_cevap": "Şindler'in Listesi",
-      "secenekler": ["Şindler'in Listesi", "Şeytan", "Şafak Vakti", "Şövalye"]
+      "secenekler": [
+        "Şövalye",
+        "Şindler'in Listesi",
+        "Şeytan",
+        "Şafak Vakti"
+      ]
     },
     {
       "harf": "T",
       "soru": "1984 yapımı, Arnold Schwarzenegger'in gelecekten gelen bir cyborg'u canlandırdığı James Cameron klasiği hangisidir?",
       "dogru_cevap": "Terminatör",
-      "secenekler": ["Terminatör", "Titanik", "Taxi Driver", "Top Gun"]
+      "secenekler": [
+        "Terminatör",
+        "Taxi Driver",
+        "Tosun Paşa",
+        "Tatlı Hayat"
+      ]
     },
     {
       "harf": "U",
       "soru": "1994 yapımı 'Pulp Fiction' filminin Türk sinemaseverler tarafından bilinen efsanevi Türkçe adı nedir?",
       "dogru_cevap": "Ucuz Roman",
-      "secenekler": ["Ucuz Roman", "Uyanış", "Uzaklarda", "Umutsuzlar"]
+      "secenekler": [
+        "Uyanış",
+        "Uzaklarda",
+        "Umutsuzlar",
+        "Ucuz Roman"
+      ]
     },
     {
       "harf": "Ü",
       "soru": "1985, 1989 ve 1990 yıllarında vizyona giren 'Geleceğe Dönüş' filmlerinin toplam yapısına ne ad verilir?",
       "dogru_cevap": "Üçleme",
-      "secenekler": ["Üçleme", "Ütopya", "Üst Yapım", "Ünlü Seri"]
+      "secenekler": [
+        "Üst Yapım",
+        "Ünlü Seri",
+        "Üçleme",
+        "Ütopya"
+      ]
     },
     {
       "harf": "V",
       "soru": "1958 yapımı, Alfred Hitchcock'un yönettiği ve yükseklik korkusu olan bir dedektifin hikayesini anlatan başyapıt hangisidir?",
       "dogru_cevap": "Vertigo",
-      "secenekler": ["Vertigo", "Van Helsing", "Vamp", "Victory"]
+      "secenekler": [
+        "Vertigo",
+        "Vesikalı Yarim",
+        "Vurun Kahpeye",
+        "Vatanım Sensin"
+      ]
     },
     {
       "harf": "Y",
       "soru": "1983 yapımı, Al Pacino'nun Tony Montana karakteriyle efsaneleştiği suç filminin Türkçe adı nedir?",
       "dogru_cevap": "Yaralı Yüz",
-      "secenekler": ["Yaralı Yüz", "Yeşil Yol", "Yağmur Adam", "Yedinci Mühür"]
+      "secenekler": [
+        "Yaralı Yüz",
+        "Yeşil Yol",
+        "Yağmur Adam",
+        "Yedinci Mühür"
+      ]
     },
     {
       "harf": "Z",
       "soru": "1998 yapımı, Antonio Banderas ve Catherine Zeta-Jones'un başrollerini paylaştığı, maskeli kahramanın hikayesini anlatan macera filmi hangisidir?",
       "dogru_cevap": "Zorro",
-      "secenekler": ["Zorro", "Zelig", "Zardoz", "Zulu"]
+      "secenekler": [
+        "Zorro",
+        "Zelig",
+        "Züğürt Ağa",
+        "Zübük"
+      ]
     }
   ],
   "orta": [
@@ -180,175 +325,320 @@
       "harf": "A",
       "soru": "1984 yapımı, Miloš Forman'ın yönettiği ve Wolfgang Amadeus Mozart'ın hayatını Antonio Salieri'nin gözünden anlatan 8 Oscarlı klasik film hangisidir?",
       "dogru_cevap": "Amadeus",
-      "secenekler": ["Amadeus", "Apocalypse Now", "Alien", "American Graffiti"]
+      "secenekler": [
+        "Amadeus",
+        "Alien",
+        "Adı Vasfiye",
+        "Aşk-ı Memnu"
+      ]
     },
     {
       "harf": "B",
       "soru": "1982 yapımı, Ridley Scott'ın yönettiği ve Harrison Ford'un replikantların peşine düştüğü cyberpunk klasiği hangisidir?",
       "dogru_cevap": "Blade Runner",
-      "secenekler": ["Blade Runner", "Blue Velvet", "Brazil", "Ben-Hur"]
+      "secenekler": [
+        "Blade Runner",
+        "Bizim Aile",
+        "Behzat Ç.",
+        "Bahar"
+      ]
     },
     {
       "harf": "C",
       "soru": "1971 yapımı, Stanley Kubrick'in yönettiği ve Alex DeLarge karakteriyle hafızalara kazınan distopik başyapıtın orijinal adı nedir?",
       "dogru_cevap": "Clockwork Orange",
-      "secenekler": ["Clockwork Orange", "Chinatown", "Citizen Kane", "Cool Hand Luke"]
+      "secenekler": [
+        "Clockwork Orange",
+        "Chinatown",
+        "Citizen Kane",
+        "Cool Hand Luke"
+      ]
     },
     {
       "harf": "Ç",
-      "soru": "1991 yapımı, Arnold Schwarzenegger'in 'Hasta la vista, baby' repliğiyle ikonikleştiği devam filminin Türkçe adında geçen ve zaman yolculuğu temasını da barındıran 'Kıyamet Günü' dışında, 1980'lerin unutulmaz korku klasiği 'Friday the 13th'in Türkçe adı?",
+      "soru": "2003 yapımı, anne ile kızının beden değiştirmesini konu alan komedi filminin Türkçe adı nedir?",
       "dogru_cevap": "Çılgın Cuma",
-      "secenekler": ["Çılgın Cuma", "Çığlık", "Çöl Ateşi", "Çakal"]
+      "secenekler": [
+        "Çılgın Cuma",
+        "Çığlık",
+        "Çikolata",
+        "Çatlak Kardeşler"
+      ]
     },
     {
       "harf": "D",
       "soru": "1987 yapımı, Patrick Swayze ve Jennifer Grey'in başrollerini paylaştığı ve unutulmaz dans sahneleriyle hafızalara kazınan romantik film hangisidir?",
       "dogru_cevap": "Dirty Dancing",
-      "secenekler": ["Dirty Dancing", "Die Hard", "Dances with Wolves", "Dog Day Afternoon"]
+      "secenekler": [
+        "Dirty Dancing",
+        "Die Hard",
+        "Davaro",
+        "Deli Yürek"
+      ]
     },
     {
       "harf": "E",
       "soru": "1990 yapımı, Tim Burton'ın yönettiği ve Johnny Depp'in elleri makaslardan oluşan hassas bir genci canlandırdığı masalsı film hangisidir?",
       "dogru_cevap": "Edward Scissorhands",
-      "secenekler": ["Edward Scissorhands", "E.T.", "Excalibur", "Eraserhead"]
+      "secenekler": [
+        "Edward Scissorhands",
+        "E.T.",
+        "Excalibur",
+        "Eşkıya"
+      ]
     },
     {
       "harf": "F",
       "soru": "1996 yapımı, Coen Kardeşlerin yönettiği ve Frances McDormand'ın hamile polis şefi Marge Gunderson rolüyle Oscar kazandığı kara komedi hangisidir?",
       "dogru_cevap": "Fargo",
-      "secenekler": ["Fargo", "Full Metal Jacket", "French Connection", "Ferris Bueller's Day Off"]
+      "secenekler": [
+        "Fargo",
+        "Fazilet Hanım ve Kızları",
+        "Fatma",
+        "Fi"
+      ]
     },
     {
       "harf": "G",
       "soru": "1990 yapımı, Martin Scorsese'nin yönettiği ve Henry Hill'in mafya içindeki yükselişini ve çöküşünü anlatan klasik film hangisidir?",
       "dogru_cevap": "Goodfellas",
-      "secenekler": ["Goodfellas", "Godfather", "Grease", "Ghost"]
+      "secenekler": [
+        "Goodfellas",
+        "Godfather",
+        "Gelin",
+        "Gırgıriye"
+      ]
     },
     {
       "harf": "Ğ",
-      "soru": "Türkçede 'Ğ' harfiyle başlayan film olmadığı için bu harf özelinde, 1988 yapımı 'Rain Man' (Yağmur Adam) filminde Dustin Hoffman ve Tom Cruise'un canlandırdığı ikilinin birbirine olan bağı nedir?",
-      "dogru_cevap": "Ağabey ve Kardeş",
-      "secenekler": ["Ağabey ve Kardeş", "Arkadaş ve Ortak", "Amca ve Yeğen", "Avukat ve Müvekkil"]
+      "soru": "İçinde “Ğ” geçen cevap. Dustin Hoffman ve Tom Cruise’un başrollerini paylaştığı Rain Man filminin Türkçe adı nedir?",
+      "dogru_cevap": "Yağmur Adam",
+      "secenekler": [
+        "Yağmur Adam",
+        "Ağır Roman",
+        "Dağ",
+        "Dağ II"
+      ]
     },
     {
       "harf": "H",
       "soru": "1995 yapımı, Michael Mann'ın yönettiği ve Al Pacino ile Robert De Niro'nun aynı masada karşılıklı oturdukları efsanevi sahneyle bilinen soygun filmi hangisidir?",
       "dogru_cevap": "Heat",
-      "secenekler": ["Heat", "Halloween", "Highlander", "Hook"]
+      "secenekler": [
+        "Heat",
+        "Hababam Sınıfı",
+        "Hababam Sınıfı Sınıfta Kaldı",
+        "Hoppers"
+      ]
     },
     {
       "harf": "I",
       "soru": "1946 yapımı, Frank Capra'nın yönettiği ve Noel döneminin en klasik Amerikan filmi kabul edilen başyapıt hangisidir?",
       "dogru_cevap": "It's a Wonderful Life",
-      "secenekler": ["It's a Wonderful Life", "Indiana Jones", "Invasion of the Body Snatchers", "Interview with the Vampire"]
+      "secenekler": [
+        "It's a Wonderful Life",
+        "Indiana Jones",
+        "Invasion of the Body Snatchers",
+        "Interview with the Vampire"
+      ]
     },
     {
       "harf": "İ",
       "soru": "1998 yapımı, Roberto Benigni'nin hem yönetip hem başrolünü oynadığı ve toplama kampında oğlunu korumak için her şeyi bir oyun gibi gösteren Oscarlı İtalyan filminin Türkçe adı nedir?",
       "dogru_cevap": "İyi Hayat (Hayat Güzeldir)",
-      "secenekler": ["İyi Hayat", "İyi, Kötü ve Çirkin", "İçerideki Adam", "İhtiyarlara Yer Yok"]
+      "secenekler": [
+        "İyi Hayat",
+        "İyi, Kötü ve Çirkin",
+        "İçerideki Adam",
+        "İyi Hayat (Hayat Güzeldir)"
+      ]
     },
     {
       "harf": "J",
       "soru": "1993 yapımı, Steven Spielberg'in yönettiği ve dinozorların genetik olarak yeniden üretildiği gişe rekorları kıran macera filmi hangisidir?",
       "dogru_cevap": "Jurassic Park",
-      "secenekler": ["Jurassic Park", "Jaws", "Jumanji", "Jacob's Ladder"]
+      "secenekler": [
+        "Jurassic Park",
+        "Jumanji",
+        "Jaws",
+        "Joker"
+      ]
     },
     {
       "harf": "K",
       "soru": "1991 yapımı, Anthony Hopkins'in Hannibal Lecter karakteriyle 5 büyük Oscar'ı birden toplayan efsanevi gerilim filmi hangisidir?",
       "dogru_cevap": "Kuzuların Sessizliği",
-      "secenekler": ["Kuzuların Sessizliği", "Karate Kid", "King Kong", "Kayıp Otoban"]
+      "secenekler": [
+        "Kuzuların Sessizliği",
+        "Karate Kid",
+        "Kibar Feyzo",
+        "Kurtlar Vadisi"
+      ]
     },
     {
       "harf": "L",
       "soru": "1962 yapımı, David Lean'ın yönettiği ve Peter O'Toole'un başrolünde yer aldığı 7 Oscarlı epik çöl filmi hangisidir?",
       "dogru_cevap": "Lawrence of Arabia",
-      "secenekler": ["Lawrence of Arabia", "Léon", "L.A. Confidential", "Little Women"]
+      "secenekler": [
+        "Lawrence of Arabia",
+        "Léon",
+        "Little Women",
+        "Leyla ile Mecnun"
+      ]
     },
     {
       "harf": "M",
       "soru": "1990 yapımı, Stephen King'in romanından uyarlanan ve Kathy Bates'e Oscar kazandıran psikolojik gerilim filmi hangisidir?",
       "dogru_cevap": "Misery",
-      "secenekler": ["Misery", "Matrix", "Miller's Crossing", "Midnight Cowboy"]
+      "secenekler": [
+        "Misery",
+        "Matrix",
+        "Muhsin Bey",
+        "Mavi Ay"
+      ]
     },
     {
       "harf": "N",
       "soru": "1994 yapımı, Oliver Stone'un yönettiği ve Woody Harrelson ile Juliette Lewis'in oynadığı tartışmalı suç filmi hangisidir?",
       "dogru_cevap": "Natural Born Killers",
-      "secenekler": ["Natural Born Killers", "Network", "Nashville", "Nightmare on Elm Street"]
+      "secenekler": [
+        "Natural Born Killers",
+        "Network",
+        "Neşeli Günler",
+        "Nomadland"
+      ]
     },
     {
       "harf": "O",
       "soru": "1975 yapımı, Jack Nicholson'ın akıl hastanesinde geçen ve 5 büyük Oscar'ı kazanan 'Guguk Kuşu' filminin orijinal adı nedir?",
       "dogru_cevap": "One Flew Over the Cuckoo's Nest",
-      "secenekler": ["One Flew Over the Cuckoo's Nest", "Once Upon a Time in America", "Ordinary People", "Out of Africa"]
+      "secenekler": [
+        "Out of Africa",
+        "One Flew Over the Cuckoo's Nest",
+        "Once Upon a Time in America",
+        "Ordinary People"
+      ]
     },
     {
       "harf": "Ö",
       "soru": "1990 yapımı, Richard Gere ve Julia Roberts'ın başrollerini paylaştığı ve modern bir külkedisi hikayesini anlatan romantik komedinin Türkçe adı nedir?",
       "dogru_cevap": "Özel Bir Kadın",
-      "secenekler": ["Özel Bir Kadın", "Ölü Ozanlar Derneği", "Ölümcül Cazibe", "Özgürlük"]
+      "secenekler": [
+        "Özel Bir Kadın",
+        "Ölü Ozanlar Derneği",
+        "Ömer",
+        "Öyle Bir Geçer Zaman ki"
+      ]
     },
     {
       "harf": "P",
       "soru": "1960 yapımı, Alfred Hitchcock'un yönettiği ve ünlü duş sahnesiyle sinema tarihine geçen gerilim klasiği hangisidir?",
       "dogru_cevap": "Psycho",
-      "secenekler": ["Psycho", "Pulp Fiction", "Platoon", "Papillon"]
+      "secenekler": [
+        "Psycho",
+        "Pulp Fiction",
+        "Papillon",
+        "Petrol Kralları"
+      ]
     },
     {
       "harf": "R",
       "soru": "1954 yapımı, Alfred Hitchcock'un yönettiği, James Stewart ve Grace Kelly'nin başrollerini paylaştığı 'Arka Pencere' filminin orijinal adı nedir?",
       "dogru_cevap": "Rear Window",
-      "secenekler": ["Rear Window", "Rocky", "Raging Bull", "Reservoir Dogs"]
+      "secenekler": [
+        "Rear Window",
+        "Raging Bull",
+        "Rocky",
+        "Ramo"
+      ]
     },
     {
       "harf": "S",
       "soru": "1952 yapımı, Gene Kelly'nin yağmur altında dans ettiği efsanevi müzikal klasik hangisidir?",
       "dogru_cevap": "Singin' in the Rain",
-      "secenekler": ["Singin' in the Rain", "Scarface", "Star Wars", "Stand by Me"]
+      "secenekler": [
+        "Stand by Me",
+        "Singin' in the Rain",
+        "Scarface",
+        "Star Wars"
+      ]
     },
     {
       "harf": "Ş",
       "soru": "1973 yapımı, William Friedkin'in yönettiği ve korku sinemasının tüm zamanlardaki en etkili yapımlarından biri kabul edilen 'The Exorcist' filminin Türkçe adı nedir?",
       "dogru_cevap": "Şeytan",
-      "secenekler": ["Şeytan", "Şindler'in Listesi", "Şafak Vakti", "Şövalye"]
+      "secenekler": [
+        "Şeytan",
+        "Şahsiyet",
+        "Şaşıfelek Çıkmazı",
+        "Şindler’in Listesi"
+      ]
     },
     {
       "harf": "T",
       "soru": "1976 yapımı, Martin Scorsese'nin yönettiği ve Robert De Niro'nun 'You talkin' to me?' repliğiyle ölümsüzleşen film hangisidir?",
       "dogru_cevap": "Taxi Driver",
-      "secenekler": ["Taxi Driver", "Terminatör", "Titanik", "Thelma & Louise"]
+      "secenekler": [
+        "Taxi Driver",
+        "Terminatör",
+        "Tosun Paşa",
+        "Tatlı Hayat"
+      ]
     },
     {
       "harf": "U",
       "soru": "1992 yapımı, Clint Eastwood'un hem yönetip hem başrolünü oynadığı ve En İyi Film Oscar'ını kazanan klasik western filminin orijinal adı nedir?",
       "dogru_cevap": "Unforgiven",
-      "secenekler": ["Unforgiven", "Usual Suspects", "Untouchables", "Underground"]
+      "secenekler": [
+        "Unforgiven",
+        "Umut",
+        "Ulan İstanbul",
+        "Uçurtmayı Vurmasınlar"
+      ]
     },
     {
       "harf": "Ü",
-      "soru": "1994 yapımı 'Three Colors' (Üç Renk) serisi hangi ünlü Polonyalı yönetmenin imzasını taşır?",
-      "dogru_cevap": "Üç Renk: Mavi, Beyaz, Kırmızı",
-      "secenekler": ["Üç Renk: Mavi, Beyaz, Kırmızı", "Üç Arkadaş", "Üçlü Düello", "Ütopya"]
+      "soru": "Krzysztof Kieślowski’nin Üç Renk üçlemesini 1994’te tamamlayan filmin adı nedir?",
+      "dogru_cevap": "Üç Renk: Kırmızı",
+      "secenekler": [
+        "Üç Renk: Kırmızı",
+        "Üç Renk: Mavi",
+        "Üç Renk: Beyaz",
+        "Üç Arkadaş"
+      ]
     },
     {
       "harf": "V",
       "soru": "1986 yapımı, David Lynch'in yönettiği ve Isabella Rossellini ile Dennis Hopper'ın rol aldığı sürreal gerilim filmi 'Mavi Kadife'nin yönetmenlik tarzını niteleyen kavram yerine, 1953 yapımı klasik 'Roma Tatili'nden çok önce çekilen Hitchcock filmi?",
       "dogru_cevap": "Vertigo",
-      "secenekler": ["Vertigo", "Vanishing Point", "Videodrome", "Victor Victoria"]
+      "secenekler": [
+        "Vertigo",
+        "Videodrome",
+        "Vesikalı Yarim",
+        "Vurun Kahpeye"
+      ]
     },
     {
       "harf": "Y",
       "soru": "1988 yapımı, Dustin Hoffman ve Tom Cruise'un başrollerini paylaştığı ve En İyi Film Oscar'ını kazanan klasik dram filminin Türkçe adı nedir?",
       "dogru_cevap": "Yağmur Adam",
-      "secenekler": ["Yağmur Adam", "Yaralı Yüz", "Yeşil Yol", "Yedinci Mühür"]
+      "secenekler": [
+        "Yaralı Yüz",
+        "Yeşil Yol",
+        "Yedinci Mühür",
+        "Yağmur Adam"
+      ]
     },
     {
       "harf": "Z",
       "soru": "1969 yapımı, Costa-Gavras'ın yönettiği ve Yunanistan'daki askeri cuntayı eleştiren En İyi Yabancı Film Oscarlı politik gerilim başyapıtı hangisidir?",
       "dogru_cevap": "Z",
-      "secenekler": ["Z", "Zorro", "Zelig", "Zabriskie Point"]
+      "secenekler": [
+        "Zelig",
+        "Zabriskie Point",
+        "Z",
+        "Zorro"
+      ]
     }
   ],
   "zor": [
@@ -356,175 +646,320 @@
       "harf": "A",
       "soru": "1979 yapımı, Francis Ford Coppola'nın yönettiği ve Joseph Conrad'ın 'Karanlığın Yüreği' romanından uyarlanan Vietnam Savaşı başyapıtı hangisidir?",
       "dogru_cevap": "Apocalypse Now",
-      "secenekler": ["Apocalypse Now", "All That Jazz", "Amadeus", "Annie Hall"]
+      "secenekler": [
+        "Annie Hall",
+        "Apocalypse Now",
+        "All That Jazz",
+        "Amadeus"
+      ]
     },
     {
       "harf": "B",
       "soru": "1986 yapımı, David Lynch'in yönettiği ve kulak bulma sahnesiyle başlayan sürreal neo-noir başyapıtı hangisidir?",
       "dogru_cevap": "Blue Velvet",
-      "secenekler": ["Blue Velvet", "Brazil", "Blade Runner", "Badlands"]
+      "secenekler": [
+        "Blue Velvet",
+        "Brazil",
+        "Blade Runner",
+        "Badlands"
+      ]
     },
     {
       "harf": "C",
       "soru": "1941 yapımı, Orson Welles'in hem yönetip hem oynadığı ve 'Rosebud' gizemi etrafında şekillenen sinema tarihinin en etkili filmi hangisidir?",
       "dogru_cevap": "Citizen Kane",
-      "secenekler": ["Citizen Kane", "Chinatown", "Casablanca", "Cinema Paradiso"]
+      "secenekler": [
+        "Citizen Kane",
+        "Casablanca",
+        "Cennet Mahallesi",
+        "Civil War"
+      ]
     },
     {
       "harf": "Ç",
       "soru": "1974 yapımı, Roman Polanski'nin yönettiği ve Jack Nicholson'ın özel dedektif J.J. Gittes'i canlandırdığı 'Chinatown' filminin Türkçe adı nedir?",
       "dogru_cevap": "Çin Mahallesi",
-      "secenekler": ["Çin Mahallesi", "Çılgın Cuma", "Çığlık", "Çöl Aslanı"]
+      "secenekler": [
+        "Çığlık",
+        "Çöl Aslanı",
+        "Çin Mahallesi",
+        "Çılgın Cuma"
+      ]
     },
     {
       "harf": "D",
       "soru": "1964 yapımı, Stanley Kubrick'in yönettiği ve Soğuk Savaş paranoyasını kara mizahla eleştiren filmin orijinal adı nedir?",
       "dogru_cevap": "Dr. Strangelove",
-      "secenekler": ["Dr. Strangelove", "Dog Day Afternoon", "Double Indemnity", "Das Boot"]
+      "secenekler": [
+        "Das Boot",
+        "Dr. Strangelove",
+        "Dog Day Afternoon",
+        "Double Indemnity"
+      ]
     },
     {
       "harf": "E",
       "soru": "1977 yapımı, David Lynch'in siyah-beyaz çektiği ve sürreal korku sinemasının kült başyapıtlarından biri olan ilk uzun metraj filmi hangisidir?",
       "dogru_cevap": "Eraserhead",
-      "secenekler": ["Eraserhead", "Easy Rider", "Excalibur", "Empire of the Sun"]
+      "secenekler": [
+        "Eraserhead",
+        "Easy Rider",
+        "Excalibur",
+        "Empire of the Sun"
+      ]
     },
     {
       "harf": "F",
       "soru": "1987 yapımı, Stanley Kubrick'in yönettiği ve Vietnam Savaşı'nı acemi birliği eğitimi ve cephe üzerinden iki bölümde anlatan başyapıt hangisidir?",
       "dogru_cevap": "Full Metal Jacket",
-      "secenekler": ["Full Metal Jacket", "Fargo", "French Connection", "Falling Down"]
+      "secenekler": [
+        "Fargo",
+        "French Connection",
+        "Falling Down",
+        "Full Metal Jacket"
+      ]
     },
     {
       "harf": "G",
       "soru": "1974 yapımı, Francis Ford Coppola'nın yönettiği ve Baba üçlemesinin hem geçmişi hem bugünü anlatan Oscarlı devam filmi hangisidir?",
       "dogru_cevap": "Godfather Part II",
-      "secenekler": ["Godfather Part II", "Goodfellas", "Glengarry Glen Ross", "Gandhi"]
+      "secenekler": [
+        "Glengarry Glen Ross",
+        "Gandhi",
+        "Godfather Part II",
+        "Goodfellas"
+      ]
     },
     {
       "harf": "Ğ",
-      "soru": "Türkçede 'Ğ' harfiyle başlayan bir film olmadığı için bu harf özelinde, 1957 yapımı Ingmar Bergman klasiği 'Yedinci Mühür'de şövalye Antonius Block'un Ölüm ile oynadığı masa oyunu nedir?",
-      "dogru_cevap": "Satranç (Ağır Hamleler)",
-      "secenekler": ["Satranç", "Savaş Oyunu", "Sıralama", "Strateji"]
+      "soru": "İçinde “Ğ” geçen cevap. Dustin Hoffman ve Tom Cruise’un başrollerini paylaştığı Rain Man filminin Türkçe adı nedir?",
+      "dogru_cevap": "Yağmur Adam",
+      "secenekler": [
+        "Yağmur Adam",
+        "Dağ",
+        "Ağır Roman",
+        "Dağ II"
+      ]
     },
     {
       "harf": "H",
       "soru": "1990 yapımı, John McTiernan'ın yönettiği ve Sean Connery'nin Sovyet denizaltı kaptanı Marko Ramius'u canlandırdığı gerilim filmi hangisidir?",
       "dogru_cevap": "Hunt for Red October",
-      "secenekler": ["Hunt for Red October", "Heat", "Husbands and Wives", "High Noon"]
+      "secenekler": [
+        "Hunt for Red October",
+        "Heat",
+        "Husbands and Wives",
+        "High Noon"
+      ]
     },
     {
       "harf": "I",
       "soru": "1956 yapımı, Don Siegel'in yönettiği ve uzaylıların uyuyan insanların bedenlerini kopyaladığı klasik bilim kurgu-korku filmi hangisidir?",
       "dogru_cevap": "Invasion of the Body Snatchers",
-      "secenekler": ["Invasion of the Body Snatchers", "Indiana Jones", "It's a Wonderful Life", "In the Heat of the Night"]
+      "secenekler": [
+        "Indiana Jones",
+        "It's a Wonderful Life",
+        "In the Heat of the Night",
+        "Invasion of the Body Snatchers"
+      ]
     },
     {
       "harf": "İ",
-      "soru": "1971 yapımı, William Friedkin'in yönettiği ve Gene Hackman'ın New York'un ünlü dedektifi Popeye Doyle'u canlandırdığı 'The French Connection'ın Türkçe adı nedir?",
-      "dogru_cevap": "Kanunun Kuvveti (İki Polisin Savaşı)",
-      "secenekler": ["İki Polisin Savaşı", "İyi, Kötü ve Çirkin", "İçerideki Adam", "İhtiyarlara Yer Yok"]
+      "soru": "Sergio Leone’nin Clint Eastwood ile çektiği The Good, the Bad and the Ugly filminin Türkçe adı nedir?",
+      "dogru_cevap": "İyi, Kötü ve Çirkin",
+      "secenekler": [
+        "İyi, Kötü ve Çirkin",
+        "İbo ile Güllüşah",
+        "İkinci Bahar",
+        "İstanbullu Gelin"
+      ]
     },
     {
       "harf": "J",
       "soru": "1991 yapımı, Oliver Stone'un yönettiği ve John F. Kennedy suikastını konu alan politik gerilim filmi hangisidir?",
       "dogru_cevap": "JFK",
-      "secenekler": ["JFK", "Jaws", "Jurassic Park", "Jacob's Ladder"]
+      "secenekler": [
+        "JFK",
+        "Jaws",
+        "Jurassic Park",
+        "Jumanji"
+      ]
     },
     {
       "harf": "K",
       "soru": "1979 yapımı, Dustin Hoffman ve Meryl Streep'in başrollerini paylaştığı ve boşanma sonrası velayet mücadelesini anlatan 5 Oscarlı klasik film hangisidir?",
       "dogru_cevap": "Kramer vs. Kramer",
-      "secenekler": ["Kramer vs. Kramer", "Kuzuların Sessizliği", "Karate Kid", "King Kong"]
+      "secenekler": [
+        "Kramer vs. Kramer",
+        "Kuzuların Sessizliği",
+        "Karate Kid",
+        "Kibar Feyzo"
+      ]
     },
     {
       "harf": "L",
       "soru": "1997 yapımı, Curtis Hanson'ın yönettiği ve Kevin Spacey, Russell Crowe ile Guy Pearce'ın rol aldığı 1950'ler Los Angeles noir klasiği hangisidir?",
       "dogru_cevap": "L.A. Confidential",
-      "secenekler": ["L.A. Confidential", "Léon", "Lawrence of Arabia", "Leaving Las Vegas"]
+      "secenekler": [
+        "Léon",
+        "Lawrence of Arabia",
+        "Leaving Las Vegas",
+        "L.A. Confidential"
+      ]
     },
     {
       "harf": "M",
       "soru": "1990 yapımı, Coen Kardeşlerin yönettiği ve 1929 Büyük Buhran döneminde geçen stilize gangster filmi hangisidir?",
       "dogru_cevap": "Miller's Crossing",
-      "secenekler": ["Miller's Crossing", "Misery", "Matrix", "Malcolm X"]
+      "secenekler": [
+        "Matrix",
+        "Malcolm X",
+        "Miller's Crossing",
+        "Misery"
+      ]
     },
     {
       "harf": "N",
       "soru": "1976 yapımı, Sidney Lumet'in yönettiği ve 'Delireceğim ve buna artık katlanmayacağım!' tiradıyla medya eleştirisinin zirvesi sayılan film hangisidir?",
       "dogru_cevap": "Network",
-      "secenekler": ["Network", "Nashville", "Natural Born Killers", "North by Northwest"]
+      "secenekler": [
+        "Network",
+        "Natural Born Killers",
+        "Neşeli Günler",
+        "Nomadland"
+      ]
     },
     {
       "harf": "O",
       "soru": "1984 yapımı, Sergio Leone'nin yönettiği ve Robert De Niro'nun başrolünde yer aldığı 4 saatlik efsanevi gangster filmi hangisidir?",
       "dogru_cevap": "Once Upon a Time in America",
-      "secenekler": ["Once Upon a Time in America", "One Flew Over the Cuckoo's Nest", "Out of Africa", "Ordinary People"]
+      "secenekler": [
+        "Once Upon a Time in America",
+        "Orta Direk Şaban",
+        "Oppenheimer",
+        "Ozark"
+      ]
     },
     {
       "harf": "Ö",
-      "soru": "1957 yapımı, Sidney Lumet'in yönettiği ve tek bir odada 12 jürinin bir cinayet davasını tartıştığı '12 Angry Men' filminin Türkçe adı nedir?",
-      "dogru_cevap": "12 Öfkeli Adam",
-      "secenekler": ["Öfkeli Adam", "Ölü Ozanlar Derneği", "Özel Bir Kadın", "Ölümcül Cazibe"]
+      "soru": "Robin Williams’ın John Keating adlı öğretmeni canlandırdığı 1989 yapımı film hangisidir?",
+      "dogru_cevap": "Ölü Ozanlar Derneği",
+      "secenekler": [
+        "Ölü Ozanlar Derneği",
+        "Özel Bir Kadın",
+        "Ömer",
+        "Öyle Bir Geçer Zaman ki"
+      ]
     },
     {
       "harf": "P",
       "soru": "1973 yapımı, Steve McQueen ve Dustin Hoffman'ın Fransız Guyanası'ndaki mahkumları canlandırdığı kaçış klasiği hangisidir?",
       "dogru_cevap": "Papillon",
-      "secenekler": ["Papillon", "Psycho", "Platoon", "Paris, Texas"]
+      "secenekler": [
+        "Papillon",
+        "Psycho",
+        "Petrol Kralları",
+        "Payitaht Abdülhamid"
+      ]
     },
     {
       "harf": "R",
       "soru": "1950 yapımı, Akira Kurosawa'nın yönettiği ve aynı cinayetin farklı tanıkların gözünden bambaşka anlatıldığı sinema tarihinin en etkili Japon filmi hangisidir?",
       "dogru_cevap": "Rashomon",
-      "secenekler": ["Rashomon", "Raging Bull", "Rear Window", "Reservoir Dogs"]
+      "secenekler": [
+        "Rashomon",
+        "Raging Bull",
+        "Rear Window",
+        "Ramo"
+      ]
     },
     {
       "harf": "S",
       "soru": "1950 yapımı, Billy Wilder'ın yönettiği ve eski sessiz film yıldızı Norma Desmond'ın trajik hikayesini anlatan klasik film hangisidir?",
       "dogru_cevap": "Sunset Boulevard",
-      "secenekler": ["Sunset Boulevard", "Singin' in the Rain", "Scarface", "Serpico"]
+      "secenekler": [
+        "Sunset Boulevard",
+        "Selvi Boylum Al Yazmalım",
+        "Sen Anlat Karadeniz",
+        "Sadakatsiz"
+      ]
     },
     {
       "harf": "Ş",
-      "soru": "1968 yapımı, Sergio Leone'nin yönettiği 'Bir Zamanlar Batı'da' klasiğinin müziklerini yapan efsanevi besteci Ennio Morricone'nin eserlerinde öne çıkan enstrümantal yapı nedir?",
-      "dogru_cevap": "Şefkatli Armonika",
-      "secenekler": ["Şefkatli Armonika", "Şeytan", "Şindler'in Listesi", "Şafak Vakti"]
+      "soru": "Steven Spielberg’in 1993 yapımı, Oskar Schindler’in yaşamını anlatan filmi hangisidir?",
+      "dogru_cevap": "Şindler’in Listesi",
+      "secenekler": [
+        "Şindler’in Listesi",
+        "Şeytan",
+        "Şebeke",
+        "Şaşkın Milyoner"
+      ]
     },
     {
       "harf": "T",
-      "soru": "1957 yapımı, Stanley Kubrick'in I. Dünya Savaşı'ndaki askeri adaletsizliği eleştirdiği ve Kirk Douglas'ın başrolünde yer aldığı 'Paths of Glory'nin yanı sıra, 1974'te çekilen unutulmaz korku filmi hangisidir?",
-      "dogru_cevap": "Texas Chain Saw Massacre",
-      "secenekler": ["Texas Chain Saw Massacre", "Taxi Driver", "Thelma & Louise", "Terminatör"]
+      "soru": "Martin Scorsese’nin yönettiği, Robert De Niro’nun Travis Bickle adlı taksiciyi canlandırdığı 1976 yapımı film hangisidir?",
+      "dogru_cevap": "Taxi Driver",
+      "secenekler": [
+        "Taxi Driver",
+        "Terminatör",
+        "Titanik",
+        "Tootsie"
+      ]
     },
     {
       "harf": "U",
       "soru": "1987 yapımı, Brian De Palma'nın yönettiği, Kevin Costner, Sean Connery ve Robert De Niro'nun Al Capone'u alt etme mücadelesini anlatan film hangisidir?",
       "dogru_cevap": "Untouchables",
-      "secenekler": ["Untouchables", "Unforgiven", "Usual Suspects", "Underground"]
+      "secenekler": [
+        "Underground",
+        "Untouchables",
+        "Unforgiven",
+        "Usual Suspects"
+      ]
     },
     {
       "harf": "Ü",
-      "soru": "1994 yapımı, Krzysztof Kieślowski'nin yönettiği 'Three Colors: Red' ile tamamlanan efsanevi Fransız-Polonya film serisi hangisidir?",
+      "soru": "Kieślowski’nin Mavi, Beyaz ve Kırmızı filmlerinden oluşan üçlemesinin ortak adı nedir?",
       "dogru_cevap": "Üç Renk",
-      "secenekler": ["Üç Renk", "Üçleme", "Üç Arkadaş", "Ütopya"]
+      "secenekler": [
+        "Üç Renk",
+        "Üç Arkadaş",
+        "Üç Bin Yıllık Bekleyiş",
+        "Üç Renk: Mavi"
+      ]
     },
     {
       "harf": "V",
       "soru": "1983 yapımı, David Cronenberg'in yönettiği ve James Woods'un başrolünü oynadığı kült beden-korku (body horror) bilim kurgu filmi hangisidir?",
       "dogru_cevap": "Videodrome",
-      "secenekler": ["Videodrome", "Vertigo", "Vanishing Point", "Victory"]
+      "secenekler": [
+        "Videodrome",
+        "Vertigo",
+        "Vesikalı Yarim",
+        "Vurun Kahpeye"
+      ]
     },
     {
       "harf": "Y",
       "soru": "1957 yapımı, Ingmar Bergman'ın yönettiği ve bir şövalyenin Ölüm ile satranç oynadığı İsveç sineması başyapıtının Türkçe adı nedir?",
       "dogru_cevap": "Yedinci Mühür",
-      "secenekler": ["Yedinci Mühür", "Yaralı Yüz", "Yağmur Adam", "Yeşil Yol"]
+      "secenekler": [
+        "Yedinci Mühür",
+        "Yol",
+        "Yaprak Dökümü",
+        "Yargı"
+      ]
     },
     {
       "harf": "Z",
       "soru": "1983 yapımı, Woody Allen'ın yönettiği ve her ortama bukalemun gibi uyum sağlayan bir adamı sahte belgesel (mockumentary) tarzında anlattığı klasik film hangisidir?",
       "dogru_cevap": "Zelig",
-      "secenekler": ["Zelig", "Zorro", "Zardoz", "Z"]
+      "secenekler": [
+        "Zelig",
+        "Zorro",
+        "Züğürt Ağa",
+        "Zübük"
+      ]
     }
   ]
 }

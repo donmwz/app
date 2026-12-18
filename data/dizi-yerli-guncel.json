@@ -4,175 +4,320 @@
       "harf": "A",
       "soru": "Selçuklu dönemini ve Büyük Selçuklu Sultanı'nın hayatını anlatan, Barış Arduç'un başrolünde yer aldığı popüler TRT 1 dizisi hangisidir?",
       "dogru_cevap": "Alparslan: Büyük Selçuklu",
-      "secenekler": ["Alparslan: Büyük Selçuklu", "Ateş Kuşları", "Afili Aşk", "Ada Masalı"]
+      "secenekler": [
+        "Ateş Kuşları",
+        "Afili Aşk",
+        "Ada Masalı",
+        "Alparslan: Büyük Selçuklu"
+      ]
     },
     {
       "harf": "B",
-      "soru": "Demet Evgar'ın yıllar sonra tıp fakültesine dönen bir ev hanımını canlandırdığı ve reyting rekorları kıran dizinin adı nedir?",
+      "soru": "Demet Evgar’ın yıllar önce mezun olduğu doktorluğa dönmeye karar veren bir ev kadınını canlandırdığı dizi hangisidir?",
       "dogru_cevap": "Bahar",
-      "secenekler": ["Bahar", "Bir Başkadır", "Baraj", "Bambaşka Biri"]
+      "secenekler": [
+        "Bahar",
+        "Baraj",
+        "Bambaşka Biri",
+        "Bir Başkadır"
+      ]
     },
     {
       "harf": "C",
       "soru": "Yargı dizisinde Pınar Deniz'in canlandırdığı cesur avukat karakterinin adı nedir?",
       "dogru_cevap": "Ceylin",
-      "secenekler": ["Ceylin", "Cemre", "Ceren", "Canan"]
+      "secenekler": [
+        "Canan",
+        "Ceylin",
+        "Cemre",
+        "Ceren"
+      ]
     },
     {
       "harf": "Ç",
       "soru": "Koçovalı ailesinin İstanbul'daki aynı adlı mahalleyi yönetmesini konu alan, Aras Bulut İynemli'nin başrolündeki fenomen dizi hangisidir?",
       "dogru_cevap": "Çukur",
-      "secenekler": ["Çukur", "Çarpışma", "Çocuk", "Çöp Adam"]
+      "secenekler": [
+        "Çukur",
+        "Çarpışma",
+        "Çöpçüler Kralı",
+        "Çiçek Abbas"
+      ]
     },
     {
       "harf": "D",
       "soru": "Engin Altan Düzyatan'ın başrolünü üstlendiği, Kayı Obası'nın liderinin mücadelesini anlatan ve dünyada büyük ses getiren tarihi dizi hangisidir?",
       "dogru_cevap": "Diriliş: Ertuğrul",
-      "secenekler": ["Diriliş: Ertuğrul", "Daha 17", "Deha", "Dilek Taşı"]
+      "secenekler": [
+        "Diriliş: Ertuğrul",
+        "Deha",
+        "Davaro",
+        "Deli Yürek"
+      ]
     },
     {
       "harf": "E",
       "soru": "Diriliş: Ertuğrul dizisinin ana kahramanı ve Osmanlı Beyliği'nin kurucusu Osman Bey'in babası olan tarihi lider kimdir?",
       "dogru_cevap": "Ertuğrul",
-      "secenekler": ["Ertuğrul", "Eşref", "Emir", "Efe"]
+      "secenekler": [
+        "Emir",
+        "Efe",
+        "Ertuğrul",
+        "Eşref"
+      ]
     },
     {
       "harf": "F",
       "soru": "Azra Kohen'in kitap serisinden uyarlanan, Ozan Güven, Serenay Sarıkaya ve Mehmet Günsür'ün oynadığı popüler dijital dizi hangisidir?",
       "dogru_cevap": "Fi",
-      "secenekler": ["Fi", "Fatma", "Fazilet Hanım ve Kızları", "Ferhat ile Şirin"]
+      "secenekler": [
+        "Fi",
+        "Fatma",
+        "Fazilet Hanım ve Kızları",
+        "Forrest Gump"
+      ]
     },
     {
       "harf": "G",
       "soru": "TRT 1'de yayınlanan ve bozkırda üç kuzenin hikayesini anlatan uzun soluklu aile dizisi hangisidir?",
       "dogru_cevap": "Gönül Dağı",
-      "secenekler": ["Gönül Dağı", "Gibi", "Gassal", "Gaddar"]
+      "secenekler": [
+        "Gönül Dağı",
+        "Gibi",
+        "Gelin",
+        "Gırgıriye"
+      ]
     },
     {
       "harf": "Ğ",
-      "soru": "Türkçede 'Ğ' harfiyle başlayan bir dizi olmadığı için bu harf özelinde, 'Çağatay' adıyla İçerde, Hakan: Muhafız ve Eşref Rüya dizilerinde başrol oynayan ünlü oyuncu kimdir?",
+      "soru": "İçinde “Ğ” geçen cevap. Eşref Rüya dizisinde Eşref Tek’i canlandıran oyuncu kimdir?",
       "dogru_cevap": "Çağatay Ulusoy",
-      "secenekler": ["Çağatay Ulusoy", "Çağlar Ertuğrul", "Çağan Efe Ak", "Çağrı Şensoy"]
+      "secenekler": [
+        "Çağlar Ertuğrul",
+        "Çağan Efe Ak",
+        "Çağrı Şensoy",
+        "Çağatay Ulusoy"
+      ]
     },
     {
       "harf": "H",
       "soru": "Muhteşem Yüzyıl dizisinde Meryem Uzerli'nin canlandırdığı ve Kanuni Sultan Süleyman'ın büyük aşkı olan ünlü sultan kimdir?",
       "dogru_cevap": "Hürrem Sultan",
-      "secenekler": ["Hürrem Sultan", "Hatice Sultan", "Halime Sultan", "Hafsa Sultan"]
+      "secenekler": [
+        "Halime Sultan",
+        "Hafsa Sultan",
+        "Hürrem Sultan",
+        "Hatice Sultan"
+      ]
     },
     {
       "harf": "I",
       "soru": "Yargı dizisinde Kaan Urgancıoğlu'nun canlandırdığı dürüst ve başarılı savcı karakterinin adı nedir?",
       "dogru_cevap": "Ilgaz",
-      "secenekler": ["Ilgaz", "Işık", "Irmak", "Ilgın"]
+      "secenekler": [
+        "Ilgın",
+        "Ilgaz",
+        "Işık",
+        "Irmak"
+      ]
     },
     {
       "harf": "İ",
       "soru": "Çağatay Ulusoy ve Aras Bulut İynemli'nin iki kardeşi canlandırdığı, 2016-2017 sezonuna damga vuran polisiye-dram dizisi hangisidir?",
       "dogru_cevap": "İçerde",
-      "secenekler": ["İçerde", "İstanbullu Gelin", "İnci Taneleri", "İkimizin Sırrı"]
+      "secenekler": [
+        "İçerde",
+        "İstanbullu Gelin",
+        "İbo ile Güllüşah",
+        "İkinci Bahar"
+      ]
     },
     {
       "harf": "J",
       "soru": "2016 sonrası aksiyon ve askeri Türk dizilerinde kırsal bölgede görev yapan güvenlik gücünün adı nedir?",
       "dogru_cevap": "Jandarma",
-      "secenekler": ["Jandarma", "Jüri", "Jön", "Jenerik"]
+      "secenekler": [
+        "Jüri",
+        "Jön",
+        "Jenerik",
+        "Jandarma"
+      ]
     },
     {
       "harf": "K",
       "soru": "Burak Özçivit'in Osmanlı Devleti'nin kurucusunu canlandırdığı ve ATV ekranlarında reyting rekorları kıran tarihi dizi hangisidir?",
       "dogru_cevap": "Kuruluş Osman",
-      "secenekler": ["Kuruluş Osman", "Kızılcık Şerbeti", "Kızıl Goncalar", "Kulüp"]
+      "secenekler": [
+        "Kızıl Goncalar",
+        "Kulüp",
+        "Kuruluş Osman",
+        "Kızılcık Şerbeti"
+      ]
     },
     {
       "harf": "L",
       "soru": "2024'te NOW ekranlarında yayınlanmaya başlayan 'Leyla: Hayat... Aşk... Adalet...' dizisinin ana karakterinin adı nedir?",
       "dogru_cevap": "Leyla",
-      "secenekler": ["Leyla", "Lale", "Leman", "Lina"]
+      "secenekler": [
+        "Leyla",
+        "Leyla ile Mecnun",
+        "Lost",
+        "Léon"
+      ]
     },
     {
       "harf": "M",
       "soru": "Halit Ergenç'in Kanuni Sultan Süleyman'ı canlandırdığı, tüm dünyada milyonlarca kişi tarafından izlenen efsanevi dönem dizisi hangisidir?",
       "dogru_cevap": "Muhteşem Yüzyıl",
-      "secenekler": ["Muhteşem Yüzyıl", "Masumlar Apartmanı", "Mucize Doktor", "Mahkum"]
+      "secenekler": [
+        "Muhteşem Yüzyıl",
+        "Mucize Doktor",
+        "Muhsin Bey",
+        "Mavi Ay"
+      ]
     },
     {
       "harf": "N",
       "soru": "Sen Anlat Karadeniz dizisinde İrem Helvacıoğlu'nun canlandırdığı güçlü kadın karakterin adı nedir?",
       "dogru_cevap": "Nefes",
-      "secenekler": ["Nefes", "Nalan", "Nehir", "Nilay"]
+      "secenekler": [
+        "Nefes",
+        "Neşeli Günler",
+        "Nomadland",
+        "Network"
+      ]
     },
     {
       "harf": "O",
       "soru": "Kuruluş Osman dizisinde Burak Özçivit'in canlandırdığı ve Kayı Obası'nın beyliğinden devlete giden yolu açan liderin adı nedir?",
       "dogru_cevap": "Osman",
-      "secenekler": ["Osman", "Orhan", "Oğuz", "Oktay"]
+      "secenekler": [
+        "Oğuz",
+        "Oktay",
+        "Osman",
+        "Orhan"
+      ]
     },
     {
       "harf": "Ö",
       "soru": "Selahattin Paşalı ve Gökçe Bahadır'ın başrollerini paylaştığı, bir müezzin ile kendisinden yaşça büyük bir kadının aşkını anlatan Star TV dizisi hangisidir?",
       "dogru_cevap": "Ömer",
-      "secenekler": ["Ömer", "Öğretmen", "Ölene Kadar", "Öyle Bir Geçer Zaman ki"]
+      "secenekler": [
+        "Ömer",
+        "Öyle Bir Geçer Zaman ki",
+        "Ölü Ozanlar Derneği",
+        "Özel Bir Kadın"
+      ]
     },
     {
       "harf": "P",
       "soru": "Bülent İnal'ın II. Abdülhamid'i canlandırdığı ve TRT 1'de beş sezon yayınlanan popüler dönem dizisi hangisidir?",
       "dogru_cevap": "Payitaht Abdülhamid",
-      "secenekler": ["Payitaht Abdülhamid", "Prens", "Pera Palas'ta Gece Yarısı", "Paramparça"]
+      "secenekler": [
+        "Payitaht Abdülhamid",
+        "Petrol Kralları",
+        "Peaky Blinders",
+        "Prison Break"
+      ]
     },
     {
       "harf": "R",
       "soru": "Murat Yıldırım ve Esra Bilgiç'in başrollerini paylaştığı, Adana'da geçen aksiyon-dram dizisi hangisidir?",
       "dogru_cevap": "Ramo",
-      "secenekler": ["Ramo", "Ruhun Duymaz", "Rüya", "Renga"]
+      "secenekler": [
+        "Ramo",
+        "Rashomon",
+        "Rocky",
+        "Rear Window"
+      ]
     },
     {
       "harf": "S",
       "soru": "İrem Helvacıoğlu ve Ulaş Tuna Astepe'nin başrolünü paylaştığı, Karadeniz'de geçen ve büyük ilgi gören ATV dizisi hangisidir?",
       "dogru_cevap": "Sen Anlat Karadeniz",
-      "secenekler": ["Sen Anlat Karadeniz", "Sadakatsiz", "Sen Çal Kapımı", "Söz"]
+      "secenekler": [
+        "Sen Anlat Karadeniz",
+        "Sadakatsiz",
+        "Selvi Boylum Al Yazmalım",
+        "Seinfeld"
+      ]
     },
     {
       "harf": "Ş",
       "soru": "Haluk Bilginer'e Uluslararası Emmy Ödülü kazandıran ve Agah Beyoğlu'nun hikayesini anlatan dijital dizi hangisidir?",
       "dogru_cevap": "Şahsiyet",
-      "secenekler": ["Şahsiyet", "Şahmaran", "Şakir Paşa Ailesi", "Şahane Hayatım"]
+      "secenekler": [
+        "Şahsiyet",
+        "Şaşıfelek Çıkmazı",
+        "Şindler’in Listesi",
+        "Şeytan"
+      ]
     },
     {
       "harf": "T",
       "soru": "MİT mensuplarının gizli operasyonlarını konu alan ve TRT 1'de uzun yıllardır yayınlanan aksiyon dizisi hangisidir?",
       "dogru_cevap": "Teşkilat",
-      "secenekler": ["Teşkilat", "Taşacak Bu Deniz", "Terzi", "Tuzak"]
+      "secenekler": [
+        "Teşkilat",
+        "Taşacak Bu Deniz",
+        "Terzi",
+        "Tuzak"
+      ]
     },
     {
       "harf": "U",
       "soru": "Ozan Akbaba ve Sinem Ünsal'ın başrollerini paylaştığı, Mardin'de geçen rekortmen Kanal D dizisi hangisidir?",
       "dogru_cevap": "Uzak Şehir",
-      "secenekler": ["Uzak Şehir", "Uyanış: Büyük Selçuklu", "Ufak Tefek Cinayetler", "Umuda Kelepçe Vurulmaz"]
+      "secenekler": [
+        "Uyanış: Büyük Selçuklu",
+        "Ufak Tefek Cinayetler",
+        "Umuda Kelepçe Vurulmaz",
+        "Uzak Şehir"
+      ]
     },
     {
       "harf": "Ü",
       "soru": "İclal Aydın'ın aynı adlı romanından uyarlanan, Ayvalık'ta geçen ve üç kız kardeşin hikayesini anlatan Kanal D dizisi hangisidir?",
       "dogru_cevap": "Üç Kız Kardeş",
-      "secenekler": ["Üç Kız Kardeş", "Üç Kuruş", "Üvey Anne", "Ütopya"]
+      "secenekler": [
+        "Üç Kız Kardeş",
+        "Üç Kuruş",
+        "Üç Arkadaş",
+        "Üvey Baba"
+      ]
     },
     {
       "harf": "V",
       "soru": "Halit Ergenç ve Bergüzar Korel'in başrollerini paylaştığı, İzmir'in işgali sırasında Cevdet ve Azize'nin hikayesini anlatan dönem dizisi hangisidir?",
       "dogru_cevap": "Vatanım Sensin",
-      "secenekler": ["Vatanım Sensin", "Veda Mektubu", "Vuslat", "Vurgun"]
+      "secenekler": [
+        "Vatanım Sensin",
+        "Vesikalı Yarim",
+        "Vurun Kahpeye",
+        "Venom: Son Dans"
+      ]
     },
     {
       "harf": "Y",
       "soru": "Kaan Urgancıoğlu ve Pınar Deniz'in başrollerini paylaştığı, Emmy ödüllü polisiye-dram dizisi hangisidir?",
       "dogru_cevap": "Yargı",
-      "secenekler": ["Yargı", "Yalı Çapkını", "Yasak Elma", "Yeraltı"]
+      "secenekler": [
+        "Yargı",
+        "Yasak Elma",
+        "Yol",
+        "Yaprak Dökümü"
+      ]
     },
     {
       "harf": "Z",
       "soru": "Fikret Kuşkan ve Deniz Uğur'un başrollerinde yer aldığı, 2019-2020 yıllarında Kanal D'de yayınlanan dram dizisi hangisidir?",
       "dogru_cevap": "Zalim İstanbul",
-      "secenekler": ["Zalim İstanbul", "Zümrüdüanka", "Zemheri", "Zaman"]
+      "secenekler": [
+        "Zalim İstanbul",
+        "Zümrüdüanka",
+        "Züğürt Ağa",
+        "Zübük"
+      ]
     }
   ],
   "orta": [
@@ -180,351 +325,641 @@
       "harf": "A",
       "soru": "Beren Saat'in başrolünü üstlendiği, Göbeklitepe etrafında şekillenen gizemli Netflix Türkiye dizisi hangisidir?",
       "dogru_cevap": "Atiye",
-      "secenekler": ["Atiye", "Alef", "Akif", "Arayış"]
+      "secenekler": [
+        "Akif",
+        "Arayış",
+        "Atiye",
+        "Alef"
+      ]
     },
     {
       "harf": "B",
       "soru": "Diriliş: Ertuğrul ve Kuruluş Osman dizilerinde Ertuğrul Gazi'nin sadık alplarından biri olan ve gürzüyle tanınan efsanevi savaşçı kimdir?",
       "dogru_cevap": "Bamsı Beyrek",
-      "secenekler": ["Bamsı Beyrek", "Baycu Noyan", "Bala Hatun", "Bozdoğan"]
+      "secenekler": [
+        "Bozdoğan",
+        "Bamsı Beyrek",
+        "Baycu Noyan",
+        "Bala Hatun"
+      ]
     },
     {
       "harf": "C",
       "soru": "Çukur dizisinde Necip Memili'nin canlandırdığı ve Koçovalı kardeşlerin en büyüklerinden olan sert karakterin adı nedir?",
       "dogru_cevap": "Cumali",
-      "secenekler": ["Cumali", "Celasun", "Cemal", "Cevdet"]
+      "secenekler": [
+        "Cumali",
+        "Celasun",
+        "Cemal",
+        "Cevdet"
+      ]
     },
     {
       "harf": "Ç",
       "soru": "Kıvanç Tatlıtuğ'un Kadir Adalı karakterini canlandırdığı ve dört arabanın çarpışmasıyla başlayan Show TV dizisi hangisidir?",
       "dogru_cevap": "Çarpışma",
-      "secenekler": ["Çarpışma", "Çöp Adam", "Çocuk", "Çukur"]
+      "secenekler": [
+        "Çarpışma",
+        "Çukur",
+        "Çöpçüler Kralı",
+        "Çiçek Abbas"
+      ]
     },
     {
       "harf": "D",
-      "soru": "Gençlerin hayatını ve dostluklarını konu alan, son dönemin popüler gençlik ve dram yapımlarından biri olan 'Daha 17' hangi türde bir yapımdır?",
-      "dogru_cevap": "Dram ve Gençlik",
-      "secenekler": ["Dram ve Gençlik", "Dedektiflik", "Dönem Komedisi", "Doğa Belgeseli"]
+      "soru": "Aras Bulut İynemli’nin Devran’ı canlandırdığı 2024 yapımı dizi hangisidir?",
+      "dogru_cevap": "Deha",
+      "secenekler": [
+        "Deha",
+        "Davaro",
+        "Deli Yürek",
+        "Diriliş: Ertuğrul"
+      ]
     },
     {
       "harf": "E",
       "soru": "Demet Özdemir ve Can Yaman'ın başrollerini paylaştığı, bir reklam ajansında geçen romantik komedi dizisi hangisidir?",
       "dogru_cevap": "Erkenci Kuş",
-      "secenekler": ["Erkenci Kuş", "Eşref Rüya", "Evlilik Hakkında Her Şey", "Emanet"]
+      "secenekler": [
+        "Erkenci Kuş",
+        "Eşkıya",
+        "Ezel",
+        "Ekmek Teknesi"
+      ]
     },
     {
       "harf": "F",
       "soru": "Burcu Biricik'in başrolünde olduğu, temizlikçi bir kadının kayıp eşini ararken suç dünyasına girmesini anlatan Netflix mini dizisi hangisidir?",
       "dogru_cevap": "Fatma",
-      "secenekler": ["Fatma", "Fi", "Fazilet Hanım ve Kızları", "Ferhat ile Şirin"]
+      "secenekler": [
+        "Fatma",
+        "Fi",
+        "Fazilet Hanım ve Kızları",
+        "Forrest Gump"
+      ]
     },
     {
       "harf": "G",
       "soru": "Feyyaz Yiğit ve Kıvanç Kılınç'ın başrollerini paylaştığı, Exxen platformunun absürt komedi fenomeni olan dizi hangisidir?",
       "dogru_cevap": "Gibi",
-      "secenekler": ["Gibi", "Gassal", "Gülümse Kaderine", "Güller ve Günahlar"]
+      "secenekler": [
+        "Gibi",
+        "Gelin",
+        "Gırgıriye",
+        "Gönül Dağı"
+      ]
     },
     {
       "harf": "Ğ",
-      "soru": "Türkçede 'Ğ' harfiyle başlayan bir dizi olmadığı için bu harf özelinde, 'Çağrı' kelimesini içeren ve reyting listelerinde üst sıralara çıkan yapım hangisidir?",
-      "dogru_cevap": "Halef: Köklerin Çağrısı",
-      "secenekler": ["Halef: Köklerin Çağrısı", "Hayatın Çağrısı", "Hüznün Çağrısı", "Haktan Çağrı"]
+      "soru": "İçinde “Ğ” geçen cevap. Eşref Rüya dizisinde Eşref Tek’i canlandıran oyuncu kimdir?",
+      "dogru_cevap": "Çağatay Ulusoy",
+      "secenekler": [
+        "Hayatın Çağrısı",
+        "Hüznün Çağrısı",
+        "Çağatay Ulusoy",
+        "Halef: Köklerin Çağrısı"
+      ]
     },
     {
       "harf": "H",
       "soru": "Diriliş: Ertuğrul dizisinde Esra Bilgiç'in canlandırdığı ve Ertuğrul Gazi'nin eşi olan Selçuklu prensesi kimdir?",
       "dogru_cevap": "Halime Hatun",
-      "secenekler": ["Halime Hatun", "Hayme Ana", "Hafsa Hatun", "Hüma Hatun"]
+      "secenekler": [
+        "Hüma Hatun",
+        "Halime Hatun",
+        "Hayme Ana",
+        "Hafsa Hatun"
+      ]
     },
     {
       "harf": "I",
-      "soru": "Uzak Şehir ve Yargı gibi dizilerde öne çıkan, 'I' harfiyle başlayan popüler karakter adı hangisidir?",
+      "soru": "Yargı dizisinde Kaan Urgancıoğlu’nun canlandırdığı savcının adı nedir?",
       "dogru_cevap": "Ilgaz",
-      "secenekler": ["Ilgaz", "Işık", "Irmak", "Ilgın"]
+      "secenekler": [
+        "Işık",
+        "Irmak",
+        "Ilgın",
+        "Ilgaz"
+      ]
     },
     {
       "harf": "İ",
       "soru": "Özcan Deniz ve Aslı Enver'in başrollerini paylaştığı, Bursa'nın köklü Boran ailesinin hayatını konu alan Star TV dizisi hangisidir?",
       "dogru_cevap": "İstanbullu Gelin",
-      "secenekler": ["İstanbullu Gelin", "İçerde", "İnci Taneleri", "İkimizin Sırrı"]
+      "secenekler": [
+        "İstanbullu Gelin",
+        "İçerde",
+        "İbo ile Güllüşah",
+        "İkinci Bahar"
+      ]
     },
     {
       "harf": "J",
       "soru": "Uluslararası Emmy Ödülleri'nde Şahsiyet ve Yargı gibi Türk dizilerini değerlendirip ödül veren kurulun adı nedir?",
       "dogru_cevap": "Jüri",
-      "secenekler": ["Jüri", "Jandarma", "Jenerik", "Jön"]
+      "secenekler": [
+        "Jenerik",
+        "Jön",
+        "Jüri",
+        "Jandarma"
+      ]
     },
     {
       "harf": "K",
-      "soru": "Muhteşem Yüzyıl dizisinin devamı olarak yayınlanan, I. Ahmed'in hasekisi ve Osmanlı tarihinin en güçlü valide sultanlarından birini anlatan dizi hangisidir?",
-      "dogru_cevap": "Muhteşem Yüzyıl: Kösem",
-      "secenekler": ["Muhteşem Yüzyıl: Kösem", "Kuruluş Osman", "Kızıl Goncalar", "Kızılcık Şerbeti"]
+      "soru": "Muhteşem Yüzyıl: Kösem dizisinde Beren Saat ve Nurgül Yeşilçay’ın farklı dönemlerini canlandırdığı tarihî kişi kimdir?",
+      "dogru_cevap": "Kösem Sultan",
+      "secenekler": [
+        "Kızılcık Şerbeti",
+        "Kösem Sultan",
+        "Kuruluş Osman",
+        "Kızıl Goncalar"
+      ]
     },
     {
       "harf": "L",
       "soru": "Uzak Şehir dizisinin orijinal uyarlaması olan 'Al Hayba' dizisi hangi ülkenin tarihindeki en çok izlenen yapımdır?",
       "dogru_cevap": "Lübnan",
-      "secenekler": ["Lübnan", "Libya", "Litvanya", "Letonya"]
+      "secenekler": [
+        "Lübnan",
+        "Libya",
+        "Litvanya",
+        "Letonya"
+      ]
     },
     {
       "harf": "M",
       "soru": "Taner Ölmez'in savant sendromlu cerrah Ali Vefa'yı canlandırdığı ve büyük beğeni toplayan tıp dizisi hangisidir?",
       "dogru_cevap": "Mucize Doktor",
-      "secenekler": ["Mucize Doktor", "Masumlar Apartmanı", "Mahkum", "Menajerimi Ara"]
+      "secenekler": [
+        "Mucize Doktor",
+        "Muhsin Bey",
+        "Mavi Ay",
+        "Muhteşem Yüzyıl"
+      ]
     },
     {
       "harf": "N",
       "soru": "Camdaki Kız dizisinde Burcu Biricik'in canlandırdığı ve annesi Feride'nin katı kuralları altında büyüyen karakterin adı nedir?",
       "dogru_cevap": "Nalan",
-      "secenekler": ["Nalan", "Nefes", "Nehir", "Nilüfer"]
+      "secenekler": [
+        "Nehir",
+        "Nilüfer",
+        "Nalan",
+        "Nefes"
+      ]
     },
     {
       "harf": "O",
       "soru": "Kuruluş Osman dizisinden sonra Osmanlı'nın ikinci padişahını ve Bursa'nın fethini konu alan tarihi karakter kimdir?",
       "dogru_cevap": "Orhan",
-      "secenekler": ["Orhan", "Osman", "Oğuz", "Oktay"]
+      "secenekler": [
+        "Oktay",
+        "Orhan",
+        "Osman",
+        "Oğuz"
+      ]
     },
     {
       "harf": "Ö",
       "soru": "Kızılcık Şerbeti dizisinde Barış Kılıç'ın canlandırdığı ve Kıvılcım ile büyük bir aşk yaşayan karakterin adı nedir?",
       "dogru_cevap": "Ömer",
-      "secenekler": ["Ömer", "Özgür", "Özkan", "Önder"]
+      "secenekler": [
+        "Ömer",
+        "Öyle Bir Geçer Zaman ki",
+        "Ölü Ozanlar Derneği",
+        "Özel Bir Kadın"
+      ]
     },
     {
       "harf": "P",
       "soru": "Hazal Kaya'nın başrolünde olduğu, tarihi bir otelde geçen ve zaman yolculuğunu konu alan Netflix Türkiye dizisi hangisidir?",
       "dogru_cevap": "Pera Palas'ta Gece Yarısı",
-      "secenekler": ["Pera Palas'ta Gece Yarısı", "Prens", "Payitaht Abdülhamid", "Paramparça"]
+      "secenekler": [
+        "Prens",
+        "Payitaht Abdülhamid",
+        "Paramparça",
+        "Pera Palas'ta Gece Yarısı"
+      ]
     },
     {
       "harf": "R",
       "soru": "Şükrü Özyıldız ve Burcu Özberk'in başrollerini paylaştığı, bir ajan ile bir mücevher hırsızının hikayesini anlatan dizi hangisidir?",
       "dogru_cevap": "Ruhun Duymaz",
-      "secenekler": ["Ruhun Duymaz", "Ramo", "Rüya", "Renga"]
+      "secenekler": [
+        "Rüya",
+        "Renga",
+        "Ruhun Duymaz",
+        "Ramo"
+      ]
     },
     {
       "harf": "S",
       "soru": "Cansu Dere'nin 'Doctor Foster' uyarlamasında aldatılan bir doktoru canlandırdığı fenomen Kanal D dizisi hangisidir?",
       "dogru_cevap": "Sadakatsiz",
-      "secenekler": ["Sadakatsiz", "Sen Çal Kapımı", "Sefirin Kızı", "Sevdiğim Sensin"]
+      "secenekler": [
+        "Sadakatsiz",
+        "Selvi Boylum Al Yazmalım",
+        "Sen Anlat Karadeniz",
+        "Seinfeld"
+      ]
     },
     {
       "harf": "Ş",
       "soru": "Serenay Sarıkaya ve Burak Deniz'in başrollerini paylaştığı, Adana'da geçen ve mitolojik efsaneleri konu alan Netflix dizisi hangisidir?",
       "dogru_cevap": "Şahmaran",
-      "secenekler": ["Şahmaran", "Şahsiyet", "Şahane Hayatım", "Şakir Paşa Ailesi"]
+      "secenekler": [
+        "Şahmaran",
+        "Şahsiyet",
+        "Şahane Hayatım",
+        "Şakir Paşa Ailesi"
+      ]
     },
     {
       "harf": "T",
       "soru": "Çağatay Ulusoy'un Peyami adında ünlü bir terziyi canlandırdığı üç sezonluk Netflix dizisinin adı nedir?",
       "dogru_cevap": "Terzi",
-      "secenekler": ["Terzi", "Teşkilat", "Tuzak", "Taşacak Bu Deniz"]
+      "secenekler": [
+        "Terzi",
+        "Tosun Paşa",
+        "Tatlı Hayat",
+        "Twin Peaks"
+      ]
     },
     {
       "harf": "U",
       "soru": "Buğra Gülsoy ve Ekin Koç'un başrollerini paylaştığı, Sultan Melikşah ve Sencer'in hikayesini anlatan TRT 1 dönem dizisi hangisidir?",
       "dogru_cevap": "Uyanış: Büyük Selçuklu",
-      "secenekler": ["Uyanış: Büyük Selçuklu", "Uzak Şehir", "Ufak Tefek Cinayetler", "Umuda Kelepçe Vurulmaz"]
+      "secenekler": [
+        "Ufak Tefek Cinayetler",
+        "Umuda Kelepçe Vurulmaz",
+        "Uyanış: Büyük Selçuklu",
+        "Uzak Şehir"
+      ]
     },
     {
       "harf": "Ü",
       "soru": "Uraz Kaygılaroğlu ve Ekin Koç'un başrollerini paylaştığı, Çıngıraklı mahallesindeki bir Roman lideri ile polisin mücadelesini anlatan dizi hangisidir?",
       "dogru_cevap": "Üç Kuruş",
-      "secenekler": ["Üç Kuruş", "Üç Kız Kardeş", "Üvey Anne", "Ütopya"]
+      "secenekler": [
+        "Üç Kuruş",
+        "Üç Kız Kardeş",
+        "Üç Arkadaş",
+        "Üvey Baba"
+      ]
     },
     {
       "harf": "V",
       "soru": "Çukur dizisinde Erkan Kolçak Köstendil'in canlandırdığı ve izleyicinin çok sevdiği ikonik karakterin adı nedir?",
       "dogru_cevap": "Vartolu",
-      "secenekler": ["Vartolu", "Veysel", "Volkan", "Vedat"]
+      "secenekler": [
+        "Vartolu",
+        "Veysel",
+        "Volkan",
+        "Vedat"
+      ]
     },
     {
       "harf": "Y",
       "soru": "2018-2023 arasında 6 sezon süren, Şevval Sam ve Eda Ece'nin entrika dolu hikayesini anlatan popüler dizi hangisidir?",
       "dogru_cevap": "Yasak Elma",
-      "secenekler": ["Yasak Elma", "Yalı Çapkını", "Yargı", "Yeraltı"]
+      "secenekler": [
+        "Yasak Elma",
+        "Yargı",
+        "Yol",
+        "Yaprak Dökümü"
+      ]
     },
     {
       "harf": "Z",
       "soru": "Bir Zamanlar Çukurova dizisinde Hilal Altınbilek'in canlandırdığı başrol kadın karakterin adı nedir?",
       "dogru_cevap": "Züleyha",
-      "secenekler": ["Züleyha", "Zeynep", "Zümrüt", "Zeliha"]
+      "secenekler": [
+        "Zümrüt",
+        "Zeliha",
+        "Züleyha",
+        "Zeynep"
+      ]
     }
   ],
   "zor": [
     {
       "harf": "A",
-      "soru": "Kenan İmirzalıoğlu'nun uzun bir aradan sonra ekranlara döndüğü, 2026 sezonunda ATV'de dikkat çeken iddialı dizinin adı nedir?",
-      "dogru_cevap": "A.B. İ.",
-      "secenekler": ["A.B. İ.", "Akif", "Alef", "Atiye"]
+      "soru": "Başrolünde Barış Arduç’un yer aldığı, Sultan Alparslan’ı konu alan TRT dizisi hangisidir?",
+      "dogru_cevap": "Alparslan: Büyük Selçuklu",
+      "secenekler": [
+        "Alparslan: Büyük Selçuklu",
+        "Atiye",
+        "Akif",
+        "Alef"
+      ]
     },
     {
       "harf": "B",
       "soru": "Alper Çağlar'ın yaratıcısı olduğu ve Polis Özel Harekat'ın operasyonlarını anlatan 2018 yapımı mini dizi hangisidir?",
       "dogru_cevap": "Börü",
-      "secenekler": ["Börü", "Bozkır", "Babil", "Bir Başkadır"]
+      "secenekler": [
+        "Börü",
+        "Bozkır",
+        "Babil",
+        "Bir Başkadır"
+      ]
     },
     {
       "harf": "C",
-      "soru": "Muhteşem Yüzyıl dizisinde Pargalı İbrahim Paşa'dan sonra gelen önemli tarihi karakterlerden biri olan ve Ozan Güven'in canlandırdığı sadrazam kimdir?",
-      "dogru_cevap": "Cihan (Düzeltme: C harfli en bilinen yardımcı tarihi karakter)",
-      "secenekler": ["Cihangir", "Cem", "Cafer", "Celal"]
+      "soru": "Yargı dizisinde Pınar Deniz’in canlandırdığı avukatın adı nedir?",
+      "dogru_cevap": "Ceylin",
+      "secenekler": [
+        "Cihangir",
+        "Cem",
+        "Cafer",
+        "Ceylin"
+      ]
     },
     {
       "harf": "Ç",
       "soru": "Gülseren Budayıcıoğlu'nun aynı adlı romanından uyarlanan, Engin Altan Düzyatan ve Elçin Sangu'nun oynadığı Star TV dizisi hangisidir?",
       "dogru_cevap": "Çöp Adam",
-      "secenekler": ["Çöp Adam", "Çarpışma", "Çocuk", "Çukur"]
+      "secenekler": [
+        "Çocuk",
+        "Çukur",
+        "Çöp Adam",
+        "Çarpışma"
+      ]
     },
     {
       "harf": "D",
       "soru": "Gençlik ve dram temasını işleyen 'Daha 17' ile birlikte, Aras Bulut İynemli'nin matematik dehası Devran'ı canlandırdığı Show TV dizisi hangisidir?",
       "dogru_cevap": "Deha",
-      "secenekler": ["Deha", "Daha 17", "Dip", "Dilek Taşı"]
+      "secenekler": [
+        "Deha",
+        "Davaro",
+        "Deli Yürek",
+        "Diriliş: Ertuğrul"
+      ]
     },
     {
       "harf": "E",
       "soru": "Çağatay Ulusoy ve Demet Özdemir'i buluşturan ve Kanal D'de reytinglerin zirvesine yerleşen dizi hangisidir?",
       "dogru_cevap": "Eşref Rüya",
-      "secenekler": ["Eşref Rüya", "Erkenci Kuş", "Emanet", "Evlilik Hakkında Her Şey"]
+      "secenekler": [
+        "Eşref Rüya",
+        "Erkenci Kuş",
+        "Emanet",
+        "Evlilik Hakkında Her Şey"
+      ]
     },
     {
       "harf": "F",
       "soru": "Gibi dizisinde Yılmaz karakterini canlandıran ve dizinin senaristliğini üstlenen komedyen kimdir?",
       "dogru_cevap": "Feyyaz Yiğit",
-      "secenekler": ["Feyyaz Yiğit", "Fırat Tanış", "Furkan Andıç", "Fikret Kuşkan"]
+      "secenekler": [
+        "Fırat Tanış",
+        "Furkan Andıç",
+        "Fikret Kuşkan",
+        "Feyyaz Yiğit"
+      ]
     },
     {
       "harf": "G",
       "soru": "Ahmet Kural'ın Baki karakterini oynadığı ve TRT'nin dijital platformu Tabii'de fenomene dönüşen dizi hangisidir?",
       "dogru_cevap": "Gassal",
-      "secenekler": ["Gassal", "Gibi", "Gaddar", "Gönül Dağı"]
+      "secenekler": [
+        "Gaddar",
+        "Gönül Dağı",
+        "Gassal",
+        "Gibi"
+      ]
     },
     {
       "harf": "Ğ",
-      "soru": "Türkçede 'Ğ' harfiyle başlayan bir dizi olmadığı için bu harf özelinde, 'Ertuğrul' ve 'Oğuz' isimleri gibi içinde 'Ğ' geçen ve Diriliş: Ertuğrul'un ana kahramanı olan tarihi şahsiyet kimdir?",
-      "dogru_cevap": "Ertuğrul Gazi",
-      "secenekler": ["Ertuğrul Gazi", "Emir Sadettin", "Ebu Mansur", "Elçi Bey"]
+      "soru": "İçinde “Ğ” geçen cevap. Eşref Rüya dizisinde Eşref Tek’i canlandıran oyuncu kimdir?",
+      "dogru_cevap": "Çağatay Ulusoy",
+      "secenekler": [
+        "Ertuğrul",
+        "Çağatay Ulusoy",
+        "Ertuğrul Gazi",
+        "Diriliş: Ertuğrul"
+      ]
     },
     {
       "harf": "H",
       "soru": "Netflix'in 2018 yılında yayınladığı ilk Türk orijinal dizisi olan ve Çağatay Ulusoy'un başrolünü üstlendiği fantastik yapım hangisidir?",
       "dogru_cevap": "Hakan: Muhafız",
-      "secenekler": ["Hakan: Muhafız", "Halka", "Hekimoğlu", "Hudutsuz Sevda"]
+      "secenekler": [
+        "Hakan: Muhafız",
+        "Halka",
+        "Hekimoğlu",
+        "Hudutsuz Sevda"
+      ]
     },
     {
       "harf": "I",
-      "soru": "Muhteşem Yüzyıl'da Kanuni Sultan Süleyman'ın en güvendiği sadrazam ve en yakın dostu Pargalı İbrahim'in canlandırıldığı dizideki karakterlerden 'I' ile başlayan karakter?",
+      "soru": "Yargı dizisinde Ceylin’in eşi olan savcının adı nedir?",
       "dogru_cevap": "Ilgaz",
-      "secenekler": ["Ilgaz", "Işık", "Irmak", "Ilgın"]
+      "secenekler": [
+        "Ilgaz",
+        "Işık",
+        "Irmak",
+        "Ilgın"
+      ]
     },
     {
       "harf": "İ",
       "soru": "Gibi dizisinde Kıvanç Kılınç'ın canlandırdığı ve her konuda kesin bir fikri olan karakterin adı nedir?",
       "dogru_cevap": "İlkkan",
-      "secenekler": ["İlkkan", "İsmail", "İhsan", "İbrahim"]
+      "secenekler": [
+        "İhsan",
+        "İbrahim",
+        "İlkkan",
+        "İsmail"
+      ]
     },
     {
       "harf": "J",
       "soru": "Dizi ve sinema dünyasında jenerik öncesinde ya da festival değerlendirmelerinde karar verici konumda olan kurulun adı nedir?",
       "dogru_cevap": "Jüri",
-      "secenekler": ["Jüri", "Jandarma", "Jenerik", "Jön"]
+      "secenekler": [
+        "Jön",
+        "Jüri",
+        "Jandarma",
+        "Jenerik"
+      ]
     },
     {
       "harf": "K",
-      "soru": "Muhteşem Yüzyıl: Kösem dizisinin ilk sezonunda genç Anastasya'yı canlandıran ve sonrasında yerine Beren Saat'in geçtiği değil; 1950'ler İstanbul'unda bir gece kulübünü anlatan Netflix dizisi hangisidir?",
+      "soru": "1950’lerin İstanbul’unda Matilda ve kızı Raşel’in öyküsünü anlatan Netflix dizisi hangisidir?",
       "dogru_cevap": "Kulüp",
-      "secenekler": ["Kulüp", "Kösem", "Kuş Uçuşu", "Kızıl Goncalar"]
+      "secenekler": [
+        "Kuş Uçuşu",
+        "Kızıl Goncalar",
+        "Kulüp",
+        "Kösem"
+      ]
     },
     {
       "harf": "L",
       "soru": "2021 yılında Exxen platformunda yeniden çekilerek izleyiciyle buluşan efsanevi absürt komedi dizisi hangisidir?",
       "dogru_cevap": "Leyla ile Mecnun",
-      "secenekler": ["Leyla ile Mecnun", "Leyla", "Leke", "Lise Devriyesi"]
+      "secenekler": [
+        "Leyla ile Mecnun",
+        "Leyla",
+        "Lost",
+        "Léon"
+      ]
     },
     {
       "harf": "M",
       "soru": "Serkan Çayoğlu'nun Fatih Sultan Mehmed'i canlandırdığı ve İstanbul'un fethini konu alan görkemli TRT 1 dizisi hangisidir?",
       "dogru_cevap": "Mehmed: Fetihler Sultanı",
-      "secenekler": ["Mehmed: Fetihler Sultanı", "Muhteşem Yüzyıl", "Masum", "Mahkum"]
+      "secenekler": [
+        "Masum",
+        "Mahkum",
+        "Mehmed: Fetihler Sultanı",
+        "Muhteşem Yüzyıl"
+      ]
     },
     {
       "harf": "N",
       "soru": "Kızılcık Şerbeti dizisinde Feyza Civelek'in canlandırdığı ve dobra tavırlarıyla sosyal medyada viral olan karakterin adı nedir?",
       "dogru_cevap": "Nilay",
-      "secenekler": ["Nilay", "Nursema", "Nalan", "Nefes"]
+      "secenekler": [
+        "Nefes",
+        "Nilay",
+        "Nursema",
+        "Nalan"
+      ]
     },
     {
       "harf": "O",
       "soru": "Bir Başkadır dizisinin hem senaristi hem de yönetmeni olan ünlü yazarın soyadı nedir?",
       "dogru_cevap": "Oya",
-      "secenekler": ["Oya", "Oran", "Özkan", "Okur"]
+      "secenekler": [
+        "Oya",
+        "Oran",
+        "Okur",
+        "Osman"
+      ]
     },
     {
       "harf": "Ö",
       "soru": "Bir Başkadır dizisinde Meryem karakterine hayat veren ve performansıyla büyük övgü toplayan ödüllü oyuncu kimdir?",
       "dogru_cevap": "Öykü Karayel",
-      "secenekler": ["Öykü Karayel", "Özge Özpirinçci", "Özgü Namal", "Özge Gürel"]
+      "secenekler": [
+        "Özge Özpirinçci",
+        "Özgü Namal",
+        "Özge Gürel",
+        "Öykü Karayel"
+      ]
     },
     {
       "harf": "P",
       "soru": "Giray Altınok'un yazıp oynadığı ve hayali Bongomia krallığında geçen popüler tarihi komedi dizisi hangisidir?",
       "dogru_cevap": "Prens",
-      "secenekler": ["Prens", "Payitaht Abdülhamid", "Pera Palas'ta Gece Yarısı", "Poyraz Karayel"]
+      "secenekler": [
+        "Pera Palas'ta Gece Yarısı",
+        "Poyraz Karayel",
+        "Prens",
+        "Payitaht Abdülhamid"
+      ]
     },
     {
       "harf": "R",
       "soru": "Adana'nın bir mahallesinde geçen, Murat Yıldırım ve Esra Bilgiç'in başrollerini paylaştığı Show TV dizisi hangisidir?",
       "dogru_cevap": "Ramo",
-      "secenekler": ["Ramo", "Ruhun Duymaz", "Rüya", "Renga"]
+      "secenekler": [
+        "Ramo",
+        "Rashomon",
+        "Rocky",
+        "Rear Window"
+      ]
     },
     {
       "harf": "S",
       "soru": "2026 yılında Star TV'de başlayan ve deprem sonrası yapılan bir evlilikle şekillenen hikayesiyle dikkat çeken dizi hangisidir?",
       "dogru_cevap": "Sevdiğim Sensin",
-      "secenekler": ["Sevdiğim Sensin", "Sadakatsiz", "Sefirin Kızı", "Sandık Kokusu"]
+      "secenekler": [
+        "Sevdiğim Sensin",
+        "Sadakatsiz",
+        "Sefirin Kızı",
+        "Sandık Kokusu"
+      ]
     },
     {
       "harf": "Ş",
       "soru": "Ünlü ressamlar yetiştiren köklü bir Osmanlı ailesinin hikayesini konu alan NOW TV dönem dizisi hangisidir?",
       "dogru_cevap": "Şakir Paşa Ailesi",
-      "secenekler": ["Şakir Paşa Ailesi", "Şahmaran", "Şahsiyet", "Şahane Hayatım"]
+      "secenekler": [
+        "Şahmaran",
+        "Şahsiyet",
+        "Şahane Hayatım",
+        "Şakir Paşa Ailesi"
+      ]
     },
     {
       "harf": "T",
       "soru": "Ulaş Tuna Astepe ve Deniz Baysal'ın başrollerini paylaştığı, Trabzon'da çekilen ve TRT 1'de zirveye oturan dizi hangisidir?",
       "dogru_cevap": "Taşacak Bu Deniz",
-      "secenekler": ["Taşacak Bu Deniz", "Teşkilat", "Terzi", "Tuzak"]
+      "secenekler": [
+        "Terzi",
+        "Tuzak",
+        "Taşacak Bu Deniz",
+        "Teşkilat"
+      ]
     },
     {
       "harf": "U",
       "soru": "Taşacak Bu Deniz ve Sen Anlat Karadeniz gibi fenomen dizilerde başrol oynayan ünlü erkek oyuncu kimdir?",
       "dogru_cevap": "Ulaş Tuna Astepe",
-      "secenekler": ["Ulaş Tuna Astepe", "Uraz Kaygılaroğlu", "Uğur Yücel", "Umut Kurt"]
+      "secenekler": [
+        "Umut Kurt",
+        "Ulaş Tuna Astepe",
+        "Uraz Kaygılaroğlu",
+        "Uğur Yücel"
+      ]
     },
     {
       "harf": "Ü",
-      "soru": "2023 yılında ATV'de yayınlanan ve aile dramını konu alan, başrolünü 'Ü' harfiyle paylaşan dizi hangisidir?",
+      "soru": "2023’te ATV’de başlayan, Serap’ın çocuklu bir aileye katılmasını konu alan dizi hangisidir?",
       "dogru_cevap": "Üvey Anne",
-      "secenekler": ["Üvey Anne", "Üç Kuruş", "Üç Kız Kardeş", "Ütopya"]
+      "secenekler": [
+        "Ütopya",
+        "Üvey Anne",
+        "Üç Kuruş",
+        "Üç Kız Kardeş"
+      ]
     },
     {
       "harf": "V",
       "soru": "Nurgül Yeşilçay, Selim Bayraktar ve Rabia Soytürk'ün başrollerini paylaştığı Kanal D dram dizisi hangisidir?",
       "dogru_cevap": "Veda Mektubu",
-      "secenekler": ["Veda Mektubu", "Vatanım Sensin", "Vuslat", "Vurgun"]
+      "secenekler": [
+        "Vatanım Sensin",
+        "Vuslat",
+        "Vurgun",
+        "Veda Mektubu"
+      ]
     },
     {
       "harf": "Y",
       "soru": "2026 yılında NOW ekranlarında yayınlanan ve yıllık reyting ortalamasında ilk sıralara yerleşen iddialı dizinin adı nedir?",
       "dogru_cevap": "Yeraltı",
-      "secenekler": ["Yeraltı", "Yargı", "Yalı Çapkını", "Yasak Elma"]
+      "secenekler": [
+        "Yalı Çapkını",
+        "Yasak Elma",
+        "Yeraltı",
+        "Yargı"
+      ]
     },
     {
       "harf": "Z",
       "soru": "Alp Navruz ve Ceren Yılmaz'ın başrollerini paylaştığı, Kapadokya'da çekilen dram dizisinin adı nedir?",
       "dogru_cevap": "Zümrüdüanka",
-      "secenekler": ["Zümrüdüanka", "Zalim İstanbul", "Zemheri", "Zaman"]
+      "secenekler": [
+        "Zümrüdüanka",
+        "Zalim İstanbul",
+        "Züğürt Ağa",
+        "Zübük"
+      ]
     }
   ]
 }

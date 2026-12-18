@@ -116,31 +116,31 @@
       "dogru_cevap": "Isı",
       "secenekler": [
         "Isı",
-        "Işık",
-        "Ses",
-        "Itme"
+        "Isı iletimi",
+        "Işınım",
+        "Isıl taşınım"
       ]
     },
     {
       "harf": "İ",
-      "soru": "Besinlerdeki yararlı maddelerin kana en çok geçtiği sindirim organı hangisidir?",
+      "soru": "Besinlerin sindiriminin tamamlandığı ve besin öğelerinin büyük bölümünün emildiği organ hangisidir?",
       "dogru_cevap": "İnce bağırsak",
       "secenekler": [
         "İnce bağırsak",
-        "Kalın bağırsak",
-        "Mide",
-        "Yemek borusu"
+        "İdrar kesesi",
+        "İris",
+        "İskelet kası"
       ]
     },
     {
       "harf": "J",
-      "soru": "Güneş Sistemi'nin en büyük gezegeni hangisidir?",
-      "dogru_cevap": "Jüpiter",
+      "soru": "Yer kabuğunu ve kayaçları inceleyen bilim dalı hangisidir?",
+      "dogru_cevap": "Jeoloji",
       "secenekler": [
-        "Jüpiter",
-        "Satürn",
-        "Uranüs",
-        "Neptün"
+        "Jeoloji",
+        "Jeofizik",
+        "Jeokimya",
+        "Jeomorfoloji"
       ]
     },
     {
@@ -156,13 +156,13 @@
     },
     {
       "harf": "L",
-      "soru": "Yanardağ patlarken yeryüzüne çıkan erimiş kayaca ne ad verilir?",
+      "soru": "Yanardağ patlarken yeryüzüne çıkan erimiş kayaca ne denir?",
       "dogru_cevap": "Lav",
       "secenekler": [
         "Lav",
-        "Magma",
-        "Kül",
-        "Cüruf"
+        "Lahar",
+        "Lapilli",
+        "Lav kubbesi"
       ]
     },
     {
@@ -172,19 +172,19 @@
       "secenekler": [
         "Mars",
         "Merkür",
-        "Venüs",
-        "Jüpiter"
+        "Makemake",
+        "Miranda"
       ]
     },
     {
       "harf": "N",
-      "soru": "Güneş'e en uzak gezegen hangisidir?",
+      "soru": "Güneş Sistemi'nde Güneş'e en uzak gezegen hangisidir?",
       "dogru_cevap": "Neptün",
       "secenekler": [
         "Neptün",
-        "Uranüs",
-        "Satürn",
-        "Plüton"
+        "Nereid",
+        "Nix",
+        "NGC 224"
       ]
     },
     {
@@ -194,19 +194,19 @@
       "secenekler": [
         "Oksijen",
         "Ozon",
-        "Hidrojen",
-        "Helyum"
+        "Oksit",
+        "Oganesson"
       ]
     },
     {
       "harf": "Ö",
-      "soru": "Sekiz bacaklı olan ve ağ örebilen, böcek olmayan canlı hangisidir?",
+      "soru": "Sekiz bacaklı olup ağ örebilen eklembacaklı hangisidir?",
       "dogru_cevap": "Örümcek",
       "secenekler": [
         "Örümcek",
-        "Karınca",
-        "Arı",
-        "Sinek"
+        "Ördek",
+        "Öküz",
+        "Ötleğen"
       ]
     },
     {
@@ -226,20 +226,20 @@
       "dogru_cevap": "Rüzgâr",
       "secenekler": [
         "Rüzgâr",
-        "Sis",
-        "Bulut",
-        "Dolu"
+        "Rüzgâr türbülansı",
+        "Rüzgâr kesmesi",
+        "Rüzgâr akımı"
       ]
     },
     {
       "harf": "S",
-      "soru": "Halkalarıyla ünlü olan, Jüpiter'den sonra en büyük ikinci gezegen hangisidir?",
+      "soru": "Güneş Sistemi'nde en belirgin halka sistemiyle tanınan gezegen hangisidir?",
       "dogru_cevap": "Satürn",
       "secenekler": [
         "Satürn",
-        "Jüpiter",
-        "Uranüs",
-        "Neptün"
+        "Sirius",
+        "Süpernova",
+        "Samanyolu"
       ]
     },
     {
@@ -270,9 +270,9 @@
       "dogru_cevap": "Uydu",
       "secenekler": [
         "Uydu",
-        "Yıldız",
-        "Göktaşı",
-        "Gezegen"
+        "Uzay aracı",
+        "Uzay istasyonu",
+        "Uzay sondası"
       ]
     },
     {
@@ -281,20 +281,20 @@
       "dogru_cevap": "Üreme",
       "secenekler": [
         "Üreme",
-        "Solunum",
-        "Boşaltım",
-        "Beslenme"
+        "Üşüme",
+        "Üriner boşaltım",
+        "Üriner filtrasyon"
       ]
     },
     {
       "harf": "V",
-      "soru": "Portakal ve limonda bol bulunan C gibi, vücudumuzun az miktarda ihtiyaç duyduğu besin öğesine ne denir?",
-      "dogru_cevap": "Vitamin",
+      "soru": "Eksikliğinde iskorbüt görülebilen vitamin hangisidir?",
+      "dogru_cevap": "Vitamin C",
       "secenekler": [
-        "Vitamin",
-        "Mineral",
-        "Protein",
-        "Yağ"
+        "Vitamin C",
+        "Vitamin B1",
+        "Vitamin B12",
+        "Vitamin D"
       ]
     },
     {
@@ -303,9 +303,9 @@
       "dogru_cevap": "Yerçekimi",
       "secenekler": [
         "Yerçekimi",
-        "Sürtünme",
-        "Manyetizma",
-        "Elektrik"
+        "Yüzey gerilimi",
+        "Yay kuvveti",
+        "Yüksek basınç"
       ]
     },
     {
@@ -314,9 +314,9 @@
       "dogru_cevap": "Zooloji",
       "secenekler": [
         "Zooloji",
-        "Botanik",
-        "Jeoloji",
-        "Meteoroloji"
+        "Zootekni",
+        "Zoolojik anatomi",
+        "Zoolojik taksonomi"
       ]
     }
   ],
@@ -327,9 +327,9 @@
       "dogru_cevap": "Atardamar",
       "secenekler": [
         "Atardamar",
-        "Toplardamar",
-        "Kılcal damar",
-        "Lenf damarı"
+        "Ana toplardamar",
+        "Akciğer toplardamarı",
+        "Alyuvar"
       ]
     },
     {
@@ -338,9 +338,9 @@
       "dogru_cevap": "Barometre",
       "secenekler": [
         "Barometre",
-        "Termometre",
-        "Higrometre",
-        "Anemometre"
+        "Bimetal termometre",
+        "Buhar ölçer",
+        "Banyo termometresi"
       ]
     },
     {
@@ -349,9 +349,9 @@
       "dogru_cevap": "Ceres",
       "secenekler": [
         "Ceres",
-        "Eris",
-        "Haumea",
-        "Plüton"
+        "Callisto",
+        "Chiron",
+        "Charon"
       ]
     },
     {
@@ -360,9 +360,9 @@
       "dogru_cevap": "Çiçek",
       "secenekler": [
         "Çiçek",
-        "Kök",
-        "Gövde",
-        "Yaprak"
+        "Çanak yaprak",
+        "Çimlenme gözü",
+        "Çiçek sapı"
       ]
     },
     {
@@ -438,8 +438,8 @@
       "secenekler": [
         "Işık yılı",
         "Işık saniyesi",
-        "Parsek",
-        "Astronomik birim"
+        "Işık dakikası",
+        "Işık saati"
       ]
     },
     {
@@ -448,20 +448,20 @@
       "dogru_cevap": "İnsülin",
       "secenekler": [
         "İnsülin",
-        "Adrenalin",
-        "Tiroksin",
-        "Östrojen"
+        "İnkretin",
+        "İnhibin",
+        "İrisin"
       ]
     },
     {
       "harf": "J",
-      "soru": "Yer kabuğunu, kayaçları ve yer şekillerini inceleyen bilim dalı hangisidir?",
+      "soru": "Yer kabuğunun bileşimini ve kayaçları inceleyen bilim dalı hangisidir?",
       "dogru_cevap": "Jeoloji",
       "secenekler": [
         "Jeoloji",
-        "Meteoroloji",
-        "Astronomi",
-        "Ekoloji"
+        "Jeofizik",
+        "Jeokimya",
+        "Jeomorfoloji"
       ]
     },
     {
@@ -471,8 +471,8 @@
       "secenekler": [
         "Kloroplast",
         "Koful",
-        "Kromozom",
-        "Lizozom"
+        "Kromoplast",
+        "Kromozom"
       ]
     },
     {
@@ -481,9 +481,9 @@
       "dogru_cevap": "Lizozom",
       "secenekler": [
         "Lizozom",
-        "Ribozom",
-        "Koful",
-        "Golgi cisimciği"
+        "Lökoplast",
+        "Lamelli cisimcik",
+        "Lipit damlacığı"
       ]
     },
     {
@@ -492,9 +492,9 @@
       "dogru_cevap": "Mitokondri",
       "secenekler": [
         "Mitokondri",
-        "Ribozom",
-        "Lizozom",
-        "Koful"
+        "Mikrotübül",
+        "Mitokondri zarı",
+        "Merkez cisimciği"
       ]
     },
     {
@@ -503,9 +503,9 @@
       "dogru_cevap": "Nötron",
       "secenekler": [
         "Nötron",
-        "Proton",
-        "Elektron",
-        "Pozitron"
+        "Nötrino",
+        "Nükleon",
+        "Nötron demeti"
       ]
     },
     {
@@ -514,9 +514,9 @@
       "dogru_cevap": "Osmoz",
       "secenekler": [
         "Osmoz",
-        "Difüzyon",
-        "Fotosentez",
-        "Solunum"
+        "Oksidasyon",
+        "Ototrofi",
+        "Optik kırılma"
       ]
     },
     {
@@ -525,9 +525,9 @@
       "dogru_cevap": "Ötegezegen",
       "secenekler": [
         "Ötegezegen",
-        "Cüce gezegen",
-        "Yıldız kümesi",
-        "Kuyruklu yıldız"
+        "Ötegezegen adayı",
+        "Ölü yıldız",
+        "Örten yıldız"
       ]
     },
     {
@@ -536,9 +536,9 @@
       "dogru_cevap": "Plazma",
       "secenekler": [
         "Plazma",
-        "Alyuvar",
-        "Akyuvar",
-        "Kan pulcuğu"
+        "Plazma proteini",
+        "Pıhtılaşma faktörü",
+        "Pıhtı"
       ]
     },
     {
@@ -569,9 +569,9 @@
       "dogru_cevap": "Şeffaf",
       "secenekler": [
         "Şeffaf",
-        "Yarı saydam",
-        "Mat",
-        "Opak"
+        "Şeritli",
+        "Şeffaf olmayan",
+        "Şekilsiz"
       ]
     },
     {
@@ -591,9 +591,9 @@
       "dogru_cevap": "Ultraviyole (mor ötesi) ışınlar",
       "secenekler": [
         "Ultraviyole (mor ötesi) ışınlar",
-        "Kızıl ötesi ışınlar",
-        "X-ışınları",
-        "Radyo dalgaları"
+        "Uzun dalga radyo ışınları",
+        "Uzaydan gelen kozmik ışınlar",
+        "Ultrakırmızı ışınlar"
       ]
     },
     {
@@ -602,9 +602,9 @@
       "dogru_cevap": "Üre",
       "secenekler": [
         "Üre",
-        "Safra",
-        "Glikoz",
-        "Kolesterol"
+        "Ürik asit",
+        "Ürobilin",
+        "Üre döngüsü"
       ]
     },
     {
@@ -614,8 +614,8 @@
       "secenekler": [
         "Volt",
         "Vat",
-        "Amper",
-        "Ohm"
+        "Volt-amper",
+        "Var"
       ]
     },
     {
@@ -624,9 +624,9 @@
       "dogru_cevap": "Yoğuşma",
       "secenekler": [
         "Yoğuşma",
-        "Erime",
-        "Buharlaşma",
-        "Süblimleşme"
+        "Yoğunlaşma noktası",
+        "Yoğuşma çekirdeği",
+        "Yücelme"
       ]
     },
     {
@@ -635,9 +635,9 @@
       "dogru_cevap": "Zigot",
       "secenekler": [
         "Zigot",
-        "Sperm",
-        "Embriyo",
-        "Gamet"
+        "Zigot oluşumu",
+        "Zigot bölünmesi",
+        "Zona pellucida"
       ]
     }
   ],
@@ -648,9 +648,9 @@
       "dogru_cevap": "Avogadro sayısı",
       "secenekler": [
         "Avogadro sayısı",
-        "Planck sabiti",
-        "Boltzmann sabiti",
-        "Faraday sabiti"
+        "Atom numarası",
+        "Atom kütlesi",
+        "Amper"
       ]
     },
     {
@@ -659,9 +659,9 @@
       "dogru_cevap": "Büyük Patlama",
       "secenekler": [
         "Büyük Patlama",
-        "Kararlı Hâl Kuramı",
-        "Salınımlı Evren",
-        "Büyük Çöküş"
+        "Büyük Çöküş",
+        "Büyük Sıçrama",
+        "Büyük Yırtılma"
       ]
     },
     {
@@ -670,9 +670,9 @@
       "dogru_cevap": "CRISPR",
       "secenekler": [
         "CRISPR",
-        "PCR",
-        "ELISA",
-        "Western blot"
+        "C-reaktif protein",
+        "Centromer",
+        "C vitamini"
       ]
     },
     {
@@ -681,9 +681,9 @@
       "dogru_cevap": "Çözelti",
       "secenekler": [
         "Çözelti",
-        "Süspansiyon",
-        "Emülsiyon",
-        "Alaşım"
+        "Çözücü",
+        "Çözünen",
+        "Çökelti"
       ]
     },
     {
@@ -692,9 +692,9 @@
       "dogru_cevap": "Doppler etkisi",
       "secenekler": [
         "Doppler etkisi",
-        "Compton etkisi",
-        "Fotoelektrik etki",
-        "Zeeman etkisi"
+        "Dalga girişimi",
+        "Dalga kırınımı",
+        "Dalga yansıması"
       ]
     },
     {
@@ -725,9 +725,9 @@
       "dogru_cevap": "Gama ışınları",
       "secenekler": [
         "Gama ışınları",
-        "X-ışınları",
-        "Mor ötesi ışınlar",
-        "Kızıl ötesi ışınlar"
+        "Görünür ışık",
+        "Güneş ışınları",
+        "Gündüz ışığı"
       ]
     },
     {
@@ -758,9 +758,9 @@
       "dogru_cevap": "Işınım",
       "secenekler": [
         "Işınım",
-        "İletim",
-        "Taşınım",
-        "Yoğuşma"
+        "Işık iletimi",
+        "Isı iletimi",
+        "Isıl taşınım"
       ]
     },
     {
@@ -780,9 +780,9 @@
       "dogru_cevap": "Jeotermal enerji",
       "secenekler": [
         "Jeotermal enerji",
-        "Hidroelektrik enerji",
-        "Biyokütle enerjisi",
-        "Rüzgâr enerjisi"
+        "Jeotermal ısı",
+        "Jeotermal kaynak",
+        "Jeotermal ısı pompası"
       ]
     },
     {
@@ -802,9 +802,9 @@
       "dogru_cevap": "Lavoisier",
       "secenekler": [
         "Lavoisier",
-        "John Dalton",
-        "Joseph Priestley",
-        "Robert Boyle"
+        "Laplace",
+        "Liebig",
+        "Le Chatelier"
       ]
     },
     {
@@ -813,9 +813,9 @@
       "dogru_cevap": "Metan",
       "secenekler": [
         "Metan",
-        "Etan",
-        "Propan",
-        "Bütan"
+        "Metanol",
+        "Metanal",
+        "Metilamin"
       ]
     },
     {
@@ -836,8 +836,8 @@
       "secenekler": [
         "Ozon",
         "Oksijen",
-        "Azot dioksit",
-        "Metan"
+        "Oksit",
+        "Oksijen dioksit"
       ]
     },
     {
@@ -846,9 +846,9 @@
       "dogru_cevap": "Ötrofikasyon",
       "secenekler": [
         "Ötrofikasyon",
-        "Osmoz",
-        "Oksidasyon",
-        "Ozonlaşma"
+        "Ötrofik göl",
+        "Ötrofikasyon önleme",
+        "Ötrofik durum"
       ]
     },
     {
@@ -857,9 +857,9 @@
       "dogru_cevap": "Paskal",
       "secenekler": [
         "Paskal",
-        "Newton",
-        "Joule",
-        "Vat"
+        "Pond",
+        "Pikonewton",
+        "Pikopaskal"
       ]
     },
     {
@@ -868,9 +868,9 @@
       "dogru_cevap": "Rutherford",
       "secenekler": [
         "Rutherford",
-        "J. J. Thomson",
-        "Niels Bohr",
-        "John Dalton"
+        "Röntgen",
+        "Ramsay",
+        "Riemann"
       ]
     },
     {
@@ -879,9 +879,9 @@
       "dogru_cevap": "Süpernova",
       "secenekler": [
         "Süpernova",
-        "Nova",
-        "Pulsar",
-        "Kuasar"
+        "Sefeid",
+        "Samanyolu",
+        "Sirius"
       ]
     },
     {
@@ -890,9 +890,9 @@
       "dogru_cevap": "Şok dalgası",
       "secenekler": [
         "Şok dalgası",
-        "Yankı",
-        "Rezonans",
-        "Kırınım"
+        "Şok cephesi",
+        "Şiddet düzeyi",
+        "Şok hızı"
       ]
     },
     {
@@ -901,9 +901,9 @@
       "dogru_cevap": "Tesla",
       "secenekler": [
         "Tesla",
-        "Weber",
-        "Gauss",
-        "Henry"
+        "Torr",
+        "Ton",
+        "Teraelektronvolt"
       ]
     },
     {
@@ -912,20 +912,20 @@
       "dogru_cevap": "Uranüs",
       "secenekler": [
         "Uranüs",
-        "Neptün",
-        "Satürn",
-        "Jüpiter"
+        "Uranüs'ün halkaları",
+        "Uranüs'ün uydusu Miranda",
+        "Uranüs'ün uydusu Ariel"
       ]
     },
     {
       "harf": "Ü",
-      "soru": "Frekansı 20.000 Hz'in üzerinde olduğu için insan kulağıyla duyulamayan ve tıpta görüntülemede kullanılan ses dalgaları hangisidir?",
-      "dogru_cevap": "Ültrason",
+      "soru": "Karaciğerde amino asit yıkımı sırasında oluşan, idrarla atılan azotlu bileşik hangisidir?",
+      "dogru_cevap": "Üre",
       "secenekler": [
-        "Ültrason",
-        "İnfrason",
-        "Rezonans",
-        "Yankı"
+        "Üre",
+        "Ürik asit",
+        "Ürobilin",
+        "Üre döngüsü"
       ]
     },
     {
@@ -934,9 +934,9 @@
       "dogru_cevap": "Virüs",
       "secenekler": [
         "Virüs",
-        "Bakteri",
-        "Mantar",
-        "Protozoa"
+        "Viroit",
+        "Virion",
+        "Viral parçacık"
       ]
     },
     {
@@ -945,9 +945,9 @@
       "dogru_cevap": "Yarı iletken",
       "secenekler": [
         "Yarı iletken",
-        "Süper iletken",
         "Yalıtkan",
-        "Yarı saydam"
+        "Yüksek iletkenlik",
+        "Yüzey iletkenliği"
       ]
     },
     {
@@ -956,9 +956,9 @@
       "dogru_cevap": "Zayıf nükleer kuvvet",
       "secenekler": [
         "Zayıf nükleer kuvvet",
-        "Güçlü nükleer kuvvet",
-        "Elektromanyetik kuvvet",
-        "Kütle çekim kuvveti"
+        "Zıt yönlü kuvvet",
+        "Zamana bağlı etkileşim",
+        "Zayıf etkileşim adayı"
       ]
     }
   ]

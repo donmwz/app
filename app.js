@@ -1,34 +1,34 @@
 const ALPHABET = [...'ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ'];
 const QUESTIONS = [
   ['A','Türkiye\'nin başkenti hangi şehirdir?',['Ankara','Adana','Antalya','Amasya'],0,'Coğrafya'],
-  ['B','İstanbul\'u iki yakaya ayıran boğazın adı nedir?',['Boğaziçi','Çanakkale','İzmit','Süveyş'],0,'Coğrafya'],
-  ['C','Akdeniz\'i Atlas Okyanusu\'na bağlayan boğazın adı nedir?',['Cebelitarık','Bering','İstanbul','Macellan'],0,'Coğrafya'],
-  ['Ç','Şener Şen\'in başrolünde olduğu, 1980 yapımı Yeşilçam filmi hangisidir?',['Hababam Sınıfı','Çöpçüler Kralı','Neşeli Günler','Tosun Paşa'],1,'Dizi & Film'],
-  ['D','İnsan vücudundaki en büyük organ hangisidir?',['Kalp','Karaciğer','Deri','Akciğer'],2,'Bilim'],
-  ['E','Dünya\'nın ortasından geçtiği varsayılan hayali çizginin adı nedir?',['Ekvator','Meridyen','Yengeç Dönencesi','Oğlak Dönencesi'],0,'Coğrafya'],
-  ['F','Futbolun en büyük uluslararası organizasyonu hangisidir?',['FIFA Dünya Kupası','Avrupa Ligi','Copa América','Şampiyonlar Ligi'],0,'Spor'],
-  ['G','Güneş Sistemi\'nin merkezindeki yıldız hangisidir?',['Güneş','Sirius','Proxima Centauri','Vega'],0,'Bilim'],
-  ['Ğ','Türk alfabesinde kendi başına sözcük başında bulunmayan harf hangisidir?',['Ğ','J','H','Ş'],0,'Dil'],
-  ['H','Evrenin en bol bulunan ikinci elementi hangisidir?',['Helyum','Oksijen','Karbon','Neon'],0,'Bilim'],
-  ['I','Türkçede “ışık” sözcüğü hangi harfle başlar?',['İ','I','Ş','Ğ'],1,'Dil'],
-  ['İ','İstiklal Marşı\'nın şairi kimdir?',['Tevfik Fikret','Nazım Hikmet','Mehmet Akif Ersoy','Orhan Veli'],2,'Edebiyat'],
-  ['J','Endonezya\'nın başkenti Cakarta hangi adadadır?',['Java','Bali','Sumatra','Borneo'],0,'Coğrafya'],
-  ['K','Kısa, mizahi ve ders veren anlatı türüne ne denir?',['Kıssa','Roman','Destan','Şiir'],0,'Edebiyat'],
-  ['L','Mona Lisa hangi müzede sergilenir?',['Louvre','Prado','Uffizi','British Museum'],0,'Sanat'],
-  ['M','Kızıl Gezegen olarak bilinen gezegen hangisidir?',['Mars','Jüpiter','Satürn','Venüs'],0,'Bilim'],
-  ['N','Afrika\'nın en uzun nehri hangisidir?',['Nil','Kongo','Nijer','Zambezi'],0,'Coğrafya'],
-  ['O','Avcı takımyıldızının yaygın adı nedir?',['Orion','Andromeda','Pegasus','Lyra'],0,'Bilim'],
-  ['Ö','Düzenli biçimde tekrarlanan şekil veya sayı dizisine ne denir?',['Örüntü','Ölçek','Özgünlük','Örtü'],0,'Bilim'],
-  ['P','Dünyanın en büyük okyanusu hangisidir?',['Pasifik Okyanusu','Atlas Okyanusu','Hint Okyanusu','Arktik Okyanusu'],0,'Coğrafya'],
-  ['R','Müzik dizisinde Do notasından sonra hangisi gelir?',['Re','Mi','Fa','Sol'],0,'Müzik'],
-  ['S','Marmara Denizi\'ne dökülen, aynı adlı nehir hangisidir?',['Sakarya','Kızılırmak','Fırat','Dicle'],0,'Coğrafya'],
-  ['Ş','Göbeklitepe hangi ilimizdedir?',['Şanlıurfa','Gaziantep','Mardin','Diyarbakır'],0,'Coğrafya'],
-  ['T','Arnavutluk\'un başkenti hangi şehirdir?',['Tiran','Saraybosna','Üsküp','Priştine'],0,'Coğrafya'],
-  ['U','Dünya atmosferinin dışındaki sonsuz boşluğa ne ad verilir?',['Uzay','Ufuk','Uydu','Yörünge'],0,'Bilim'],
-  ['Ü','Bir üçgenin üç kenar uzunluğunun toplamına ne denir?',['Üçgenin çevresi','Alan','Yükseklik','Açı'],0,'Matematik'],
-  ['V','Güneş Sistemi\'nin en sıcak gezegeni hangisidir?',['Venüs','Merkür','Mars','Dünya'],0,'Bilim'],
-  ['Y','Antik Olimpiyat Oyunlarının doğduğu ülke hangisidir?',['Yunanistan','İtalya','Mısır','Türkiye'],0,'Tarih'],
-  ['Z','Uzun boynu ve benekli postuyla tanınan hayvan hangisidir?',['Zürafa','Zebra','Fil','Gergedan'],0,'Doğa']
+  ['B','Türkiye\'de Uludağ ile tanınan il hangisidir?',['Bursa','Balıkesir','Bilecik','Bolu'],0,'Coğrafya'],
+  ['C','İsviçre\'de Birleşmiş Milletlerin önemli merkezlerinden birine ev sahipliği yapan şehir hangisidir?',['Cenevre','Cakarta','Cidde','Cezayir'],0,'Coğrafya'],
+  ['Ç','Şener Şen ve Kemal Sunal\'ın oynadığı, çöpçü Apti\'yi konu alan film hangisidir?',['Çöpçüler Kralı','Çiçek Abbas','Çarıklı Milyoner','Çıplak Vatandaş'],0,'Dizi & Film'],
+  ['D','Türkiye\'nin güneydoğusundan Irak\'a akan nehir hangisidir?',['Dicle','Don','Dinyeper','Dinyester'],0,'Coğrafya'],
+  ['E','Deniz seviyesinden yüksekliği en fazla olan dağ hangisidir?',['Everest','Elbruz','Erciyes','Etna'],0,'Coğrafya'],
+  ['F','Başkenti Paris olan ülke hangisidir?',['Fransa','Finlandiya','Fas','Fiji'],0,'Coğrafya'],
+  ['G','Başkenti Akra olan Batı Afrika ülkesi hangisidir?',['Gana','Gabon','Guatemala','Gürcistan'],0,'Coğrafya'],
+  ['Ğ','Türkiye\'nin en yüksek dağı hangisidir? Bu harfte seçenekler Ğ içerir.',['Ağrı Dağı','Erciyes Dağı','Uludağ','Süphan Dağı'],0,'Coğrafya'],
+  ['H','Evrenin en bol bulunan ikinci elementi hangisidir?',['Helyum','Hidrojen','Hafniyum','Holmiyum'],0,'Bilim'],
+  ['I','Isının elektromanyetik dalgalarla aktarılmasına ne denir?',['Işınım','Isı iletimi','Isıl denge','Isı sığası'],0,'Bilim'],
+  ['İ','Türkiye\'nin nüfus bakımından en büyük şehri hangisidir?',['İstanbul','İzmir','İzmit','İskenderun'],0,'Coğrafya'],
+  ['J','Dinozorların yeniden canlandırıldığı bir tema parkını konu alan 1993 yapımı film hangisidir?',['Jurassic Park','Jumanji','Jaws','Joker'],0,'Dizi & Film'],
+  ['K','Sabahattin Ali\'nin Raif Efendi ile Maria Puder\'i anlattığı romanı hangisidir?',['Kürk Mantolu Madonna','Kuyucaklı Yusuf','Karabibik','Kiralık Konak'],0,'Edebiyat'],
+  ['L','Mona Lisa hangi müzede sergilenir?',['Louvre','Louvre-Lens','Louvre Abu Dabi','Lüksemburg Müzesi'],0,'Sanat'],
+  ['M','Kızıl Gezegen olarak bilinen gezegen hangisidir?',['Mars','Merkür','Makemake','Miranda'],0,'Bilim'],
+  ['N','Mısır\'dan geçerek Akdeniz\'e dökülen nehir hangisidir?',['Nil','Nijer','Nilüfer','Neckar'],0,'Coğrafya'],
+  ['O','Avcı takımyıldızının yaygın adı nedir?',['Orion','Oğlak','Okçu','Oktant'],0,'Bilim'],
+  ['Ö','Düzenli biçimde tekrarlanan şekil veya sayı dizisine ne denir?',['Örüntü','Ölçüm','Önerme','Örneklem'],0,'Matematik'],
+  ['P','Başkenti Lizbon olan ülke hangisidir?',['Portekiz','Polonya','Paraguay','Peru'],0,'Coğrafya'],
+  ['R','Çalıkuşu romanının yazarı kimdir?',['Reşat Nuri Güntekin','Rıfat Ilgaz','Refik Halit Karay','Rainer Maria Rilke'],0,'Edebiyat'],
+  ['S','Adapazarı yakınlarından geçip Karadeniz\'e dökülen nehir hangisidir?',['Sakarya','Seyhan','Sava','Sen Nehri'],0,'Coğrafya'],
+  ['Ş','Göbeklitepe hangi ilimizdedir?',['Şanlıurfa','Şırnak','Şam','Şanghay'],0,'Coğrafya'],
+  ['T','Arnavutluk\'un başkenti hangi şehirdir?',['Tiran','Tiflis','Tallinn','Tahran'],0,'Coğrafya'],
+  ['U','Başkenti Montevideo olan Güney Amerika ülkesi hangisidir?',['Uruguay','Ukrayna','Uganda','Umman'],0,'Coğrafya'],
+  ['Ü','Bir üçgenin kenar uzunluklarının toplamına ne denir?',['Üçgenin çevresi','Üçgenin alanı','Üçgenin yüksekliği','Üçgenin iç açılar toplamı'],0,'Matematik'],
+  ['V','Avusturya\'nın başkenti hangisidir?',['Viyana','Venedik','Valensiya','Varşova'],0,'Coğrafya'],
+  ['Y','Antik Olimpiyat Oyunlarının doğduğu ülke hangisidir?',['Yunanistan','Yemen','Yeni Zelanda','Yeşil Burun Adaları'],0,'Tarih'],
+  ['Z','Uzun boynu ve benekli postuyla tanınan hayvan hangisidir?',['Zürafa','Zebra','Zebu','Zargana'],0,'Doğa']
 ].map(([letter,text,options,answer,category])=>({letter,text,options,answer,category}));
 
 const DIFFICULTIES={easy:{count:4,penalty:10,label:'KOLAY'},normal:{count:4,penalty:10,label:'ORTA'},hard:{count:4,penalty:10,label:'ZOR'}};
@@ -64,12 +64,11 @@ const foreignNostalgiaFilmQuestions=fetch('/data/film-yabanci-nostalji.json').th
 const foreignCurrentSeriesQuestions=fetch('/data/dizi-yabanci-guncel.json').then(response=>{if(!response.ok)throw new Error('Güncel yabancı dizi soru dosyası yüklenemedi.');return response.json();}).catch(error=>{console.error(error);return null;});
 const foreignNostalgiaSeriesQuestions=fetch('/data/dizi-yabanci-nostalji.json').then(response=>{if(!response.ok)throw new Error('Yabancı nostalji dizi soru dosyası yüklenemedi.');return response.json();}).catch(error=>{console.error(error);return null;});
 const state={theme:'general',difficulty:'easy',speed:'normal',voice:'female-gemini',selectionPath:[],selectionLabels:[],questions:QUESTIONS,musicTracks:[],menuAudio:null,menuMusicActive:false,gameStartPending:false,index:0,score:0,correct:0,wrong:0,passed:0,muted:false,timer:null,deadline:0,locked:false,audio:null,backgroundAudio:null,backgroundTrack:null,countdownAudioContext:null,musicIntroActive:false,musicIntroTimer:null,musicCountdownTimer:null,speechController:null,questionToken:0,ttsNoticeShown:false};
-const GAME_MUSIC_FOLDER='oyun';
-const TRACK_TITLES={'film/yerli/nostalji/Hekimoğlu.mp3':'Hekimoğlu','film/yerli/nostalji/Nihavend Longa.mp3':'Nihavend Longa','film/yerli/nostalji/Süt İçtim Diskotekte.mp3':'Süt İçtim Diskotekte'};
+const STANDARD_GAME_TRACK='zeno/Standart Tema.mp3';
+const TRACK_TITLES={};
 async function loadGameMusic(){
-  if(radioActive()){const radio=await loadRadioTracks();if(radio.length)return radio;}
-  try{const response=await fetch(`/api/music?folder=${encodeURIComponent(GAME_MUSIC_FOLDER)}`);if(!response.ok)throw new Error('Müzik listesi yüklenemedi.');const result=await response.json();return Array.isArray(result.tracks)?result.tracks:[];}
-  catch(error){console.error(error);return[];}
+  if(selectedMusicPack()){const tracks=await loadSelectedMusicTracks();if(tracks.length)return tracks;}
+  return [STANDARD_GAME_TRACK];
 }
 function stopBackgroundMusic(){if(state.backgroundAudio){state.backgroundAudio.pause();state.backgroundAudio.currentTime=0;state.backgroundAudio=null;}state.backgroundTrack=null;}
 function pickBackgroundTrack(){
@@ -80,18 +79,19 @@ function pickBackgroundTrack(){
   if(!bag.length){const last=localStorage.getItem(lastKey);bag=state.musicTracks.filter(track=>track!==last);if(!bag.length)bag=[...state.musicTracks];for(let i=bag.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]];}}
   const track=bag.shift();localStorage.setItem(bagKey,JSON.stringify(bag));localStorage.setItem(lastKey,track);return track;
 }
-function playTrack(track,volume){
+function playTrack(track,volume,defer=false){
   if(!track)return;
   state.backgroundTrack=track;
   if(state.muted)return;
   const audio=new Audio(`/music/${track.split('/').map(encodeURIComponent).join('/')}`);audio.preload='auto';audio.volume=volume*musicVolume();state.backgroundAudio=audio;
   audio.onended=()=>{if(state.backgroundAudio===audio){state.backgroundAudio=null;playNextBackgroundTrack();}};
   audio.onerror=()=>{if(state.backgroundAudio===audio){state.backgroundAudio=null;state.backgroundTrack=null;toast('Arka plan müziği yüklenemedi.');}};
+  if(defer)return;
   audio.play().catch(()=>{if(state.backgroundAudio!==audio)return;state.backgroundAudio=null;state.backgroundTrack=null;toast('Arka plan müziği yüklenemedi.');});
 }
-function playNextBackgroundTrack(){if(state.muted||!state.musicTracks.length||(!state.musicIntroActive&&$('gameScreen').classList.contains('hidden')))return;playTrack(pickBackgroundTrack(),state.musicIntroActive ? .38 : .2);}
+function playNextBackgroundTrack(){if(state.muted||!state.musicTracks.length||(state.musicIntroActive&&!state.musicCountdownStarted)||(!state.musicIntroActive&&$('gameScreen').classList.contains('hidden')))return;playTrack(pickBackgroundTrack(),state.musicIntroActive ? .38 : .2);}
 function startBackgroundMusic(){stopBackgroundMusic();playNextBackgroundTrack();}
-function syncBackgroundMusic(){if(state.muted){state.backgroundAudio?.pause();return;}if(state.backgroundAudio){state.backgroundAudio.volume=(state.musicIntroActive ? .38 : .2)*musicVolume();state.backgroundAudio.play().catch(()=>{});return;}if((state.musicIntroActive||!$('gameScreen').classList.contains('hidden'))&&state.musicTracks.length)playTrack(state.backgroundTrack||pickBackgroundTrack(),state.musicIntroActive ? .38 : .2);}
+function syncBackgroundMusic(){if(state.muted||(state.musicIntroActive&&!state.musicCountdownStarted)){state.backgroundAudio?.pause();return;}if(state.backgroundAudio){state.backgroundAudio.volume=(state.musicIntroActive ? .38 : .2)*musicVolume();state.backgroundAudio.play().catch(()=>{});return;}if((state.musicIntroActive||!$('gameScreen').classList.contains('hidden'))&&state.musicTracks.length)playTrack(state.backgroundTrack||pickBackgroundTrack(),state.musicIntroActive ? .38 : .2);}
 function prepareCountdownAudio(){
   try{const AudioContextClass=window.AudioContext||window.webkitAudioContext;if(!AudioContextClass)return;const context=state.countdownAudioContext||(state.countdownAudioContext=new AudioContextClass());if(context.state==='suspended')context.resume().catch(()=>{});}catch{}
 }
@@ -116,9 +116,9 @@ function applyTheme(){document.body.classList.remove('theme-general','theme-cine
 applyTheme();
 const REWARDS=[
   {points:500,icon:'🌃',title:'Night to Istanbul',description:'Ana ekran ve Harf Yolu için İstanbul gecesi teması.',theme:'istanbul'},
-  {points:750,icon:'🎛️',title:'Zeno Classic',description:'Zeno’nun klasik yarışma programı teması: ana ekran ve Harf Yolu.',theme:'zeno'},
-  {points:1000,icon:'📻',title:'Osman İşmen Radyosu',description:'Menü ve yarışma müziği olarak Osman İşmen Orkestrası radyosu. Açılınca buradan aç/kapat.',feature:'radio'},
-  {points:2000,icon:'🎵',title:'Yeni müzik paketi',description:'Yarışmalara yeni bir müzik seçkisi eklenir.'},
+  {points:1000,icon:'📻',title:'Osman İşmen Radyosu',description:'Yarışma sırasında Osman İşmen Orkestrası parçalarını çal.',feature:'radio'},
+  {points:1500,icon:'🎛️',title:'Zeno Classic',description:'Zeno’nun klasik yarışma programı teması: ana ekran ve Harf Yolu.',theme:'zeno'},
+  {points:2000,icon:'🏴‍☠️',title:'Karayip Korsanları Müzik Paketi',description:'Karayip Korsanları parçalarını yarışma müziği olarak seç.',feature:'pirates'},
   {points:5000,icon:'🏅',title:'Özel profil rozeti',description:'Profilinde görünen altın oyuncu rozeti.'},
 ];
 
@@ -180,20 +180,36 @@ function toggleBackdrop(theme){
   applyBackdrop();renderRewards();
 }
 const activeBackdropTheme=()=>document.body.classList.contains('backdrop-istanbul')?'istanbul':document.body.classList.contains('backdrop-aurora')?window.ZENO_AURORA.id:'zeno';
-const RADIO_KEY='harfharf-radio',RADIO_FOLDER='film/yerli/nostalji',RADIO_MATCH=/osman\s+işmen/;
+const RADIO_KEY='harfharf-radio',MUSIC_PACK_KEY='harfharf-music-pack';
+const MUSIC_PACKS={
+  osman:{feature:'radio',folder:'radyo/Osman İşmen Radyosu'},
+  pirates:{feature:'pirates',folder:'radyo/Karayip Korsanları Radyosu'}
+};
+const RADIO_MATCH=/osman\s+işmen/;
 const isOsmanTrack=track=>RADIO_MATCH.test(track.normalize('NFC').toLocaleLowerCase('tr-TR'));
 
 const rewardUnlocked=feature=>{const reward=REWARDS.find(item=>item.feature===feature);return Boolean(reward)&&totalScore()>=reward.points;};
-const radioActive=()=>rewardUnlocked('radio')&&localStorage.getItem(RADIO_KEY)==='1';
-let radioMenuToken=0,radioTrackCache=null;
-const radioPlayer={tracks:[],durations:{},index:-1,audio:null,start:0,ready:false,raf:0};
-async function loadRadioTracks(){
-  if(radioTrackCache?.length)return radioTrackCache;
-  try{const response=await fetch(`/api/music?folder=${encodeURIComponent(RADIO_FOLDER)}`);const result=await response.json();radioTrackCache=(Array.isArray(result.tracks)?result.tracks:[]).sort((a,b)=>Number(isOsmanTrack(b))-Number(isOsmanTrack(a))||a.localeCompare(b,'tr'));}catch{radioTrackCache=[];}
-  return radioTrackCache;
+function selectedMusicPack(){
+  const saved=localStorage.getItem(MUSIC_PACK_KEY)||(localStorage.getItem(RADIO_KEY)==='1'?'osman':null);
+  return saved&&MUSIC_PACKS[saved]&&rewardUnlocked(MUSIC_PACKS[saved].feature)?saved:null;
 }
+async function loadMusicPackTracks(pack){
+  if(!MUSIC_PACKS[pack])return [];
+  try{
+    const response=await fetch('/api/music?folder='+encodeURIComponent(MUSIC_PACKS[pack].folder));
+    if(!response.ok)throw new Error('Müzik paketi yüklenemedi.');
+    const result=await response.json(),tracks=Array.isArray(result.tracks)?result.tracks:[];
+    return tracks;
+  }catch{return [];}
+}
+async function loadSelectedMusicTracks(){
+  return loadMusicPackTracks(selectedMusicPack());
+}
+const radioPlayer={tracks:[],durations:{},index:-1,audio:null,start:0,ready:false,raf:0};
 function syncRewardPerks(){
   if(!rewardUnlocked('radio')&&localStorage.getItem(RADIO_KEY)==='1')localStorage.removeItem(RADIO_KEY);
+  const saved=localStorage.getItem(MUSIC_PACK_KEY);
+  if(saved&&(!MUSIC_PACKS[saved]||!rewardUnlocked(MUSIC_PACKS[saved].feature)))localStorage.removeItem(MUSIC_PACK_KEY);
 }
 /* Oyuncu profili */
 const PROFILE_KEY='harfharf-profile',AVATARS=['😎','🦊','🐱','🐼','🦉','🐯','🦁','🐧','🚀','🎓','👑','🧠','⚡','🌙','🎮','🔥'];
@@ -275,10 +291,14 @@ function syncAudioUi(){
 
 
 function toggleRadio(){
-  if(!rewardUnlocked('radio')){toast('Radyo 1.000 genel puanda açılır.');return;}
-  const on=!radioActive();on?localStorage.setItem(RADIO_KEY,'1'):localStorage.removeItem(RADIO_KEY);
-  if(state.menuMusicActive){stopMenuMusic();playZenoMenuMusic();}
-  renderRewards();toast(on?'Osman İşmen Radyosu açıldı':'Radyo kapatıldı');
+  toggleMusicPack('osman');
+}
+function toggleMusicPack(pack){
+  if(!MUSIC_PACKS[pack]||!rewardUnlocked(MUSIC_PACKS[pack].feature))return;
+  const on=selectedMusicPack()!==pack;
+  localStorage.removeItem(RADIO_KEY);
+  on?localStorage.setItem(MUSIC_PACK_KEY,pack):localStorage.removeItem(MUSIC_PACK_KEY);
+  renderRewards();toast(on?(pack==='osman'?'Osman İşmen Radyosu seçildi':'Karayip Korsanları paketi seçildi'):'Varsayılan müzik seçildi');
 }
 
 
@@ -286,27 +306,12 @@ document.querySelectorAll('#audioStateGroup button').forEach(btn=>btn.addEventLi
 
 
 function setActiveLobbyTab(id){document.querySelectorAll('.lobby-nav button').forEach(button=>button.classList.toggle('active',button.id===id));}
-function stopMenuMusic(){if(radioPlayer.audio)closeRadioPlayer(false);radioMenuToken++;state.radioMenu=false;state.menuMusicActive=false;if(state.menuAudio){state.menuAudio.pause();state.menuAudio.currentTime=0;state.menuAudio=null;}}
-async function playRadioMenu(){
-  stopMenuMusic();const token=radioMenuToken;state.menuMusicActive=true;state.radioMenu=true;
-  const tracks=[...await loadRadioTracks()];
-  if(token!==radioMenuToken)return;
-  if(!tracks.length){state.menuMusicActive=false;state.radioMenu=false;toast('Radyo parçaları bulunamadı.');return;}
-  shuffle(tracks);let index=0,failures=0;
-  const next=()=>{
-    if(token!==radioMenuToken)return;
-    if(failures>=tracks.length){state.menuMusicActive=false;state.radioMenu=false;state.menuAudio=null;toast('Radyo parçaları yüklenemedi.');return;}
-    const audio=new Audio(`/music/${tracks[index++%tracks.length].split('/').map(encodeURIComponent).join('/')}`);audio.preload='auto';audio.volume=state.muted?0:.34*musicVolume();state.menuAudio=audio;
-    audio.onended=()=>{failures=0;next();};audio.onerror=()=>{if(state.menuAudio!==audio)return;failures++;next();};
-    audio.play().catch(error=>{if(token!==radioMenuToken||state.menuAudio!==audio||audio.error)return;index--;document.addEventListener('pointerdown',()=>{if(token===radioMenuToken)next();},{once:true});});
-  };
-  next();
-}
-function playZenoTrack(filename,useRadio=true){if(useRadio&&radioActive()){if(!(state.radioMenu&&state.menuMusicActive))playRadioMenu();return;}if(state.menuAudio&&state.menuTrack===filename&&!state.menuAudio.paused)return;stopMenuMusic();state.menuMusicActive=true;state.menuTrack=filename;const audio=new Audio(`/music/zeno/${encodeURIComponent(filename)}`);audio.preload='auto';audio.loop=true;audio.volume=state.muted?0:.34*musicVolume();state.menuAudio=audio;audio.play().catch(()=>{if(state.menuAudio!==audio)return;state.menuAudio=null;state.menuMusicActive=false;if(filename===themeMusic('Kazanan Sensin_jenerik.mp3'))document.addEventListener('pointerdown',playZenoHomeMusic,{once:true});else toast('Menü müziği yüklenemedi.');});}
+function stopMenuMusic(){if(radioPlayer.audio)closeRadioPlayer(false);state.menuMusicActive=false;if(state.menuAudio){state.menuAudio.pause();state.menuAudio.currentTime=0;state.menuAudio=null;}}
+function playZenoTrack(filename){if(state.menuAudio&&state.menuTrack===filename&&!state.menuAudio.paused)return;stopMenuMusic();state.menuMusicActive=true;state.menuTrack=filename;const audio=new Audio(`/music/zeno/${encodeURIComponent(filename)}`);audio.preload='auto';audio.loop=true;audio.volume=state.muted?0:.34*musicVolume();state.menuAudio=audio;audio.play().catch(()=>{if(state.menuAudio!==audio)return;state.menuAudio=null;state.menuMusicActive=false;if(filename===themeMusic('Kazanan Sensin_jenerik.mp3'))document.addEventListener('pointerdown',playZenoHomeMusic,{once:true});else toast('Menü müziği yüklenemedi.');});}
 const ISTANBUL_MUSIC='uskudara-gideriken.mp3';
 const themeMusic=track=>document.body.classList.contains('backdrop-istanbul')?ISTANBUL_MUSIC:track;
 const ONLINE_MUSIC='Darbuka_Joyride.mp3';
-function playOnlineMusic(){state.onlineMusic=true;playZenoTrack(ONLINE_MUSIC,false);}
+function playOnlineMusic(){state.onlineMusic=true;playZenoTrack(ONLINE_MUSIC);}
 function playZenoHomeMusic(){playZenoTrack(themeMusic('Kazanan Sensin_jenerik.mp3'));}
 function playZenoMenuMusic(){playZenoTrack('Kazanan_Sensin.mp3');}
 const HUB_SCREENS=['storyScreen','rewardsScreen','leaderboardScreen','settingsScreen','profileScreen'];
@@ -362,30 +367,48 @@ function renderRewards(){
   $('rewardsNextBar').style.width=`${next?Math.min(100,(total-previous)/(next.points-previous)*100):100}%`;
   $('rewardsNextHint').textContent=next?`${formatPoints(next.points-total)} puan kaldı • ${formatPoints(next.points)} genel puanda açılır`:'Tebrikler, bütün ödüllerin kilidini açtın.';
   $('rewardsList').innerHTML=REWARDS.map((reward,idx)=>{const unlocked=total>=reward.points,progress=reward.points===0?100:Math.min(100,total/reward.points*100),inUse=reward.theme&&reward.theme===activeBackdropTheme(),tone=unlocked?tones[idx%tones.length]:'tone-sapphire';
-    const radioOn=reward.feature==='radio'&&radioActive(),status=reward.theme&&unlocked?`<button class="hub-use${inUse?' active':''}" data-theme="${reward.theme}">${inUse?'Kullanılıyor ✓':'Kullan'}</button>`:reward.feature==='radio'&&unlocked?`<button class="hub-use${radioOn?' active':''}" data-radio-toggle="1">${radioOn?'Radyo Açık ✓':'Radyoyu Aç'}</button>`:`<small>${unlocked?'AÇILDI ✓':`${formatPoints(reward.points-total)} puan kaldı`}</small>`,action=status+(reward.theme?`<button class="hub-preview" data-preview="${reward.theme}">Önizle</button>`:(reward.feature==='radio'?'<button class="hub-preview radio-sample-btn" data-radio-sample="1">▶ Dinle</button>':'')+(reward.feature==='voicepack'&&unlocked?'<button class="hub-preview" data-open-settings="1">Ayarlar</button>':''));
+    const pack=reward.feature==='radio'?'osman':reward.feature==='pirates'?'pirates':null;
+    const packOn=pack&&selectedMusicPack()===pack;
+    let status;
+    if(reward.theme&&unlocked)status='<button class="hub-use'+(inUse?' active':'')+'" data-theme="'+reward.theme+'">'+(inUse?'Kullanılıyor ✓':'Kullan')+'</button>';
+    else if(pack&&unlocked)status='<button class="hub-use'+(packOn?' active':'')+'" data-music-pack="'+pack+'">'+(packOn?'Kullanılıyor ✓':'Paketi Kullan')+'</button>';
+    else status='<small>'+(unlocked?'AÇILDI ✓':formatPoints(reward.points-total)+' puan kaldı')+'</small>';
+    const action=status+(reward.theme?'<button class="hub-preview" data-preview="'+reward.theme+'">Önizle</button>':pack?'<button class="hub-preview radio-sample-btn" data-music-preview="'+pack+'">▶ Dinle</button>':reward.feature==='voicepack'&&unlocked?'<button class="hub-preview" data-open-settings="1">Ayarlar</button>':'');
     return `<article class="hub-item zeno-squircle-card ${tone} ${unlocked?'unlocked':'locked'}"><span class="hub-item-icon">${unlocked?reward.icon:ICON_LOCK}</span><div class="hub-item-copy"><strong>${reward.title}</strong><small>${reward.description}</small><div class="hub-bar"><i style="width:${progress}%"></i></div></div><div class="hub-item-side"><b>${formatPoints(reward.points)}</b>${action}</div></article>`;}).join('');
   $('rewardsList').querySelectorAll('.hub-use[data-theme]').forEach(button=>button.addEventListener('click',()=>toggleBackdrop(button.dataset.theme)));
-  $('rewardsList').querySelectorAll('[data-radio-toggle]').forEach(button=>button.addEventListener('click',toggleRadio));
+  $('rewardsList').querySelectorAll('[data-music-pack]').forEach(button=>button.addEventListener('click',()=>toggleMusicPack(button.dataset.musicPack)));
   renderAchievements();applyRewardsTab();
   $('rewardsList').querySelectorAll('.hub-preview[data-preview]').forEach(button=>button.addEventListener('click',()=>startBackdropPreview(button.dataset.preview)));
   $('rewardsList').querySelectorAll('[data-open-settings]').forEach(button=>button.addEventListener('click',openSettingsScreen));
-  $('rewardsList').querySelectorAll('[data-radio-sample]').forEach(button=>button.addEventListener('click',openRadioPlayer));
+  $('rewardsList').querySelectorAll('[data-music-preview]').forEach(button=>button.addEventListener('click',()=>openRadioPlayer(button.dataset.musicPreview)));
 }
 const RADIO_SAMPLE_SEC=15,RADIO_ARTIST='Osman İşmen Orkestrası',RADIO_OTHER_ARTIST='Yeşilçam Nostalji';
-const radioTrackArtist=track=>isOsmanTrack(track)?RADIO_ARTIST:RADIO_OTHER_ARTIST;
+const radioTrackArtist=track=>isOsmanTrack(track)?RADIO_ARTIST:track.startsWith(MUSIC_PACKS.pirates.folder+'/')?'Karayip Korsanları Film Müziği':RADIO_OTHER_ARTIST;
 const RADIO_ICONS={play:'<svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>',pause:'<svg viewBox="0 0 24 24"><rect x="6.5" y="5" width="4" height="14" rx="1.2" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="1.2" fill="currentColor"/></svg>'};
 const radioTrackTitle=track=>track.split('/').at(-1).replace(/\.mp3$/i,'').replace(/^Osman İşmen Orkestrası\s*-\s*/i,'').replace(/\s{2,}/g,' ').trim();
 const formatClock=seconds=>`${Math.floor(Math.max(0,seconds)/60)}:${String(Math.floor(Math.max(0,seconds)%60)).padStart(2,'0')}`;
-async function openRadioPlayer(){
+let musicPreviewRequest=0;
+async function openRadioPlayer(pack='osman'){
+  if(!MUSIC_PACKS[pack])return;
+  const request=++musicPreviewRequest;
+  radioPlayer.pack=pack;
+  radioPlayer.full=rewardUnlocked(MUSIC_PACKS[pack].feature);
+  $('radioPlayerTitle').textContent=pack==='osman'?'Osman İşmen Radyosu':'Karayip Korsanları';
+  $('radioPlayerInfo').textContent='Parçalar yükleniyor…';
+  $('radioTimeTotal').textContent='0:00';
+  radioPlayer.tracks=[];radioPlayer.index=-1;
   $('radioPlayer').classList.remove('hidden');$('radioPlayer').setAttribute('aria-hidden','false');
-  const tracks=await loadRadioTracks();radioPlayer.tracks=tracks;
-  $('radioPlayerInfo').textContent=`${RADIO_ARTIST} ve Yeşilçam seçkisi • ${tracks.length} parça`;
-  $('radioPlayerFoot').textContent=rewardUnlocked('radio')?'Radyon açık: Ödüller sayfasındaki düğmeyle menü ve yarışma müziği yapabilirsin.':`Her parçadan ${RADIO_SAMPLE_SEC} saniyelik önizleme • Tamamı 1.000 puanda açılır`;
+  const tracks=[...await loadMusicPackTracks(pack)].sort((a,b)=>a.localeCompare(b,'tr'));
+  if(request!==musicPreviewRequest||$('radioPlayer').classList.contains('hidden'))return;
+  radioPlayer.tracks=tracks;
+  $('radioPlayerInfo').textContent=tracks.length?(pack==='osman'?RADIO_ARTIST:'Karayip Korsanları Film Müziği')+' • '+tracks.length+' parça':'Parçalar yüklenemedi';
+  $('radioPlayerFoot').textContent=!tracks.length?'Müzik klasörlerini kontrol edip sunucuyu yeniden başlat.':radioPlayer.full?'Tam parçaları dinleyebilir ve paketi ödüllerden seçebilirsin.':`Her parçadan ${RADIO_SAMPLE_SEC} saniyelik önizleme • Paket ${formatPoints(pack==='osman'?1000:2000)} puanda açılır`;
   renderRadioTracks();
   if(!tracks.length){$('radioNowTitle').textContent='Parça bulunamadı';return;}
   if(radioPlayer.index<0)playRadioPreview(0);else syncRadioPlayer();
 }
 function closeRadioPlayer(resumeMenu=true){
+  musicPreviewRequest++;
   stopRadioPreview(resumeMenu);radioPlayer.index=-1;
   $('radioPlayer').classList.add('hidden');$('radioPlayer').setAttribute('aria-hidden','true');
 }
@@ -403,27 +426,29 @@ function renderRadioTracks(){
 }
 function syncRadioPlayer(){
   const {index,tracks,audio}=radioPlayer,playing=Boolean(audio&&!audio.paused);
-  $('radioNowTitle').textContent=index>=0&&tracks[index]?radioTrackTitle(tracks[index]):'Bir parça seç';$('radioNowArtist').textContent=index>=0&&tracks[index]?radioTrackArtist(tracks[index]):RADIO_ARTIST;
+  $('radioNowTitle').textContent=index>=0&&tracks[index]?radioTrackTitle(tracks[index]):'Bir parça seç';$('radioNowArtist').textContent=index>=0&&tracks[index]?radioTrackArtist(tracks[index]):radioPlayer.pack==='pirates'?'Karayip Korsanları Film Müziği':RADIO_ARTIST;
   $('radioPlay').innerHTML=playing?RADIO_ICONS.pause:RADIO_ICONS.play;$('radioPlay').setAttribute('aria-label',playing?'Duraklat':'Oynat');
   $('radioPlayer').classList.toggle('playing',playing);
   $('radioTrackList').querySelectorAll('.radio-track').forEach(button=>{const active=Number(button.dataset.index)===index;button.classList.toggle('active',active);button.classList.toggle('playing',active&&playing);});
 }
 function updateRadioProgress(){
   const {audio}=radioPlayer;if(!audio)return;
-  const elapsed=Math.min(RADIO_SAMPLE_SEC,Math.max(0,audio.currentTime-radioPlayer.start));
-  $('radioBarFill').style.width=`${elapsed/RADIO_SAMPLE_SEC*100}%`;$('radioTimeNow').textContent=formatClock(elapsed);
-  if(radioPlayer.ready&&elapsed>=RADIO_SAMPLE_SEC){radioPlayer.index<radioPlayer.tracks.length-1?playRadioPreview(radioPlayer.index+1):stopRadioPreview(false,true);return;}
+  const limit=radioPlayer.full&&Number.isFinite(audio.duration)?audio.duration:RADIO_SAMPLE_SEC;
+  const elapsed=Math.min(limit,Math.max(0,audio.currentTime-radioPlayer.start));
+  $('radioBarFill').style.width=`${limit?elapsed/limit*100:0}%`;$('radioTimeNow').textContent=formatClock(elapsed);$('radioTimeTotal').textContent=formatClock(limit);
+  if(!radioPlayer.full&&radioPlayer.ready&&elapsed>=RADIO_SAMPLE_SEC){radioPlayer.index<radioPlayer.tracks.length-1?playRadioPreview(radioPlayer.index+1):stopRadioPreview(false,true);return;}
   if(!audio.paused)radioPlayer.raf=requestAnimationFrame(updateRadioProgress);
 }
 function playRadioPreview(index){
   const {tracks}=radioPlayer;if(!tracks.length)return;
   if(state.muted){toast('Önce oyun seslerini açmalısın.');return;}
   stopRadioPreview(false);index=(index+tracks.length)%tracks.length;radioPlayer.index=index;state.menuAudio?.pause();
-  const audio=new Audio(`/music/${tracks[index].split('/').map(encodeURIComponent).join('/')}`);audio.preload='auto';audio.volume=.55;
+  const audio=new Audio(`/music/${tracks[index].split('/').map(encodeURIComponent).join('/')}`);audio.preload='auto';audio.volume=state.muted?0:.55*musicVolume();
   Object.assign(radioPlayer,{audio,start:0,ready:false});
   audio.addEventListener('loadedmetadata',()=>{
-    if(audio.duration>RADIO_SAMPLE_SEC*3)audio.currentTime=Math.min(45,audio.duration*.3);
+    if(!radioPlayer.full&&audio.duration>RADIO_SAMPLE_SEC*3)audio.currentTime=Math.min(45,audio.duration*.3);
     radioPlayer.start=audio.currentTime;
+    $('radioTimeTotal').textContent=formatClock(radioPlayer.full?audio.duration:RADIO_SAMPLE_SEC);
   },{once:true});
   audio.addEventListener('playing',()=>{if(radioPlayer.audio!==audio)return;radioPlayer.ready=true;cancelAnimationFrame(radioPlayer.raf);updateRadioProgress();syncRadioPlayer();});
   audio.addEventListener('pause',()=>{if(radioPlayer.audio===audio)syncRadioPlayer();});
@@ -446,7 +471,8 @@ function stopRadioPreview(resumeMenu=true,keepTrack=false){
 function seekRadioPreview(event){
   const {audio}=radioPlayer;if(!audio||!radioPlayer.ready)return;
   const rect=$('radioBar').getBoundingClientRect(),ratio=Math.min(.98,Math.max(0,(event.clientX-rect.left)/rect.width));
-  audio.currentTime=radioPlayer.start+ratio*RADIO_SAMPLE_SEC;updateRadioProgress();
+  const limit=radioPlayer.full&&Number.isFinite(audio.duration)?audio.duration:RADIO_SAMPLE_SEC;
+  audio.currentTime=radioPlayer.start+ratio*limit;updateRadioProgress();
 }
 $('radioPlay').addEventListener('click',toggleRadioPlay);
 $('radioPrev').addEventListener('click',()=>playRadioPreview(radioPlayer.index-1));
@@ -645,7 +671,7 @@ function categoryPath(){const nodes=[];let siblings=CATEGORY_TREE;for(const id o
 function randomLeaf(nodes,prefix=[]){const node=nodes[Math.floor(Math.random()*nodes.length)];const path=[...prefix,node];return node.children?.length?randomLeaf(node.children,path):path;}
 /* Yanlışlarım */
 const mistakeKey=q=>`${q.category}|${q.text}`;
-function readMistakes(){try{const list=JSON.parse(localStorage.getItem('harfharf-mistakes')||'[]');return Array.isArray(list)?list:[];}catch{return[];}}
+function readMistakes(){try{const list=JSON.parse(localStorage.getItem('harfharf-mistakes')||'[]');return Array.isArray(list)?list.filter(q=>validQuizChoices(q.letter,q.options,q.answer)):[];}catch{return[];}}
 function recordMistake(q){const key=mistakeKey(q),list=readMistakes().filter(item=>item.k!==key);list.unshift({k:key,letter:q.letter,text:q.text,options:q.options,answer:q.answer,category:q.category});localStorage.setItem('harfharf-mistakes',JSON.stringify(list.slice(0,200)));}
 function clearMistake(q){const key=mistakeKey(q),list=readMistakes(),next=list.filter(item=>item.k!==key);if(next.length!==list.length)localStorage.setItem('harfharf-mistakes',JSON.stringify(next));}
 /* Jokerler */
@@ -681,7 +707,8 @@ async function buildDailyQuestions(){
   const banks=(await Promise.all(sources.map(async([promise,label])=>({bank:await promise,label})))).filter(({bank})=>['kolay','orta','zor'].every(key=>Array.isArray(bank?.[key])&&bank[key].length===ALPHABET.length));
   if(!banks.length)return null;
   const random=seededRandom(`zeno-${dateKey()}`);
-  return ALPHABET.map((_,index)=>{const {bank,label}=banks[Math.floor(random()*banks.length)],rows=bank[['kolay','orta','zor'][Math.min(2,Math.floor(index/10))]];return normalizeFilmQuestion(rows[index],rows,label);});
+  try{return ALPHABET.map((_,index)=>{const {bank,label}=banks[Math.floor(random()*banks.length)],rows=bank[['kolay','orta','zor'][Math.min(2,Math.floor(index/10))]];return normalizeFilmQuestion(rows[index],rows,label);});}
+  catch(error){console.error(error);return null;}
 }
 function completeDaily(){
   const daily=readDaily(),today=dateKey(),streak=daily.last===prevDateKey()?(daily.streak||0)+1:1,bonus=dailyBonus(streak),days={...(daily.days||{}),[today]:{correct:state.correct}},kept={};
@@ -725,13 +752,18 @@ function renderCategoryPicker(){
 function openCategoryPicker(){endStoryRun();playZenoMenuMusic();setActiveLobbyTab('navCategories');state.selectionPath=[];state.selectionLabels=[];state.theme='general';applyTheme();showHubScreen('selectionScreen');renderCategoryPicker();window.scrollTo(0,0);}
 function selectCategory(node){const path=[...categoryPath(),node];if(node.children?.length){state.selectionPath=path.map(item=>item.id);state.theme=path[0].theme||THEMES[({media:'cinema',general:'general',music:'music',sport:'sport'})[path[0].id]].class;applyTheme();renderCategoryPicker();window.scrollTo(0,0);return;}startSelectedGame(path);}
 function startRandomCategory(){const path=randomLeaf(state.selectionPath.length?categoryPath().at(-1).children:CATEGORY_TREE,state.selectionPath.length?categoryPath():[]);startSelectedGame(path);}
+function validQuizChoices(letter,options,answer){
+  const upper=value=>String(value||'').trim().toLocaleUpperCase('tr-TR');
+  return ALPHABET.includes(letter)&&Array.isArray(options)&&options.length===4&&
+    Number.isInteger(answer)&&answer>=0&&answer<4&&new Set(options.map(upper)).size===4&&
+    options.every(value=>typeof value==='string'&&(letter==='Ğ'?upper(value).includes('Ğ'):upper(value).startsWith(letter)));
+}
 function normalizeFilmQuestion(item,rows=[],category='Dizi & Film'){
-  const answer=String(item.dogru_cevap||'').trim(),options=[...new Set((item.secenekler||[]).map(value=>String(value).trim()).filter(Boolean))].filter(value=>value!==answer).slice(0,3);
-  options.push(answer);
-  const pool=[...new Set(rows.flatMap(row=>[...(row.secenekler||[]),row.dogru_cevap].map(value=>String(value||'').trim()).filter(Boolean)))];
-  for(const distractor of shuffle(pool)){if(options.length===4)break;if(!options.includes(distractor))options.push(distractor);}
-  let fallback=1;while(options.length<4){const distractor=`Diğer cevap ${fallback++}`;if(!options.includes(distractor))options.push(distractor);}
-  return{letter:item.harf,text:item.soru,options,answer:options.indexOf(answer),category};
+  const upper=value=>String(value||'').trim().toLocaleUpperCase('tr-TR');
+  const options=(item.secenekler||[]).map(value=>String(value).trim());
+  const answer=options.findIndex(value=>upper(value)===upper(item.dogru_cevap));
+  if(!item.soru?.trim()||!validQuizChoices(item.harf,options,answer))throw new Error('Geçersiz soru seçenekleri');
+  return{letter:item.harf,text:item.soru,options,answer,category};
 }
 async function startSelectedGame(path){
   if(state.gameStartPending)return;stopMenuMusic();state.gameStartPending=true;state.mode=state.story?'story':'free';state.freePlay=!state.story;
@@ -759,17 +791,17 @@ async function startSelectedGame(path){
     }
     state.musicTracks=await loadGameMusic();
     beginMusicIntro();
-  }finally{state.gameStartPending=false;}
+  }catch(error){console.error(error);toast('Soru seti yüklenemedi.');}finally{state.gameStartPending=false;}
 }
 function beginMusicIntro(){
-  clearTimeout(state.musicIntroTimer);clearInterval(state.musicCountdownTimer);state.musicCountdownTimer=null;state.musicIntroActive=true;$('selectionScreen').classList.add('hidden');
+  clearTimeout(state.musicIntroTimer);clearInterval(state.musicCountdownTimer);state.musicCountdownTimer=null;state.musicIntroActive=true;state.musicCountdownStarted=false;$('selectionScreen').classList.add('hidden');
   prepareCountdownAudio();
   const track=pickBackgroundTrack(),title=track?(TRACK_TITLES[track]||track.split('/').at(-1).replace(/\.mp3$/i,'')):'Bu oyun için müzik eklenmedi';
-  $('musicIntroTitle').textContent=title;$('musicPoster').dataset.track=track||'';$('posterEmblem').textContent=track?.includes('Hekimoğlu.mp3')?'⚔':track?.includes('Nihavend Longa.mp3')?'❋':'✦';const nowPlaying=document.querySelector('.music-now-playing');if(nowPlaying)nowPlaying.innerHTML=`<i></i> ${track?'ŞİMDİ ÇALIYOR':'MÜZİK BEKLENİYOR'}`;
+  $('musicIntroTitle').textContent=title;$('musicPoster').dataset.track=track||'';$('posterEmblem').textContent=track?.includes('Hekimoğlu.mp3')?'⚔':track?.includes('Nihavend Longa.mp3')?'❋':'✦';const nowPlaying=document.querySelector('.music-now-playing');if(nowPlaying)nowPlaying.innerHTML=`<i></i> ${track?'SIRADAKİ PARÇA':'MÜZİK BEKLENİYOR'}`;
   const countdown=$('musicCountdown');countdown.textContent='';countdown.classList.add('waiting');$('musicIntroCaption').textContent=track?'BİRAZDAN BAŞLIYOR':'MÜZİK EKLENMEMİŞ';
-  $('musicIntro').classList.remove('hidden');$('musicIntro').setAttribute('aria-hidden','false');if(track)playTrack(track,.38);
+  $('musicIntro').classList.remove('hidden');$('musicIntro').setAttribute('aria-hidden','false');if(track)playTrack(track,.38,true);
   state.musicIntroTimer=setTimeout(()=>{
-    let count=3;countdown.textContent=String(count);countdown.classList.remove('waiting');$('musicIntroCaption').textContent='OYUN BAŞLIYOR';countdown.classList.add('tick');playCountdownTick(count);
+    let count=3;countdown.textContent=String(count);countdown.classList.remove('waiting');$('musicIntroCaption').textContent='OYUN BAŞLIYOR';countdown.classList.add('tick');state.musicCountdownStarted=true;syncBackgroundMusic();if(nowPlaying&&track)nowPlaying.innerHTML='<i></i> ŞİMDİ ÇALIYOR';playCountdownTick(count);
     state.musicCountdownTimer=setInterval(()=>{
       count-=1;
       if(count>0){countdown.textContent=String(count);countdown.classList.remove('tick');void countdown.offsetWidth;countdown.classList.add('tick');playCountdownTick(count);return;}
@@ -829,7 +861,7 @@ function renderQuestion(){
   if(state.index>=state.questions.length){finishGame();return;}
   stopTimer();state.locked=false;state.jokerUsed={};resetTimerUi();const question=currentQuestion(),letter=question.letter||ALPHABET[state.index],count=4;
   $('activeLetter').textContent=letter;$('questionCount').innerHTML=`${String(state.index+1).padStart(2,'0')} <i>/</i> ${state.questions.length}`;$('questionNumber').textContent=String(state.index+1).padStart(2,'0');
-  $('questionCategory').textContent=question.category.toLocaleUpperCase('tr-TR');$('questionText').textContent=question.text;$('roundScore').innerHTML=roundScoreHtml();
+  $('questionCategory').textContent=question.category.toLocaleUpperCase('tr-TR')+(letter==='Ğ'?' · ŞIKLAR Ğ İÇERİR':'');$('questionText').textContent=question.text;$('roundScore').innerHTML=roundScoreHtml();
   const completedLetters=new Set(state.questions.slice(0,state.index).map(item=>item.letter));
   document.querySelectorAll('.ring-letter').forEach((el,i)=>{el.classList.toggle('done',completedLetters.has(ALPHABET[i]));el.classList.toggle('current',ALPHABET[i]===letter);});
   const circumference=2*Math.PI*132;$('ringProgress').style.strokeDashoffset=String(circumference*(1-state.index/state.questions.length));
@@ -1001,7 +1033,38 @@ document.querySelectorAll('#motionGroup button').forEach(button=>button.addEvent
 $('clearMistakesBtn').addEventListener('click',()=>{if(!readMistakes().length)return;if(!confirm('Yanlışlarım listesi temizlensin mi?'))return;localStorage.removeItem('harfharf-mistakes');syncSettingsExtras();toast('Yanlışlarım temizlendi');});
 $('resetProgressBtn').addEventListener('click',()=>{
   if(!confirm('Tüm ilerlemen silinecek: Harf Yolu, puanlar, ödüller, kazanımlar, jokerler ve geçmiş. Bu işlem geri alınamaz. Devam edilsin mi?'))return;
-  ['harfharf-total','harfharf-history','harfharf-story','harfharf-mistakes','harfharf-jokers','harfharf-daily',STATS_KEY,ACH_KEY,RADIO_KEY,BACKDROP_KEY].forEach(key=>localStorage.removeItem(key));
+  ['harfharf-total','harfharf-history','harfharf-story','harfharf-mistakes','harfharf-jokers','harfharf-daily',STATS_KEY,ACH_KEY,RADIO_KEY,MUSIC_PACK_KEY,BACKDROP_KEY].forEach(key=>localStorage.removeItem(key));
   location.reload();
 });
-playZenoHomeMusic();
+function initializeOpeningScreen(){
+  const screen=$('openingScreen'),progress=$('openingProgress'),percent=$('openingPercent'),status=$('openingStatus');
+  if(!screen||!progress){document.body.classList.remove('opening-active');playZenoHomeMusic();return;}
+  screen.dataset.theme=activeBackdropTheme();
+  const background=[document.querySelector('.topbar'),document.querySelector('main')].filter(Boolean);
+  background.forEach(element=>{element.inert=true;});
+  const setProgress=value=>{
+    progress.style.setProperty('--loading-progress',value+'%');
+    progress.setAttribute('aria-valuenow',String(value));
+    if(percent)percent.textContent=value+'%';
+  };
+  setProgress(70);
+  let finished=false,timeout;
+  const finish=()=>{
+    if(finished)return;
+    finished=true;clearTimeout(timeout);window.removeEventListener('load',finish);
+    setProgress(100);if(status)status.textContent='Hazır';
+    const delay=Math.max(0,350-performance.now());
+    setTimeout(()=>{
+      screen.classList.add('opening-finished');
+      setTimeout(()=>{
+        screen.hidden=true;document.body.classList.remove('opening-active');
+        background.forEach(element=>{element.inert=false;});
+        playZenoHomeMusic();
+      },200);
+    },delay);
+  };
+  timeout=setTimeout(finish,4000);
+  if(document.readyState==='complete')finish();
+  else window.addEventListener('load',finish,{once:true});
+}
+initializeOpeningScreen();

@@ -2,529 +2,964 @@
   "kolay": [
     {
       "harf": "A",
-      "soru": "Şener Şen'in 'Züğürt Ağa' filminde ağalık yaptığı köyün adı nedir?",
-      "dogru_cevap": "Aşağı Mışkı",
-      "secenekler": ["Aşağı Mışkı", "Alacalı", "Akçakavak", "Altınova"]
+      "soru": "Atıf Yılmaz’ın yönettiği, Müjde Ar’ın başrolünde oynadığı 1985 yapımı filmin adı nedir?",
+      "dogru_cevap": "Adı Vasfiye",
+      "secenekler": [
+        "Adı Vasfiye",
+        "Aşk-ı Memnu",
+        "Akasya Durağı",
+        "Arka Sokaklar"
+      ]
     },
     {
       "harf": "B",
-      "soru": "Türkan Şoray'ın oynadığı ve 'Sevgi neydi? Sevgi iyilikti, dostluktu, sevgi emekti' repliğiyle hafızalara kazınan film hangisidir?",
-      "dogru_cevap": "Selvi Boylum Al Yazmalım",
-      "secenekler": ["Selvi Boylum Al Yazmalım", "Buzdan Gözler", "Bir Yudum Sevgi", "Benim Sinemalarım"]
+      "soru": "Yaşar Usta’nın “Sana iki çift lafım var” sözleriyle hatırlanan 1975 yapımı film hangisidir?",
+      "dogru_cevap": "Bizim Aile",
+      "secenekler": [
+        "Bizim Aile",
+        "Bir Yudum Sevgi",
+        "Behzat Ç.",
+        "Bahar"
+      ]
     },
     {
       "harf": "C",
-      "soru": "Hababam Sınıfı serisinde Kemal Sunal'ın canlandırdığı İnek Şaban karakterinin en yakın arkadaşlarından biri olan, Halit Akçatepe'nin hayat verdiği karakterin adı nedir?",
-      "dogru_cevap": "Güdük Necmi",
-      "secenekler": ["Cevat", "Cabbar", "Cemil", "Cihan"]
+      "soru": "Dünyayı Kurtaran Adam filminde Murat karakterini canlandıran oyuncu kimdir?",
+      "dogru_cevap": "Cüneyt Arkın",
+      "secenekler": [
+        "Cemil",
+        "Cüneyt Arkın",
+        "Cevat",
+        "Cabbar"
+      ]
     },
     {
       "harf": "Ç",
-      "soru": "Kemal Sunal'ın oynadığı 'Çöpçüler Kralı' filminde Şener Şen hangi mesleği yapmaktadır?",
-      "dogru_cevap": "Çavuş (Zabıta Amiri)",
-      "secenekler": ["Çavuş (Zabıta Amiri)", "Çöpçü", "Çaycı", "Çilingir"]
+      "soru": "Şener Şen’in zabıta amirini, Kemal Sunal’ın çöpçü Apti’yi oynadığı film hangisidir?",
+      "dogru_cevap": "Çöpçüler Kralı",
+      "secenekler": [
+        "Çöpçüler Kralı",
+        "Çiçek Abbas",
+        "Çarıklı Milyoner",
+        "Çıplak Vatandaş"
+      ]
     },
     {
       "harf": "D",
-      "soru": "Kemal Sunal'ın canlandırdığı Şaban karakterinin, gerçek bir suçluya benzetilerek cezaevinden kaçırıldığı efsane komedi filmi hangisidir?",
+      "soru": "Kemal Sunal’ın Memo’yu oynadığı, Şener Şen’in Sülo rolünde yer aldığı komedi filmi hangisidir?",
       "dogru_cevap": "Davaro",
-      "secenekler": ["Davaro", "Deli Deli Küpeli", "Doktor Civanım", "Dünyayı Kurtaran Adam"]
+      "secenekler": [
+        "Davaro",
+        "Deli Yürek",
+        "Diriliş: Ertuğrul",
+        "Deha"
+      ]
     },
     {
       "harf": "E",
       "soru": "1996 yapımı, başrollerini Şener Şen ve Uğur Yücel'in paylaştığı, Türk sinemasının dönüm noktalarından sayılan kült film hangisidir?",
       "dogru_cevap": "Eşkıya",
-      "secenekler": ["Eşkıya", "Eylül Fırtınası", "Erkek Güzeli Sefil Bilo", "Evdeki Yabancı"]
+      "secenekler": [
+        "Eşkıya",
+        "Ezel",
+        "Ekmek Teknesi",
+        "Erkenci Kuş"
+      ]
     },
     {
       "harf": "F",
-      "soru": "Kemal Sunal'ın 'Tosun Paşa' filminde, Tellioğulları ve Seferoğulları ailelerinin elde etmek için yarıştığı, İskenderiye'nin en güzel kızının adı nedir?",
-      "dogru_cevap": "Leyla",
-      "secenekler": ["Fatma", "Feride", "Fikriye", "Fatoş"]
+      "soru": "Kibar Feyzo filminde Kemal Sunal’ın canlandırdığı karakterin adı nedir?",
+      "dogru_cevap": "Feyzo",
+      "secenekler": [
+        "Fikriye",
+        "Feyzo",
+        "Fatma",
+        "Feride"
+      ]
     },
     {
       "harf": "G",
-      "soru": "Sadri Alışık'ın 'Turist Ömer' karakterinin ilk kez göründüğü 1964 yapımı filmin adı nedir?",
-      "dogru_cevap": "Gözleri Ömre Bedel",
-      "secenekler": ["Gözleri Ömre Bedel", "Garip", "Gırgıriye", "Gelin"]
+      "soru": "Lütfi Ömer Akad’ın Anadolu üçlemesinin 1973 tarihli ilk filmi hangisidir?",
+      "dogru_cevap": "Gelin",
+      "secenekler": [
+        "Gelin",
+        "Gırgıriye",
+        "Gönül Dağı",
+        "Gibi"
+      ]
     },
     {
       "harf": "Ğ",
-      "soru": "Türkçede 'Ğ' harfiyle başlayan bir kelime bulunmadığı için bu harf özelinde, 'Ağa' karakterleriyle özdeşleşmiş Şener Şen'in oynadığı filmlerden biri hangisidir?",
-      "dogru_cevap": "Ağa (Züğürt Ağa)",
-      "secenekler": ["Ağa (Züğürt Ağa)", "Ağustos Böceği", "Ağız", "Ağrı"]
+      "soru": "İçinde “Ğ” geçen cevap. Mustafa Altıoklar’ın Metin Kaçan’ın romanından uyarladığı 1997 yapımı filmin adı nedir?",
+      "dogru_cevap": "Ağır Roman",
+      "secenekler": [
+        "Ağır Roman",
+        "Yağmur Adam",
+        "Dağ",
+        "Dağ II"
+      ]
     },
     {
       "harf": "H",
       "soru": "Rıfat Ilgaz'ın eserinden uyarlanan, Ertem Eğilmez'in yönettiği ve Türk sinemasının en sevilen okul komedisi serisinin adı nedir?",
       "dogru_cevap": "Hababam Sınıfı",
-      "secenekler": ["Hababam Sınıfı", "Hanım", "Hazım", "Hızlı Yaşayanlar"]
+      "secenekler": [
+        "Hababam Sınıfı",
+        "Hababam Sınıfı Sınıfta Kaldı",
+        "Hoppers",
+        "House of the Dragon"
+      ]
     },
     {
       "harf": "I",
-      "soru": "Şener Şen'in 'Züğürt Ağa' filminde köyü satıp İstanbul'a göç ettikten sonra seyyar satıcılık yaparken bağırdığı sebze hangisidir?",
-      "dogru_cevap": "Domates",
-      "secenekler": ["Ispanak", "Islama", "Izgara", "Ihlamur"]
+      "soru": "Yılanların Öcü filminde Aliye Rona’nın canlandırdığı, Kara Bayram’ın annesinin adı nedir?",
+      "dogru_cevap": "Irazca",
+      "secenekler": [
+        "Izgara",
+        "Irazca",
+        "Ispanak",
+        "Islama"
+      ]
     },
     {
       "harf": "İ",
-      "soru": "Kemal Sunal ve Halit Akçatepe'nin başrollerini paylaştığı, iki kafadarın İstanbul'a çalışmaya gidişini anlatan 1974 yapımı klasik film hangisidir?",
+      "soru": "Kemal Sunal’ın İbo’yu, Halit Akçatepe’nin Güllüşah’ı oynadığı filmin adı nedir?",
       "dogru_cevap": "İbo ile Güllüşah",
-      "secenekler": ["İbo ile Güllüşah", "İnek Şaban", "İffet", "İyi Aile Çocuğu"]
+      "secenekler": [
+        "İbo ile Güllüşah",
+        "İkinci Bahar",
+        "İstanbullu Gelin",
+        "İçerde"
+      ]
     },
     {
       "harf": "J",
-      "soru": "Yeşilçam'ın ünlü jönlerinden Cüneyt Arkın'ın canlandırdığı ve tek başına orduları yendiği tarihi kahramanlardan biri hangisidir?",
-      "dogru_cevap": "Malkoçoğlu",
-      "secenekler": ["Jandarma", "Jön", "Japon", "Jale"]
+      "soru": "Bir filmin başında veya sonunda yapım ekibinin adlarının gösterildiği bölüme ne denir?",
+      "dogru_cevap": "Jenerik",
+      "secenekler": [
+        "Jenerik",
+        "Jön",
+        "Jüri",
+        "Jübile"
+      ]
     },
     {
       "harf": "K",
-      "soru": "Kemal Sunal'ın 'Kapıcılar Kralı' filminde canlandırdığı, apartman sakinlerini parmağında oynatan kurnaz kapıcının adı nedir?",
-      "dogru_cevap": "Seyit",
-      "secenekler": ["Kazım", "Kemal", "Kadir", "Kamil"]
+      "soru": "Kemal Sunal’ın Feyzo’yu, Şener Şen’in Maho Ağa’yı canlandırdığı film hangisidir?",
+      "dogru_cevap": "Kibar Feyzo",
+      "secenekler": [
+        "Kibar Feyzo",
+        "Kurtlar Vadisi",
+        "Kara Şimşek",
+        "Kiralık Aşk"
+      ]
     },
     {
       "harf": "L",
-      "soru": "Yeşilçam filmlerinde 'Kötü Kadın' rolleriyle tanınan ve özellikle 'Süt Kardeşler'deki rolüyle hatırlanan karakter oyuncusu kimdir?",
-      "dogru_cevap": "Leman Çıdamlı",
-      "secenekler": ["Leman Çıdamlı", "Lale Oraloğlu", "Leyla Sayar", "Leman Akçatepe"]
+      "soru": "Gelin, Düğün ve Diyet filmlerinden oluşan üçlemeyi yöneten sinemacı kimdir?",
+      "dogru_cevap": "Lütfi Ömer Akad",
+      "secenekler": [
+        "Leyla Sayar",
+        "Lütfi Ömer Akad",
+        "Leman Çıdamlı",
+        "Lale Oraloğlu"
+      ]
     },
     {
       "harf": "M",
-      "soru": "Cüneyt Arkın'ın başrolünde oynadığı, efsanevi Türk savaşçı karakterlerinden biri olan ve filmleri seri halinde çekilen kahraman kimdir?",
-      "dogru_cevap": "Malkoçoğlu",
-      "secenekler": ["Malkoçoğlu", "Murat", "Mete", "Mehmet"]
+      "soru": "Yavuz Turgul’un yönettiği, Şener Şen’in bir müzik yapımcısını canlandırdığı 1987 yapımı film hangisidir?",
+      "dogru_cevap": "Muhsin Bey",
+      "secenekler": [
+        "Muhsin Bey",
+        "Mavi Ay",
+        "Mucize Doktor",
+        "Muhteşem Yüzyıl"
+      ]
     },
     {
       "harf": "N",
-      "soru": "Ertem Eğilmez'in yönettiği 'Neşeli Günler' filminde Münir Özkul ve Adile Naşit'in canlandırdığı karakterler ne satarak geçimlerini sağlarlar?",
-      "dogru_cevap": "Turşu",
-      "secenekler": ["Nohut", "Nar Ekşisi", "Nane Şekeri", "Nargile"]
+      "soru": "Turşu suyu yüzünden ayrılan bir ailenin anlatıldığı, Münir Özkul ve Adile Naşit’in oynadığı film hangisidir?",
+      "dogru_cevap": "Neşeli Günler",
+      "secenekler": [
+        "Neşeli Günler",
+        "Nomadland",
+        "Network",
+        "Natural Born Killers"
+      ]
     },
     {
       "harf": "O",
-      "soru": "Adile Naşit'in 'Hababam Sınıfı'nda canlandırdığı ve zil çalan okul hizmetlisi karakterinin adı nedir?",
-      "dogru_cevap": "Hafize Ana",
-      "secenekler": ["Osman", "Orhan", "Oğuz", "Oktay"]
+      "soru": "Kemal Sunal’ın bir fabrikada çalışan Şaban’ı canlandırdığı 1984 yapımı komedi filmi hangisidir?",
+      "dogru_cevap": "Orta Direk Şaban",
+      "secenekler": [
+        "Orta Direk Şaban",
+        "Oppenheimer",
+        "Ozark",
+        "Oz"
+      ]
     },
     {
       "harf": "Ö",
-      "soru": "Sadri Alışık'ın hayat verdiği, selamı ve neşesiyle Türk sinemasına damga vuran efsanevi sokak adamı karakterinin adı nedir?",
-      "dogru_cevap": "Turist Ömer",
-      "secenekler": ["Ömer", "Özgür", "Özdemir", "Önder"]
+      "soru": "Anayurt Oteli filminin yönetmeni kimdir?",
+      "dogru_cevap": "Ömer Kavur",
+      "secenekler": [
+        "Özdemir",
+        "Ömer Kavur",
+        "Ömer",
+        "Özgür"
+      ]
     },
     {
       "harf": "P",
-      "soru": "Şener Şen'in 'Züğürt Ağa' filminde İstanbul'da domates satarken bağırarak satış yaptığı diğer meşhur ürün hangisidir?",
-      "dogru_cevap": "Limon",
-      "secenekler": ["Patates", "Patlıcan", "Pırasa", "Peynir"]
+      "soru": "Kemal Sunal’ın köyünde petrol bulan bir karakteri canlandırdığı 1978 yapımı film hangisidir?",
+      "dogru_cevap": "Petrol Kralları",
+      "secenekler": [
+        "Petrol Kralları",
+        "Payitaht Abdülhamid",
+        "Peaky Blinders",
+        "Prison Break"
+      ]
     },
     {
       "harf": "R",
-      "soru": "Metin Akpınar ve Zeki Alasya'nın efsanevi komedi ikilisi olarak oynadıkları, 'Köyden İndim Şehire' filminde gömü bulan kardeşlerden birinin adı nedir?",
-      "dogru_cevap": "Saffet",
-      "secenekler": ["Recep", "Rıfat", "Ramazan", "Rüştü"]
+      "soru": "Hababam Sınıfı’nın uyarlandığı eserin yazarı kimdir?",
+      "dogru_cevap": "Rıfat Ilgaz",
+      "secenekler": [
+        "Recep",
+        "Rıfat",
+        "Ramazan",
+        "Rıfat Ilgaz"
+      ]
     },
     {
       "harf": "S",
-      "soru": "Kemal Sunal'ın başrolünde oynadığı ve bir askerin köye dönüşünde başından geçen komik olayları anlatan 1977 yapımı film hangisidir?",
-      "dogru_cevap": "Süt Kardeşler",
-      "secenekler": ["Süt Kardeşler", "Sakar Şakir", "Salako", "Sahte Kabadayı"]
+      "soru": "Türkan Şoray ve Kadir İnanır’ın Asya ile İlyas’ı oynadığı filmin adı nedir?",
+      "dogru_cevap": "Selvi Boylum Al Yazmalım",
+      "secenekler": [
+        "Selvi Boylum Al Yazmalım",
+        "Sen Anlat Karadeniz",
+        "Sadakatsiz",
+        "Seinfeld"
+      ]
     },
     {
       "harf": "Ş",
-      "soru": "Kemal Sunal ile özdeşleşen ve Türk sinemasının en ikonik komedi karakterlerinden biri olan saf ama iyi kalpli karakterin adı nedir?",
-      "dogru_cevap": "Şaban",
-      "secenekler": ["Şaban", "Şakir", "Şenol", "Şefik"]
+      "soru": "Züğürt Ağa filminde ağayı canlandıran oyuncu kimdir?",
+      "dogru_cevap": "Şener Şen",
+      "secenekler": [
+        "Şenol",
+        "Şener Şen",
+        "Şaban",
+        "Şakir"
+      ]
     },
     {
       "harf": "T",
       "soru": "Şener Şen ve Kemal Sunal'ın oynadığı, iki düşman ailenin 'Yeşil Vadi' için yarıştığı 1976 yapımı tarihi komedi filmi hangisidir?",
       "dogru_cevap": "Tosun Paşa",
-      "secenekler": ["Tosun Paşa", "Tarkan", "Tatar Ramazan", "Turist Ömer"]
+      "secenekler": [
+        "Tosun Paşa",
+        "Tatlı Hayat",
+        "Terzi",
+        "Twin Peaks"
+      ]
     },
     {
       "harf": "U",
       "soru": "Yılmaz Güney'in hem yazıp yönettiği hem de başrolünü oynadığı, 1970 yapımı ve Türk sinemasında gerçekçilik akımının başlangıcı sayılan film hangisidir?",
       "dogru_cevap": "Umut",
-      "secenekler": ["Umut", "Uçurtmayı Vurmasınlar", "Uzlaşma", "Umutsuzlar"]
+      "secenekler": [
+        "Umut",
+        "Uçurtmayı Vurmasınlar",
+        "Ulan İstanbul",
+        "Unforgiven"
+      ]
     },
     {
       "harf": "Ü",
-      "soru": "Münir Özkul, Adile Naşit, Şener Şen ve Tarık Akan'ın rol aldığı, aile sıcaklığını anlatan 'Bizim Aile' filminde Münir Özkul'un oynadığı karakterin mesleği nedir?",
-      "dogru_cevap": "Usta (İşçi)",
-      "secenekler": ["Ütücü", "Üretici", "Üstçavuş", "Ünlü"]
+      "soru": "Memduh Ün’ün 1958’de yönettiği, üç yoksul arkadaşın görme engelli bir genç kadına yardım ettiği filmin adı nedir?",
+      "dogru_cevap": "Üç Arkadaş",
+      "secenekler": [
+        "Üç Arkadaş",
+        "Üç Kız Kardeş",
+        "Üç Kuruş",
+        "Üvey Baba"
+      ]
     },
     {
       "harf": "V",
-      "soru": "Reşat Nuri Güntekin'in aynı adlı eserinden uyarlanan, Aydan Şener'in Feride'yi canlandırdığı efsanevi dizi ve film hangisidir?",
-      "dogru_cevap": "Çalıkuşu",
-      "secenekler": ["Vurun Kahpeye", "Vesikalı Yarim", "Vizontele", "Veda"]
+      "soru": "Lütfi Ömer Akad’ın yönettiği, Türkan Şoray ve İzzet Günay’ın başrollerini paylaştığı film hangisidir?",
+      "dogru_cevap": "Vesikalı Yarim",
+      "secenekler": [
+        "Vesikalı Yarim",
+        "Vurun Kahpeye",
+        "Vatanım Sensin",
+        "Venom: Son Dans"
+      ]
     },
     {
       "harf": "Y",
       "soru": "Yılmaz Güney'in senaryosunu yazdığı, Şerif Gören'in yönettiği ve 1982 Cannes Film Festivali'nde Altın Palmiye kazanan başyapıtımız hangisidir?",
       "dogru_cevap": "Yol",
-      "secenekler": ["Yol", "Yılanların Öcü", "Yusuf ile Kenan", "Yılmaz"]
+      "secenekler": [
+        "Yol",
+        "Yaprak Dökümü",
+        "Yargı",
+        "Yasak Elma"
+      ]
     },
     {
       "harf": "Z",
       "soru": "Şener Şen'in canlandırdığı ve köydeki feodal düzenin çöküşünü trajikomik bir dille anlatan 1985 yapımı klasik film hangisidir?",
       "dogru_cevap": "Züğürt Ağa",
-      "secenekler": ["Züğürt Ağa", "Zübük", "Zengin Mutfağı", "Zavallılar"]
+      "secenekler": [
+        "Züğürt Ağa",
+        "Zübük",
+        "Zalim İstanbul",
+        "Zümrüdüanka"
+      ]
     }
   ],
   "orta": [
     {
       "harf": "A",
-      "soru": "Lütfi Ömer Akad'ın yönettiği, Türk sinemasının başyapıtlarından biri olan 'Vesikalı Yarim' filminde Türkan Şoray'ın canlandırdığı karakterin adı nedir?",
-      "dogru_cevap": "Sabiha",
-      "secenekler": ["Ayşe", "Arzu", "Aysel", "Alev"]
+      "soru": "Atıf Yılmaz’ın yönettiği, Müjde Ar’ın başrolünde oynadığı 1985 yapımı filmin adı nedir?",
+      "dogru_cevap": "Adı Vasfiye",
+      "secenekler": [
+        "Adı Vasfiye",
+        "Aşk-ı Memnu",
+        "Akasya Durağı",
+        "Arka Sokaklar"
+      ]
     },
     {
       "harf": "B",
       "soru": "Münir Özkul'un canlandırdığı 'Yaşar Usta'nın, Saim Bey'e karşı 'Bak Beyim, sana iki çift lafım var' diyerek efsaneleştiği 1975 yapımı film hangisidir?",
       "dogru_cevap": "Bizim Aile",
-      "secenekler": ["Bizim Aile", "Banker Bilo", "Büyük Aile", "Benim Ailem"]
+      "secenekler": [
+        "Bizim Aile",
+        "Behzat Ç.",
+        "Bahar",
+        "Bir Yudum Sevgi"
+      ]
     },
     {
       "harf": "C",
-      "soru": "Sadri Alışık'ın 'Ofsayt Osman' karakterini canlandırdığı ve mahkeme sahnesindeki unutulmaz tiradıyla hafızalara kazınan film hangisidir?",
-      "dogru_cevap": "Taçsız Kral",
-      "secenekler": ["Canım Kardeşim", "Cemo", "Cumbadan Rumbaya", "Cemile"]
+      "soru": "Dünyayı Kurtaran Adam filminde Murat karakterini canlandıran oyuncu kimdir?",
+      "dogru_cevap": "Cüneyt Arkın",
+      "secenekler": [
+        "Cüneyt Arkın",
+        "Canım Kardeşim",
+        "Cemo",
+        "Cumbadan Rumbaya"
+      ]
     },
     {
       "harf": "Ç",
-      "soru": "Kemal Sunal'ın başrolünü oynadığı 'Kibar Feyzo' filminde, köyün ağası Maho Ağa'nın köylülerden zorla aldığı haksız ücretin filmdeki karşılığı nedir?",
-      "dogru_cevap": "Çeşme Parası",
-      "secenekler": ["Çeşme Parası", "Çayır Parası", "Çiftlik Vergisi", "Çoban Hakkı"]
+      "soru": "Şener Şen’in zabıta amirini, Kemal Sunal’ın çöpçü Apti’yi oynadığı film hangisidir?",
+      "dogru_cevap": "Çöpçüler Kralı",
+      "secenekler": [
+        "Çöpçüler Kralı",
+        "Çiçek Abbas",
+        "Çarıklı Milyoner",
+        "Çıplak Vatandaş"
+      ]
     },
     {
       "harf": "D",
-      "soru": "Kadir İnanır ve Hülya Koçyiğit'in oynadığı, Kemal Tahir'in eserinden uyarlanan 1973 yapımı film hangisidir?",
-      "dogru_cevap": "Derman",
-      "secenekler": ["Derman", "Düğün", "Diyet", "Düşman"]
+      "soru": "Kemal Sunal’ın Memo’yu oynadığı, Şener Şen’in Sülo rolünde yer aldığı komedi filmi hangisidir?",
+      "dogru_cevap": "Davaro",
+      "secenekler": [
+        "Davaro",
+        "Deli Yürek",
+        "Diriliş: Ertuğrul",
+        "Deha"
+      ]
     },
     {
       "harf": "E",
-      "soru": "Yeşilçam'ın 'Dört Yapraklı Yonca'sından biri olan ve 'Aşk-ı Memnu', 'Gelin', 'Kızım Ayşe' gibi filmlerle tanınan ünlü aktris kimdir?",
-      "dogru_cevap": "Filiz Akın",
-      "secenekler": ["Emel Sayın", "Esin Afşar", "Esmeray", "Ece Uslu"]
+      "soru": "Yavuz Turgul’un yönettiği, Şener Şen ve Uğur Yücel’in başrollerini paylaştığı 1996 yapımı film hangisidir?",
+      "dogru_cevap": "Eşkıya",
+      "secenekler": [
+        "Eşkıya",
+        "Ezel",
+        "Ekmek Teknesi",
+        "Erkenci Kuş"
+      ]
     },
     {
       "harf": "F",
-      "soru": "Kemal Sunal'ın canlandırdığı 'Kibar Feyzo' filminde, Feyzo'nun sevdiği ve başlık parası biriktirmek için şehre gittiği kızın adı nedir?",
-      "dogru_cevap": "Gülo",
-      "secenekler": ["Fatma", "Fidan", "Fadik", "Feriye"]
+      "soru": "Kibar Feyzo filminde Kemal Sunal’ın canlandırdığı karakterin adı nedir?",
+      "dogru_cevap": "Feyzo",
+      "secenekler": [
+        "Feyzo",
+        "Fatma",
+        "Fidan",
+        "Fadik"
+      ]
     },
     {
       "harf": "G",
-      "soru": "Ertem Eğilmez'in yönettiği, 1978 yapımı 'Neşeli Günler' filminde Münir Özkul'un canlandırdığı turşucu karakterinin adı nedir?",
-      "dogru_cevap": "Kazım",
-      "secenekler": ["Gaffur", "Galip", "Gündüz", "Gürkan"]
+      "soru": "Lütfi Ömer Akad’ın Anadolu üçlemesinin 1973 tarihli ilk filmi hangisidir?",
+      "dogru_cevap": "Gelin",
+      "secenekler": [
+        "Gelin",
+        "Gırgıriye",
+        "Gönül Dağı",
+        "Gibi"
+      ]
     },
     {
       "harf": "Ğ",
-      "soru": "Türkçede 'Ğ' ile başlayan kelime olmadığı için, 'Ağır' kelimesi içeren ve Cholpan İlhan ile Sadri Alışık'ın oynadığı film hangisidir?",
+      "soru": "İçinde “Ğ” geçen cevap. Mustafa Altıoklar’ın Metin Kaçan’ın romanından uyarladığı 1997 yapımı filmin adı nedir?",
       "dogru_cevap": "Ağır Roman",
-      "secenekler": ["Ağır Roman", "Ağır İşler", "Ağır Abi", "Ağır Ceza"]
+      "secenekler": [
+        "Ağır Roman",
+        "Yağmur Adam",
+        "Dağ",
+        "Dağ II"
+      ]
     },
     {
       "harf": "H",
-      "soru": "Şener Şen ve İlyas Salman'ın başrollerini paylaştığı, 'Şekerpare' filminde Şener Şen'in canlandırdığı rüşvetçi karakol komiserinin adı nedir?",
-      "dogru_cevap": "Ziver",
-      "secenekler": ["Hüsnü", "Hasan", "Halil", "Hamdi"]
+      "soru": "Rıfat Ilgaz’ın eserinden uyarlanan, Ertem Eğilmez’in yönettiği okul komedisinin adı nedir?",
+      "dogru_cevap": "Hababam Sınıfı",
+      "secenekler": [
+        "Hababam Sınıfı",
+        "Hababam Sınıfı Sınıfta Kaldı",
+        "Hoppers",
+        "House of the Dragon"
+      ]
     },
     {
       "harf": "I",
-      "soru": "1968 yapımı, başrollerini Türkan Şoray ve İzzet Günay'ın paylaştığı 'Vesikalı Yarim' filminin senaryosunu hangi ünlü edebiyatçı yazmıştır?",
-      "dogru_cevap": "Safa Önal",
-      "secenekler": ["Ilgaz", "Işınsu", "Irmak", "Ilhan"]
+      "soru": "Yılanların Öcü filminde Aliye Rona’nın canlandırdığı, Kara Bayram’ın annesinin adı nedir?",
+      "dogru_cevap": "Irazca",
+      "secenekler": [
+        "Irazca",
+        "Ilgaz",
+        "Işınsu",
+        "Irmak"
+      ]
     },
     {
       "harf": "İ",
-      "soru": "İlyas Salman'ın başrolünü oynadığı ve Münih'e giden bir işçinin başından geçenleri anlatan 1980 yapımı film hangisidir?",
-      "dogru_cevap": "İlyas Salman'ın filmi",
-      "secenekler": ["İbo ile Güllüşah", "İnsanlık Suçu", "İntikam", "İyi Günler"]
+      "soru": "Kemal Sunal’ın İbo’yu, Halit Akçatepe’nin Güllüşah’ı oynadığı filmin adı nedir?",
+      "dogru_cevap": "İbo ile Güllüşah",
+      "secenekler": [
+        "İbo ile Güllüşah",
+        "İkinci Bahar",
+        "İstanbullu Gelin",
+        "İçerde"
+      ]
     },
     {
       "harf": "J",
-      "soru": "Yeşilçam'da pek çok filmde 'Polis Amiri' veya 'Jandarma Komutanı' rolleriyle tanınan karakter oyuncusu kimdir?",
-      "dogru_cevap": "Hulusi Kentmen",
-      "secenekler": ["Jülide", "Jale", "Jön", "Jemal"]
+      "soru": "Bir filmin başında veya sonunda oyuncu ve yapım ekibinin adlarının gösterildiği bölümün adı nedir?",
+      "dogru_cevap": "Jenerik",
+      "secenekler": [
+        "Jale",
+        "Jön",
+        "Jenerik",
+        "Jülide"
+      ]
     },
     {
       "harf": "K",
-      "soru": "1974 yapımı 'Köyden İndim Şehire' filminde dört kardeşin define bulup Ankara'ya geldiklerinde altınları bozdurmaya çalıştıkları kuyumcunun adı nedir?",
-      "dogru_cevap": "Ali Rıza Emmi",
-      "secenekler": ["Kazım", "Kamil", "Kemal", "Kadir"]
+      "soru": "Kemal Sunal’ın Feyzo’yu, Şener Şen’in Maho Ağa’yı canlandırdığı film hangisidir?",
+      "dogru_cevap": "Kibar Feyzo",
+      "secenekler": [
+        "Kibar Feyzo",
+        "Kurtlar Vadisi",
+        "Kara Şimşek",
+        "Kiralık Aşk"
+      ]
     },
     {
       "harf": "L",
-      "soru": "Atıf Yılmaz'ın yönettiği, Müjde Ar'ın başrolünü oynadığı ve 1980'lerin kadın temalı en önemli filmlerinden biri olan yapım hangisidir?",
-      "dogru_cevap": "Adı Vasfiye",
-      "secenekler": ["Lale Devri", "Leyla", "Lüküs Hayat", "Lodos"]
+      "soru": "Gelin, Düğün ve Diyet filmlerinden oluşan üçlemeyi yöneten sinemacı kimdir?",
+      "dogru_cevap": "Lütfi Ömer Akad",
+      "secenekler": [
+        "Lütfi Ömer Akad",
+        "Lale Devri",
+        "Leyla",
+        "Lüküs Hayat"
+      ]
     },
     {
       "harf": "M",
-      "soru": "Ertem Eğilmez'in yönettiği 'Mavi Boncuk' filminde, altı kafadarın kaçırdığı ünlü şarkıcıyı canlandıran sanatçı kimdir?",
-      "dogru_cevap": "Emel Sayın",
-      "secenekler": ["Muazzez Abacı", "Müşerref Akay", "Müjde Ar", "Meral Zeren"]
+      "soru": "Yavuz Turgul’un yönettiği, Şener Şen’in bir müzik yapımcısını canlandırdığı 1987 yapımı film hangisidir?",
+      "dogru_cevap": "Muhsin Bey",
+      "secenekler": [
+        "Muhsin Bey",
+        "Mavi Ay",
+        "Mucize Doktor",
+        "Muhteşem Yüzyıl"
+      ]
     },
     {
       "harf": "N",
-      "soru": "Sadri Alışık'ın efsaneleştiği 'Turist Ömer Uzay Yolu'nda' filminde, Uzay Yolu ekibinden hangi ünlü karakterin parodisi yer alır?",
-      "dogru_cevap": "Mr. Spock",
-      "secenekler": ["Nuri", "Necmi", "Nazım", "Niyazi"]
+      "soru": "Turşu suyu yüzünden ayrılan bir ailenin anlatıldığı, Münir Özkul ve Adile Naşit’in oynadığı film hangisidir?",
+      "dogru_cevap": "Neşeli Günler",
+      "secenekler": [
+        "Neşeli Günler",
+        "Nomadland",
+        "Network",
+        "Natural Born Killers"
+      ]
     },
     {
       "harf": "O",
-      "soru": "Kemal Sunal'ın 'Orta Direk Şaban' filminde canlandırdığı karakterin çalıştığı meslek dalı nedir?",
-      "dogru_cevap": "Memur",
-      "secenekler": ["Otomobil Tamircisi", "Orman İşçisi", "Otobüs Şoförü", "Otel Çalışanı"]
+      "soru": "Kemal Sunal’ın bir fabrikada çalışan Şaban’ı canlandırdığı 1984 yapımı komedi filmi hangisidir?",
+      "dogru_cevap": "Orta Direk Şaban",
+      "secenekler": [
+        "Orta Direk Şaban",
+        "Oppenheimer",
+        "Ozark",
+        "Oz"
+      ]
     },
     {
       "harf": "Ö",
-      "soru": "1974 yapımı 'Canım Kardeşim' filminde, lösemi hastası küçük Kahraman'ın son isteği olarak ağabeyinden aldığı eşya nedir?",
-      "dogru_cevap": "Televizyon",
-      "secenekler": ["Önlük", "Öykü Kitabı", "Özgürlük", "Ödül"]
+      "soru": "Anayurt Oteli filminin yönetmeni kimdir?",
+      "dogru_cevap": "Ömer Kavur",
+      "secenekler": [
+        "Ömer Kavur",
+        "Önlük",
+        "Öykü Kitabı",
+        "Özgürlük"
+      ]
     },
     {
       "harf": "P",
-      "soru": "Şener Şen'in canlandırdığı 'Muhsin Bey' filminde, Muhsin Bey'in en büyük tutkusu olan ve evinde dinlediği müzik türü hangisidir?",
-      "dogru_cevap": "Türk Sanat Müziği",
-      "secenekler": ["Pop", "Piyano", "Pavyon Müziği", "Polka"]
+      "soru": "Kemal Sunal’ın köyünde petrol bulan bir karakteri canlandırdığı 1978 yapımı film hangisidir?",
+      "dogru_cevap": "Petrol Kralları",
+      "secenekler": [
+        "Petrol Kralları",
+        "Payitaht Abdülhamid",
+        "Peaky Blinders",
+        "Prison Break"
+      ]
     },
     {
       "harf": "R",
-      "soru": "Türk sinemasının en önemli yönetmenlerinden biri olan ve 'Susuz Yaz', 'Sevmek Zamanı' gibi başyapıtlara imza atan usta yönetmen kimdir?",
-      "dogru_cevap": "Metin Erksan",
-      "secenekler": ["Refik Halit", "Remzi Jöntürk", "Recep Bülbülses", "Rauf Orbay"]
+      "soru": "Hababam Sınıfı’nın uyarlandığı eserin yazarı kimdir?",
+      "dogru_cevap": "Rıfat Ilgaz",
+      "secenekler": [
+        "Remzi Jöntürk",
+        "Recep Bülbülses",
+        "Rıfat Ilgaz",
+        "Refik Halit"
+      ]
     },
     {
       "harf": "S",
-      "soru": "Kartal Tibet'in canlandırdığı ve çizgi romandan sinemaya uyarlanan ünlü Hun savaşçısı karakterinin adı nedir?",
-      "dogru_cevap": "Tarkan",
-      "secenekler": ["Sarp", "Selim", "Sinan", "Savaş"]
+      "soru": "Türkan Şoray ve Kadir İnanır’ın Asya ile İlyas’ı oynadığı filmin adı nedir?",
+      "dogru_cevap": "Selvi Boylum Al Yazmalım",
+      "secenekler": [
+        "Selvi Boylum Al Yazmalım",
+        "Sen Anlat Karadeniz",
+        "Sadakatsiz",
+        "Seinfeld"
+      ]
     },
     {
       "harf": "Ş",
-      "soru": "1983 yapımı 'Şekerpare' filminde, İlyas Salman'ın canlandırdığı ve Şekerpare'ye aşık olan dürüst bekçinin adı nedir?",
-      "dogru_cevap": "Cumali",
-      "secenekler": ["Şakir", "Şaban", "Şevket", "Şinasi"]
+      "soru": "Züğürt Ağa filminde ağayı canlandıran oyuncu kimdir?",
+      "dogru_cevap": "Şener Şen",
+      "secenekler": [
+        "Şener Şen",
+        "Şakir",
+        "Şaban",
+        "Şevket"
+      ]
     },
     {
       "harf": "T",
-      "soru": "Metin Erksan'ın yönettiği, 1964 Berlin Film Festivali'nde Altın Ayı ödülünü kazanan Türk filmi hangisidir?",
-      "dogru_cevap": "Susuz Yaz",
-      "secenekler": ["Tatar Ramazan", "Taçsız Kral", "Toprak Ana", "Tütün Zamanı"]
+      "soru": "Tellioğulları ile Seferoğulları’nın Yeşil Vadi için yarıştığı komedi filmi hangisidir?",
+      "dogru_cevap": "Tosun Paşa",
+      "secenekler": [
+        "Tosun Paşa",
+        "Tatlı Hayat",
+        "Terzi",
+        "Twin Peaks"
+      ]
     },
     {
       "harf": "U",
       "soru": "Tunç Başaran'ın yönettiği ve 1989 yılında küçük bir çocuğun hapishanedeki hayatını anlatan ödüllü film hangisidir?",
       "dogru_cevap": "Uçurtmayı Vurmasınlar",
-      "secenekler": ["Uçurtmayı Vurmasınlar", "Umut", "Uzun İnce Bir Yol", "Umutsuzlar"]
+      "secenekler": [
+        "Uçurtmayı Vurmasınlar",
+        "Umut",
+        "Ulan İstanbul",
+        "Unforgiven"
+      ]
     },
     {
       "harf": "Ü",
-      "soru": "Yılmaz Güney'in senaryosunu yazdığı, 1978 yapımı 'Sürü' filminin yönetmeni kimdir?",
-      "dogru_cevap": "Zeki Ökten",
-      "secenekler": ["Ümit Efekan", "Ülkü Erakalın", "Ünsal Emre", "Ünal Küpeli"]
+      "soru": "Memduh Ün’ün 1958’de yönettiği, üç yoksul arkadaşın görme engelli bir genç kadına yardım ettiği filmin adı nedir?",
+      "dogru_cevap": "Üç Arkadaş",
+      "secenekler": [
+        "Üç Arkadaş",
+        "Üç Kız Kardeş",
+        "Üç Kuruş",
+        "Üvey Baba"
+      ]
     },
     {
       "harf": "V",
       "soru": "Halide Edib Adıvar'ın eserinden uyarlanan ve Hülya Koçyiğit'in Aliye Öğretmen'i canlandırdığı klasik film hangisidir?",
       "dogru_cevap": "Vurun Kahpeye",
-      "secenekler": ["Vurun Kahpeye", "Vesikalı Yarim", "Veda", "Viran"]
+      "secenekler": [
+        "Vurun Kahpeye",
+        "Vesikalı Yarim",
+        "Vatanım Sensin",
+        "Venom: Son Dans"
+      ]
     },
     {
       "harf": "Y",
-      "soru": "Yavuz Turgul'un yönettiği, Şener Şen ve Uğur Yücel'in oynadığı 1987 yapımı başyapıt 'Muhsin Bey'de Şener Şen'in soyadı nedir?",
-      "dogru_cevap": "Kanadıkırık",
-      "secenekler": ["Yılmaz", "Yıldırım", "Yücel", "Yüksel"]
+      "soru": "1982’de Cannes’da Altın Palmiye’yi paylaşan, senaryosunu Yılmaz Güney’in yazdığı film hangisidir?",
+      "dogru_cevap": "Yol",
+      "secenekler": [
+        "Yol",
+        "Yaprak Dökümü",
+        "Yargı",
+        "Yasak Elma"
+      ]
     },
     {
       "harf": "Z",
       "soru": "Aziz Nesin'in aynı adlı romanından uyarlanan, Kemal Sunal'ın düzenbaz bir siyasetçiyi canlandırdığı 1980 yapımı film hangisidir?",
       "dogru_cevap": "Zübük",
-      "secenekler": ["Zübük", "Züğürt Ağa", "Zengin Mutfağı", "Zavallılar"]
+      "secenekler": [
+        "Zübük",
+        "Züğürt Ağa",
+        "Zalim İstanbul",
+        "Zümrüdüanka"
+      ]
     }
   ],
   "zor": [
     {
       "harf": "A",
-      "soru": "Türk sinemasında 'Anadolu Üçlemesi' olarak bilinen 'Gelin', 'Düğün' ve 'Diyet' filmlerinin yönetmeni kimdir?",
-      "dogru_cevap": "Lütfi Ömer Akad",
-      "secenekler": ["Atıf Yılmaz", "Aram Gülyüz", "Ahmet Mekin", "Aydın Sayman"]
+      "soru": "Atıf Yılmaz’ın yönettiği, Müjde Ar’ın başrolünde oynadığı 1985 yapımı filmin adı nedir?",
+      "dogru_cevap": "Adı Vasfiye",
+      "secenekler": [
+        "Adı Vasfiye",
+        "Aşk-ı Memnu",
+        "Akasya Durağı",
+        "Arka Sokaklar"
+      ]
     },
     {
       "harf": "B",
-      "soru": "1966 yapımı 'Hudutların Kanunu' filminin yönetmeni ve aynı zamanda Türk sinemasının ilk kuramcılarından biri olan yönetmen kimdir?",
-      "dogru_cevap": "Lütfi Ömer Akad",
-      "secenekler": ["Bilge Olgaç", "Behlül Dal", "Bülent Oran", "Baha Gelenbevi"]
+      "soru": "Yaşar Usta’nın “Sana iki çift lafım var” sözleriyle hatırlanan 1975 yapımı film hangisidir?",
+      "dogru_cevap": "Bizim Aile",
+      "secenekler": [
+        "Bizim Aile",
+        "Behzat Ç.",
+        "Bahar",
+        "Bir Yudum Sevgi"
+      ]
     },
     {
       "harf": "C",
-      "soru": "Metin Erksan'ın 1965 yapımı 'Sevmek Zamanı' filminde, Halil'in bir kadın portresine aşık olduğu ve başrolünü Müşfik Kenter'in oynadığı kadın karakterin adı nedir?",
-      "dogru_cevap": "Meral",
-      "secenekler": ["Cemile", "Canan", "Ceylan", "Cavidan"]
+      "soru": "Dünyayı Kurtaran Adam filminde Murat karakterini canlandıran oyuncu kimdir?",
+      "dogru_cevap": "Cüneyt Arkın",
+      "secenekler": [
+        "Cemile",
+        "Canan",
+        "Ceylan",
+        "Cüneyt Arkın"
+      ]
     },
     {
       "harf": "Ç",
-      "soru": "1978 yapımı 'Sürü' filminde, Veysikan aşiretinin lideri Hamo'yu canlandıran ve performansıyla uluslararası övgü alan usta oyuncu kimdir?",
-      "dogru_cevap": "Tuncel Kurtiz",
-      "secenekler": ["Çetin Tekindor", "Çolpan İlhan", "Çetin Öner", "Çetin Alp"]
+      "soru": "Şener Şen’in zabıta amirini, Kemal Sunal’ın çöpçü Apti’yi oynadığı film hangisidir?",
+      "dogru_cevap": "Çöpçüler Kralı",
+      "secenekler": [
+        "Çöpçüler Kralı",
+        "Çiçek Abbas",
+        "Çarıklı Milyoner",
+        "Çıplak Vatandaş"
+      ]
     },
     {
       "harf": "D",
-      "soru": "1960 yapımı 'Şoför Nebahat' filminin senaryosunu yazan ve Türk sinemasının en üretken senaristlerinden biri olan isim kimdir?",
-      "dogru_cevap": "Atilla İlhan",
-      "secenekler": ["Duygu Sağıroğlu", "Dursun Akçam", "Dinçer Sümer", "Doğan Hızlan"]
+      "soru": "Kemal Sunal’ın Memo’yu oynadığı, Şener Şen’in Sülo rolünde yer aldığı komedi filmi hangisidir?",
+      "dogru_cevap": "Davaro",
+      "secenekler": [
+        "Davaro",
+        "Deli Yürek",
+        "Diriliş: Ertuğrul",
+        "Deha"
+      ]
     },
     {
       "harf": "E",
-      "soru": "Türk sinemasının 'ilk sesli filmi' olarak kabul edilen ve 1931 yılında Muhsin Ertuğrul tarafından yönetilen film hangisidir?",
-      "dogru_cevap": "İstanbul Sokaklarında",
-      "secenekler": ["Eski Sokaklar", "Efsane İstanbul", "Ekim Fırtınası", "Erkekler"]
+      "soru": "Yavuz Turgul’un yönettiği, Şener Şen ve Uğur Yücel’in başrollerini paylaştığı 1996 yapımı film hangisidir?",
+      "dogru_cevap": "Eşkıya",
+      "secenekler": [
+        "Eşkıya",
+        "Ezel",
+        "Ekmek Teknesi",
+        "Erkenci Kuş"
+      ]
     },
     {
       "harf": "F",
-      "soru": "Halit Refiğ'in yönettiği, 1964 yapımı 'Gurbet Kuşları' filminde Maraş'tan İstanbul'a göç eden ailenin soyadı nedir?",
-      "dogru_cevap": "Bakırcıoğlu",
-      "secenekler": ["Fırıncıoğlu", "Fırat", "Fenerli", "Fehmi"]
+      "soru": "Kibar Feyzo filminde Kemal Sunal’ın canlandırdığı karakterin adı nedir?",
+      "dogru_cevap": "Feyzo",
+      "secenekler": [
+        "Fırıncıoğlu",
+        "Fırat",
+        "Fenerli",
+        "Feyzo"
+      ]
     },
     {
       "harf": "G",
-      "soru": "1963 yapımı 'Acı Hayat' filminde, Türkan Şoray'ın canlandırdığı Nermin karakterinin nişanlısı Mehmet'i hangi aktör oynamıştır?",
-      "dogru_cevap": "Ayhan Işık",
-      "secenekler": ["Göksel Arsoy", "Gökhan Güney", "Güngör Bayrak", "Gürkan Uygun"]
+      "soru": "Lütfi Ömer Akad’ın Anadolu üçlemesinin 1973 tarihli ilk filmi hangisidir?",
+      "dogru_cevap": "Gelin",
+      "secenekler": [
+        "Gelin",
+        "Gırgıriye",
+        "Gönül Dağı",
+        "Gibi"
+      ]
     },
     {
       "harf": "Ğ",
-      "soru": "Türkçede 'Ğ' harfiyle başlayan film olmadığı için, 'Dağ' kelimesini içeren ve Atıf Yılmaz'ın yönettiği 1957 yapımı klasik film hangisidir?",
-      "dogru_cevap": "Dağları Bekleyen Kız",
-      "secenekler": ["Dağları Bekleyen Kız", "Dağların Aslanı", "Dağda Bir Gün", "Dağlar Kızı"]
+      "soru": "İçinde “Ğ” geçen cevap. Mustafa Altıoklar’ın Metin Kaçan’ın romanından uyarladığı 1997 yapımı filmin adı nedir?",
+      "dogru_cevap": "Ağır Roman",
+      "secenekler": [
+        "Ağır Roman",
+        "Yağmur Adam",
+        "Dağ",
+        "Dağ II"
+      ]
     },
     {
       "harf": "H",
-      "soru": "1962 yapımı 'Yılanların Öcü' filminin yönetmeni ve aynı zamanda Türk sinemasında 'Toplumsal Gerçekçilik' akımının öncüsü kimdir?",
-      "dogru_cevap": "Metin Erksan",
-      "secenekler": ["Halit Refiğ", "Hulki Saner", "Hüseyin Peyda", "Hasan Kazankaya"]
+      "soru": "Rıfat Ilgaz’ın eserinden uyarlanan, Ertem Eğilmez’in yönettiği okul komedisinin adı nedir?",
+      "dogru_cevap": "Hababam Sınıfı",
+      "secenekler": [
+        "Hababam Sınıfı",
+        "Hababam Sınıfı Sınıfta Kaldı",
+        "Hoppers",
+        "House of the Dragon"
+      ]
     },
     {
       "harf": "I",
-      "soru": "1974 yapımı 'Arkadaş' filminde Yılmaz Güney'in canlandırdığı Azem karakterinin eski arkadaşı Cemil'i hangi aktör oynamıştır?",
-      "dogru_cevap": "Kerim Afşar",
-      "secenekler": ["Işık Yenersu", "Ilgaz Giritlioğlu", "Işıl Yücesoy", "Irmak Ünal"]
+      "soru": "Yılanların Öcü filminde Aliye Rona’nın canlandırdığı, Kara Bayram’ın annesinin adı nedir?",
+      "dogru_cevap": "Irazca",
+      "secenekler": [
+        "Işık Yenersu",
+        "Ilgaz Giritlioğlu",
+        "Işıl Yücesoy",
+        "Irazca"
+      ]
     },
     {
       "harf": "İ",
-      "soru": "1965 yapımı 'Bitmeyen Yol' filmini yöneten ve sansür nedeniyle yıllarca gösterime giremeyen bu filmin yönetmeni kimdir?",
-      "dogru_cevap": "Duygu Sağıroğlu",
-      "secenekler": ["İhsan Yüce", "İlhan Engin", "İsmet Ay", "İbrahim Tatlıses"]
+      "soru": "Kemal Sunal’ın İbo’yu, Halit Akçatepe’nin Güllüşah’ı oynadığı filmin adı nedir?",
+      "dogru_cevap": "İbo ile Güllüşah",
+      "secenekler": [
+        "İbo ile Güllüşah",
+        "İkinci Bahar",
+        "İstanbullu Gelin",
+        "İçerde"
+      ]
     },
     {
       "harf": "J",
-      "soru": "Türk sinemasının ilk kadın yönetmeni olan Cahide Sonku'nun kurduğu film şirketinin adı nedir?",
-      "dogru_cevap": "Sonku Film",
-      "secenekler": ["Jale Film", "Jön Film", "Jandarma Film", "Japon Film"]
+      "soru": "Bir filmin başında veya sonunda oyuncu ve yapım ekibinin adlarının gösterildiği bölümün adı nedir?",
+      "dogru_cevap": "Jenerik",
+      "secenekler": [
+        "Jandarma Film",
+        "Jenerik",
+        "Jale Film",
+        "Jön Film"
+      ]
     },
     {
       "harf": "K",
-      "soru": "1975 yapımı 'Sürü' filminin müziklerini yapan ve uluslararası alanda büyük ses getiren ünlü sanatçı kimdir?",
-      "dogru_cevap": "Zülfü Livaneli",
-      "secenekler": ["Kamil Sönmez", "Kazım Koyuncu", "Kubat", "Kıvırcık Ali"]
+      "soru": "Kemal Sunal’ın Feyzo’yu, Şener Şen’in Maho Ağa’yı canlandırdığı film hangisidir?",
+      "dogru_cevap": "Kibar Feyzo",
+      "secenekler": [
+        "Kibar Feyzo",
+        "Kurtlar Vadisi",
+        "Kara Şimşek",
+        "Kiralık Aşk"
+      ]
     },
     {
       "harf": "L",
-      "soru": "1960'lı yıllarda Türk sinemasında 'Milli Sinema' akımının teorisyenliğini yapan ünlü yönetmen kimdir?",
-      "dogru_cevap": "Halit Refiğ",
-      "secenekler": ["Lütfi Akad", "Lütfü Seyfullah", "Levent Kırca", "Lemi Bilgin"]
+      "soru": "Gelin, Düğün ve Diyet filmlerinden oluşan üçlemeyi yöneten sinemacı kimdir?",
+      "dogru_cevap": "Lütfi Ömer Akad",
+      "secenekler": [
+        "Lütfi Akad",
+        "Lütfü Seyfullah",
+        "Levent Kırca",
+        "Lütfi Ömer Akad"
+      ]
     },
     {
       "harf": "M",
-      "soru": "1966 yapımı 'Hudutların Kanunu' filminde Yılmaz Güney'in canlandırdığı kaçakçı karakterin adı nedir?",
-      "dogru_cevap": "Hıdır",
-      "secenekler": ["Mahmut", "Murat", "Mehmet", "Mustafa"]
+      "soru": "Yavuz Turgul’un yönettiği, Şener Şen’in bir müzik yapımcısını canlandırdığı 1987 yapımı film hangisidir?",
+      "dogru_cevap": "Muhsin Bey",
+      "secenekler": [
+        "Muhsin Bey",
+        "Mavi Ay",
+        "Mucize Doktor",
+        "Muhteşem Yüzyıl"
+      ]
     },
     {
       "harf": "N",
-      "soru": "1970 yapımı 'Umut' filminin başrolündeki Cabbar'ın atını öldüren ve filme adını veren olaydan sonra Cabbar'ın define aramaya çıktığı arkadaşı Hasan'ı kim canlandırmıştır?",
-      "dogru_cevap": "Tuncel Kurtiz",
-      "secenekler": ["Necip Tekçe", "Nubar Terziyan", "Necdet Tosun", "Nuri Alço"]
+      "soru": "Turşu suyu yüzünden ayrılan bir ailenin anlatıldığı, Münir Özkul ve Adile Naşit’in oynadığı film hangisidir?",
+      "dogru_cevap": "Neşeli Günler",
+      "secenekler": [
+        "Neşeli Günler",
+        "Nomadland",
+        "Network",
+        "Natural Born Killers"
+      ]
     },
     {
       "harf": "O",
-      "soru": "1976 yapımı 'Kapıcılar Kralı' filminin senaryosunu yazan ünlü mizah yazarı ve senarist kimdir?",
-      "dogru_cevap": "Umur Bugay",
-      "secenekler": ["Orhan Kemal", "Osman Seden", "Oktay Rifat", "Orhan Veli"]
+      "soru": "Kemal Sunal’ın bir fabrikada çalışan Şaban’ı canlandırdığı 1984 yapımı komedi filmi hangisidir?",
+      "dogru_cevap": "Orta Direk Şaban",
+      "secenekler": [
+        "Orta Direk Şaban",
+        "Oppenheimer",
+        "Ozark",
+        "Oz"
+      ]
     },
     {
       "harf": "Ö",
-      "soru": "1968 yapımı 'Vesikalı Yarim' filminde Halil karakterini canlandıran usta oyuncu kimdir?",
-      "dogru_cevap": "İzzet Günay",
-      "secenekler": ["Öztürk Serengil", "Önder Somer", "Özdemir Han", "Ömer Lütfi"]
+      "soru": "Anayurt Oteli filminin yönetmeni kimdir?",
+      "dogru_cevap": "Ömer Kavur",
+      "secenekler": [
+        "Öztürk Serengil",
+        "Önder Somer",
+        "Özdemir Han",
+        "Ömer Kavur"
+      ]
     },
     {
       "harf": "P",
-      "soru": "1977 yapımı 'Selvi Boylum Al Yazmalım' filminin uyarlandığı hikayenin yazarı olan Kırgız edebiyatçı kimdir?",
-      "dogru_cevap": "Cengiz Aytmatov",
-      "secenekler": ["Peyami Safa", "Peride Celal", "Pertev Naili", "Pakize Başaran"]
+      "soru": "Kemal Sunal’ın köyünde petrol bulan bir karakteri canlandırdığı 1978 yapımı film hangisidir?",
+      "dogru_cevap": "Petrol Kralları",
+      "secenekler": [
+        "Petrol Kralları",
+        "Payitaht Abdülhamid",
+        "Peaky Blinders",
+        "Prison Break"
+      ]
     },
     {
       "harf": "R",
-      "soru": "1979 yapımı 'Hazal' filminin yönetmeni ve başrolünü Türkan Şoray ile paylaşan ünlü oyuncu kimdir?",
-      "dogru_cevap": "Talat Bulut",
-      "secenekler": ["Reşit Gürzap", "Refik Kemal", "Rıza Tüzün", "Rasim Öztekin"]
+      "soru": "Hababam Sınıfı’nın uyarlandığı eserin yazarı kimdir?",
+      "dogru_cevap": "Rıfat Ilgaz",
+      "secenekler": [
+        "Rıza Tüzün",
+        "Rıfat Ilgaz",
+        "Reşit Gürzap",
+        "Refik Kemal"
+      ]
     },
     {
       "harf": "S",
-      "soru": "1964 yapımı 'Susuz Yaz' filminde Osman karakterini canlandıran ve unutulmaz performans sergileyen oyuncu kimdir?",
-      "dogru_cevap": "Erol Taş",
-      "secenekler": ["Suphi Tekniker", "Süleyman Turan", "Savaş Başar", "Sadri Alışık"]
+      "soru": "Türkan Şoray ve Kadir İnanır’ın Asya ile İlyas’ı oynadığı filmin adı nedir?",
+      "dogru_cevap": "Selvi Boylum Al Yazmalım",
+      "secenekler": [
+        "Selvi Boylum Al Yazmalım",
+        "Sen Anlat Karadeniz",
+        "Sadakatsiz",
+        "Seinfeld"
+      ]
     },
     {
       "harf": "Ş",
-      "soru": "1979 yapımı 'Kibar Feyzo' filminde Maho Ağa karakterini canlandıran usta oyuncu kimdir?",
+      "soru": "Züğürt Ağa filminde ağayı canlandıran oyuncu kimdir?",
       "dogru_cevap": "Şener Şen",
-      "secenekler": ["Şener Şen", "Şevket Altuğ", "Şemsi İnkaya", "Şefik Döğen"]
+      "secenekler": [
+        "Şevket Altuğ",
+        "Şemsi İnkaya",
+        "Şefik Döğen",
+        "Şener Şen"
+      ]
     },
     {
       "harf": "T",
-      "soru": "1972 yapımı 'Gelin' filminin başrolünde oynayan ve performansı ile büyük beğeni toplayan aktris kimdir?",
-      "dogru_cevap": "Hülya Koçyiğit",
-      "secenekler": ["Türkan Şoray", "Tülin Özen", "Tijen Par", "Tülay Günal"]
+      "soru": "Tellioğulları ile Seferoğulları’nın Yeşil Vadi için yarıştığı komedi filmi hangisidir?",
+      "dogru_cevap": "Tosun Paşa",
+      "secenekler": [
+        "Tosun Paşa",
+        "Tatlı Hayat",
+        "Terzi",
+        "Twin Peaks"
+      ]
     },
     {
       "harf": "U",
-      "soru": "1986 yapımı 'Aaahh Belinda' filminde Müjde Ar'ın canlandırdığı Serap karakterinin reklamını oynadığı şampuanın markası nedir?",
-      "dogru_cevap": "Belinda",
-      "secenekler": ["Uğur", "Ufuk", "Uludağ", "Umut"]
+      "soru": "Yılmaz Güney’in Cabbar adlı faytoncuyu canlandırdığı 1970 yapımı film hangisidir?",
+      "dogru_cevap": "Umut",
+      "secenekler": [
+        "Umut",
+        "Ulan İstanbul",
+        "Uçurtmayı Vurmasınlar",
+        "Unforgiven"
+      ]
     },
     {
       "harf": "Ü",
-      "soru": "1983 yapımı 'Faize Hücum' filminin yönetmeni kimdir?",
-      "dogru_cevap": "Zeki Ökten",
-      "secenekler": ["Ümit Ünal", "Ülkü Erakalın", "Ünsal Emre", "Ünal Küpeli"]
+      "soru": "Memduh Ün’ün 1958’de yönettiği, üç yoksul arkadaşın görme engelli bir genç kadına yardım ettiği filmin adı nedir?",
+      "dogru_cevap": "Üç Arkadaş",
+      "secenekler": [
+        "Üç Arkadaş",
+        "Üç Kız Kardeş",
+        "Üç Kuruş",
+        "Üvey Baba"
+      ]
     },
     {
       "harf": "V",
-      "soru": "1957 yapımı 'Üç Arkadaş' filminin yönetmeni olan efsanevi Yeşilçam yönetmeni kimdir?",
-      "dogru_cevap": "Memduh Ün",
-      "secenekler": ["Vedat Türkali", "Vahi Öz", "Vasıf Öngören", "Vedat Ar"]
+      "soru": "Lütfi Ömer Akad’ın yönettiği, Türkan Şoray ve İzzet Günay’ın başrollerini paylaştığı film hangisidir?",
+      "dogru_cevap": "Vesikalı Yarim",
+      "secenekler": [
+        "Vesikalı Yarim",
+        "Vurun Kahpeye",
+        "Vatanım Sensin",
+        "Venom: Son Dans"
+      ]
     },
     {
       "harf": "Y",
-      "soru": "1982 yapımı 'Yol' filminde Tarık Akan'ın canlandırdığı karakterin adı nedir?",
-      "dogru_cevap": "Seyit Ali",
-      "secenekler": ["Yusuf", "Yaşar", "Yılmaz", "Yakup"]
+      "soru": "1982’de Cannes’da Altın Palmiye’yi paylaşan, senaryosunu Yılmaz Güney’in yazdığı film hangisidir?",
+      "dogru_cevap": "Yol",
+      "secenekler": [
+        "Yol",
+        "Yaprak Dökümü",
+        "Yargı",
+        "Yasak Elma"
+      ]
     },
     {
       "harf": "Z",
-      "soru": "1988 yapımı 'Zengin Mutfağı' filminin uyarlandığı tiyatro oyununun yazarı kimdir?",
-      "dogru_cevap": "Vasıf Öngören",
-      "secenekler": ["Zeki Ökten", "Ziya Öztan", "Zeki Alasya", "Zülfü Livaneli"]
+      "soru": "Şener Şen’in köyünü satıp İstanbul’a göç eden bir ağayı canlandırdığı film hangisidir?",
+      "dogru_cevap": "Züğürt Ağa",
+      "secenekler": [
+        "Züğürt Ağa",
+        "Zübük",
+        "Zalim İstanbul",
+        "Zümrüdüanka"
+      ]
     }
   ]
 }
