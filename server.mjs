@@ -25,7 +25,7 @@ const files = new Map([
   ['/themes/zeno-aurora/story.css', ['themes/zeno-aurora/story.css', 'text/css; charset=utf-8']],
   ['/themes/zeno-aurora/theme.css', ['themes/zeno-aurora/theme.css', 'text/css; charset=utf-8']],
   ['/themes/zeno-aurora/theme.js', ['themes/zeno-aurora/theme.js', 'text/javascript; charset=utf-8']],
-  ['/app.js', ['app.js', 'text/javascript; charset=utf-8']],
+  ['/client.js', ['client.js', 'text/javascript; charset=utf-8']],
   ['/credits.js', ['credits.js', 'text/javascript; charset=utf-8']],
   ['/assets/cinema-theater.png', ['assets/cinema-theater.png', 'image/png']],
   ['/assets/general-arena.jpg', ['assets/general-arena.jpg', 'image/jpeg']],
@@ -172,7 +172,7 @@ async function handleTts(request, response) {
   }
 }
 
-const server = createServer(async (request, response) => {
+export async function handleRequest(request, response) {
   const pathname = new URL(request.url, `http://${request.headers.host || 'localhost'}`).pathname;
   if (pathname === '/api/tts') return handleTts(request, response);
   if (pathname === '/api/music') {
@@ -210,6 +210,8 @@ const server = createServer(async (request, response) => {
     response.writeHead(500);
     response.end('Dosya okunamadı');
   }
-});
+}
 
-server.listen(PORT, '127.0.0.1', () => console.log(`Zeno hazır: http://localhost:${PORT}`));
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  createServer(handleRequest).listen(PORT, '127.0.0.1', () => console.log(`Zeno hazır: http://localhost:${PORT}`));
+}
