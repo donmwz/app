@@ -324,12 +324,8 @@
           </div>
         </div>
         <div class="play-option">
-          <span class="play-option-label">Cevap süresi</span>
-          <div class="zeno-segmented" id="speedGroup">
-            <button type="button" data-value="fast">2 sn</button>
-            <button type="button" class="active" data-value="normal">3 sn</button>
-            <button type="button" data-value="slow">5 sn</button>
-          </div>
+          <span class="play-option-label">Soru süresi</span>
+          <span class="play-option-note">Kolay ve orta 7 sn · Zor 6 sn</span>
         </div>
       </div>
       <section class="category-section">
@@ -577,6 +573,12 @@
               <button type="button" class="active" data-voice="female-elevenlabs">Kadın</button>
               <button type="button" data-voice="male-elevenlabs">Erkek</button>
               <button type="button" data-voice="duo-elevenlabs">Sırayla</button>
+              <button type="button" data-voice="talia-elevenlabs">Talia</button>
+              <button type="button" data-voice="elara-elevenlabs">Elara</button>
+              <button type="button" data-voice="jade-elevenlabs">Jade</button>
+              <button type="button" data-voice="lawrence-elevenlabs">Lawrence</button>
+              <button type="button" data-voice="warren-elevenlabs">Warren</button>
+              <button type="button" data-voice="caleb-elevenlabs">Caleb</button>
             </div>
             <label class="narrator-pack-label" for="narratorPackSelect">Sunucu paketi</label>
             <select id="narratorPackSelect" class="narrator-pack-select"><option value="standard">Standart sunucular</option></select>
@@ -586,7 +588,7 @@
               <button type="button" class="settings-test-btn" id="moodPreviewBtn">▶ Dinle</button>
             </div>
             <p class="settings-hint" id="moodHint">Duygu durumları 5.000 puanda açılır.</p>
-            <p class="settings-hint">Kadın, erkek veya dönüşümlü seslendirmeyi seç. Yeni sunucular ödüllerden açılır.</p>
+            <p class="settings-hint">ElevenLabs sunucularından ses seç. Sırayla seçeneği kadın ve erkek sunucuları dönüşümlü kullanır.</p>
           </div>
         </article>
 
@@ -676,9 +678,9 @@
     </section>
 
     <section id="gameScreen" class="screen game-screen hidden">
-      <div class="game-top"><button class="back-button" id="quitButton">← <span>Oyundan çık</span></button><div class="game-category" id="gameCategory">✦ Karışık</div><div class="game-top-right"><span class="live-tag"><i></i> CANLI TUR</span><button class="icon-button small" id="gameSoundToggle" aria-label="Sesi aç veya kapat">♫</button></div></div>
+      <div class="game-top"><button class="back-button" id="quitButton">← <span>Oyundan çık</span></button><div class="game-category" id="gameCategory">✦ Karışık</div><div class="game-top-right"><button class="icon-button small" id="gameSoundToggle" aria-label="Sesi aç veya kapat">♫</button></div></div>
       <div class="game-layout"><aside class="ring-panel"><div class="ring-wrap"><svg class="progress-ring" viewBox="0 0 320 320" aria-label="29 harflik yarışma ilerlemesi"><circle class="ring-track" cx="160" cy="160" r="132"></circle><circle class="ring-progress" id="ringProgress" cx="160" cy="160" r="132"></circle></svg><div id="letterRing" class="letter-ring"></div><div class="ring-center"><span class="ring-kicker">ŞİMDİKİ HARF</span><strong id="activeLetter">A</strong><span class="ring-index" id="questionCount">01 <i>/</i> 29</span></div></div><div class="live-score"><span>BU YARIŞMA</span><strong id="roundScore">0 <small>PUAN</small></strong></div></aside>
-        <div class="question-column"><div class="question-meta"><span id="questionCategory">GENEL KÜLTÜR</span><span id="difficultyLabel">KOLAY</span></div><div class="timer-row"><div class="timer-track"><div id="timerBar"></div></div><span id="timerText">3.0</span></div><div class="question-card"><div class="question-label"><span class="pulse-dot"></span> SORU <span id="questionNumber">01</span></div><h2 id="questionText"></h2><div id="answers" class="answers"></div><div class="answer-feedback hidden" id="answerFeedback"></div></div><div class="joker-bar" id="jokerBar" aria-label="Jokerler"></div></div>
+        <div class="question-column"><div class="question-meta"><span id="questionCategory">GENEL KÜLTÜR</span><span id="difficultyLabel">KOLAY</span></div><div class="timer-row"><div class="timer-track"><div id="timerBar"></div></div><span id="timerText">7.0</span></div><div class="question-card"><div class="question-label"><span class="pulse-dot"></span> SORU <span id="questionNumber">01</span></div><h2 id="questionText"></h2><div id="answers" class="answers"></div><div class="answer-feedback hidden" id="answerFeedback"></div></div><div class="joker-bar" id="jokerBar" aria-label="Jokerler"></div></div>
       </div>
     </section>
 

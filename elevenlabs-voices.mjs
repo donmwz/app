@@ -1,6 +1,17 @@
 const VOICE_IDS = {
   'female-elevenlabs': ['ELEVENLABS_VOICE_FEMALE', 'EXAVITQu4vr4xnSDxMaL'],
   'male-elevenlabs': ['ELEVENLABS_VOICE_MALE', 'pNInz6obpgDQGcFmaJgB'],
+  'talia-elevenlabs': [null, 'OZ0L6eISlOejga3XjDFt'],
+  'elara-elevenlabs': [null, 'WQP7cQUF5aAS6Axh5yaa'],
+  'jade-elevenlabs': [null, 'g7LVvkPWALzPxOQbF6OE'],
+  'lawrence-elevenlabs': [null, 'ktkP7Nsj67dw2zcplQYt'],
+  'warren-elevenlabs': [null, '7QN34D2r3hCNwbOYIeK0'],
+  'caleb-elevenlabs': [null, 'AaOhDHYJ1XLZk74lXhdE'],
+};
+const VOICE_GENDER = {
+  'female-elevenlabs': 'female-elevenlabs', 'male-elevenlabs': 'male-elevenlabs',
+  'talia-elevenlabs': 'female-elevenlabs', 'elara-elevenlabs': 'female-elevenlabs', 'jade-elevenlabs': 'female-elevenlabs',
+  'lawrence-elevenlabs': 'male-elevenlabs', 'warren-elevenlabs': 'male-elevenlabs', 'caleb-elevenlabs': 'male-elevenlabs',
 };
 const NARRATOR_PACKS = {
   sahne: { 'female-elevenlabs': 'XB0fDUnXU5powFXDhCwa', 'male-elevenlabs': 'JBFqnCBsd6RMkjVDRZzb' },
@@ -38,10 +49,10 @@ export async function synthesizeElevenLabs(text, voice, pack = 'standard', mood 
     throw Object.assign(new Error('Geçersiz duygu durumu.'), { status: 400 });
   }
   const [variable, defaultId] = VOICE_IDS[voice];
-  const configuredId = process.env[variable]?.trim();
+  const configuredId = variable ? process.env[variable]?.trim() : '';
   const standardId = voice === 'female-elevenlabs' && configuredId === '21m00Tcm4TlvDq8ikWAM'
     ? defaultId : configuredId || defaultId;
-  const voiceId = pack === 'standard' ? standardId : NARRATOR_PACKS[pack][voice];
+  const voiceId = pack === 'standard' ? standardId : NARRATOR_PACKS[pack][VOICE_GENDER[voice]];
   const response = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${encodeURIComponent(voiceId)}?output_format=mp3_44100_128`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', 'xi-api-key': apiKey },

@@ -221,5 +221,5 @@ export async function handleRequest(request, response) {
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  createServer(handleRequest).listen(PORT, '127.0.0.1', () => console.log(`Zeno hazır: http://localhost:${PORT}`));
+  createServer(handleRequest).listen(PORT, '0.0.0.0', () => console.log(`Zeno hazır: http://localhost:${PORT} (yerel ağ erişimi açık)`));
 }
