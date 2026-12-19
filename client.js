@@ -220,13 +220,18 @@ const STORY_LEVELS=[
 const STORY_CHAPTERS=STORY_STAGES.flatMap((stage,stageIndex)=>STORY_LEVELS.map((level,levelIndex)=>({...level,id:`${stage.id}-${level.difficulty}`,number:stageIndex*STORY_LEVELS.length+levelIndex+1,stage,stageIndex})));
 const STORY_STAR_BONUS=20;
 function readStory(){try{const progress=JSON.parse(localStorage.getItem('harfharf-story')||'{}');return progress&&typeof progress==='object'?progress:{};}catch{return{};}}
-const chapterGoals=(progress,chapter)=>progress[chapter.id]?.goals||chapter.goals.map(()=>false);
+const storedChapterGoals=(progress,chapter)=>progress[chapter.id]?.goals||chapter.goals.map(()=>false);
+const chapterGoals=(progress,chapter)=>promoActive()?chapter.goals.map(()=>true):storedChapterGoals(progress,chapter);
 const chapterStars=(progress,chapter)=>chapterGoals(progress,chapter).filter(Boolean).length;
-const chapterCleared=(progress,chapter)=>Boolean(chapterGoals(progress,chapter)[0]);
-const chapterUnlocked=(progress,index)=>index===0||chapterCleared(progress,STORY_CHAPTERS[index-1]);
+const chapterCleared=(progress,chapter)=>promoActive()||Boolean(chapterGoals(progress,chapter)[0]);
+const chapterUnlocked=(progress,index)=>promoActive()||index===0||chapterCleared(progress,STORY_CHAPTERS[index-1]);
 function currentChapterIndex(progress){const index=STORY_CHAPTERS.findIndex(chapter=>!chapterCleared(progress,chapter));return index===-1?STORY_CHAPTERS.length-1:index;}
 const starText=count=>'★'.repeat(count)+'☆'.repeat(3-count);
 const totalScore=()=>Number(localStorage.getItem('harfharf-total')||0);
+const PROMO_KEY='harfharf-promo';
+const promoActive=()=>localStorage.getItem(PROMO_KEY)==='zeno2027';
+const rewardAvailable=reward=>Boolean(reward)&&(promoActive()||totalScore()>=reward.points);
+const rewardProgressScore=()=>promoActive()?Math.max(totalScore(),...REWARDS.map(reward=>reward.points)):totalScore();
 const BACKDROP_KEY='harfharf-backdrop';
 function setBackdropAppearance(theme){
   document.body.classList.toggle('backdrop-istanbul',theme==='istanbul');
@@ -239,12 +244,12 @@ function setBackdropAppearance(theme){
 }
 function applyBackdrop(){
   const reward=REWARDS.find(item=>item.theme===localStorage.getItem(BACKDROP_KEY));
-  setBackdropAppearance(reward&&totalScore()>=reward.points?reward.theme:(window.ZENO_AURORA?.id||'zeno'));
+  setBackdropAppearance(rewardAvailable(reward)?reward.theme:(window.ZENO_AURORA?.id||'zeno'));
   if(!$('storyScreen').classList.contains('hidden'))renderStory();
 }
 function toggleBackdrop(theme){
   const reward=REWARDS.find(item=>item.theme===theme);
-  if(!reward||totalScore()<reward.points)return;
+  if(!rewardAvailable(reward))return;
   localStorage.setItem(BACKDROP_KEY,theme);
   applyBackdrop();renderRewards();
 }
@@ -269,7 +274,7 @@ function syncMoods(){
 }
 function selectedNarratorPack(){
   const pack=localStorage.getItem(NARRATOR_PACK_KEY)||'standard';
-  return pack==='standard'||(NARRATOR_PACKS[pack]&&REWARDS.some(r=>r.narrator===pack&&totalScore()>=r.points))?pack:'standard';
+  return pack==='standard'||(NARRATOR_PACKS[pack]&&REWARDS.some(r=>r.narrator===pack&&rewardAvailable(r)))?pack:'standard';
 }
 function syncNarratorPacks(){
   const select=$('narratorPackSelect');if(!select)return;
@@ -280,13 +285,13 @@ function syncNarratorPacks(){
   if(active==='standard')localStorage.removeItem(NARRATOR_PACK_KEY);
   select.replaceChildren(...Object.entries(NARRATOR_PACKS).map(([id,label])=>{
     const option=new Option(label,id);
-    if(id!=='standard'&&!REWARDS.some(r=>r.narrator===id&&totalScore()>=r.points)){option.disabled=true;option.textContent=`${label} · ${REWARDS.find(r=>r.narrator===id).points.toLocaleString('tr-TR')} puan`;}
+    if(id!=='standard'&&!REWARDS.some(r=>r.narrator===id&&rewardAvailable(r))){option.disabled=true;option.textContent=`${label} · ${REWARDS.find(r=>r.narrator===id).points.toLocaleString('tr-TR')} puan`;}
     return option;
   }));select.value=active;
 }
 function setNarratorPack(pack){
   if(pack==='standard')localStorage.removeItem(NARRATOR_PACK_KEY);
-  else if(REWARDS.some(r=>r.narrator===pack&&totalScore()>=r.points))localStorage.setItem(NARRATOR_PACK_KEY,pack);
+  else if(REWARDS.some(r=>r.narrator===pack&&rewardAvailable(r)))localStorage.setItem(NARRATOR_PACK_KEY,pack);
   syncNarratorPacks();
 }
 const MUSIC_PACKS={
@@ -296,7 +301,7 @@ const MUSIC_PACKS={
 const RADIO_MATCH=/osman\s+işmen/;
 const isOsmanTrack=track=>RADIO_MATCH.test(track.normalize('NFC').toLocaleLowerCase('tr-TR'));
 
-const rewardUnlocked=feature=>{const reward=REWARDS.find(item=>item.feature===feature);return Boolean(reward)&&totalScore()>=reward.points;};
+const rewardUnlocked=feature=>rewardAvailable(REWARDS.find(item=>item.feature===feature));
 function selectedMusicPack(){
   const saved=localStorage.getItem(MUSIC_PACK_KEY)||(localStorage.getItem(RADIO_KEY)==='1'?'osman':null);
   return saved&&MUSIC_PACKS[saved]&&rewardUnlocked(MUSIC_PACKS[saved].feature)?saved:null;
@@ -351,7 +356,7 @@ function readProfile(){try{const profile=JSON.parse(localStorage.getItem(PROFILE
 function saveProfile(patch){localStorage.setItem(PROFILE_KEY,JSON.stringify({...readProfile(),...patch}));applyProfile();}
 function applyProfile(){
   renderPerformance();
-  const {name,avatar}=readProfile(),score=totalScore(),display=name||'Oyuncu',face=avatar||(score>=REWARDS.at(-1).points?'🏅':'👤');
+  const {name,avatar}=readProfile(),score=totalScore(),display=name||'Oyuncu',face=avatar||(score>=REWARDS.at(-1).points||promoActive()?'🏅':'👤');
   const nameEl=document.querySelector('.player-copy strong'),faceEl=document.querySelector('.player-avatar');
   if(nameEl)nameEl.textContent=display.toLocaleUpperCase('tr-TR');if(faceEl)faceEl.textContent=face;
   if($('auroraName'))$('auroraName').textContent=display;
@@ -366,6 +371,7 @@ function applyProfile(){
 }
 const updateTotal=()=>{const score=totalScore();$('totalScore').textContent=score.toLocaleString('tr-TR');$('playerLevel').textContent=String(Math.floor(score/100)+1);if($('auroraLevel')){$('auroraLevel').textContent=String(Math.floor(score/100)+1);$('auroraXpBar').style.width=`${Math.max(6,score%100)}%`;}applyProfile();renderHomeDashboard(score);if($('voicePackGroup'))syncRewardPerks();};
 function renderHomeDashboard(score){
+  score=promoActive()?Math.max(score,...REWARDS.map(reward=>reward.points)):score;
   const next=REWARDS.find(reward=>score<reward.points),previous=next?[...REWARDS].reverse().find(reward=>reward.points<=score)?.points||0:0,history=readHistory();
   const progress=readStory(),cleared=STORY_CHAPTERS.filter(chapter=>chapterCleared(progress,chapter)).length,stars=STORY_CHAPTERS.reduce((sum,chapter)=>sum+chapterStars(progress,chapter),0),chapter=STORY_CHAPTERS[currentChapterIndex(progress)];
   $('homeStoryTitle').textContent=cleared===STORY_CHAPTERS.length?'Yol tamamlandı':`Bölüm ${chapter.number} - ${chapter.stage.title}`;$('homeStoryBar').style.width=`${cleared/STORY_CHAPTERS.length*100}%`;$('homeStoryHint').textContent=`${cleared}/${STORY_CHAPTERS.length} bölüm • ★ ${stars}`;
@@ -534,13 +540,13 @@ function rewardIllustration(reward,kind){
   return `<div class="reward-art reward-art-${kind}" aria-hidden="true"><span class="reward-art-orbit"></span><span class="reward-art-emblem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${paths[kind]}</svg></span></div>`;
 }
 function renderRewards(){
-  const total=totalScore(),next=REWARDS.find(reward=>total<reward.points),previous=next?[...REWARDS].reverse().find(reward=>reward.points<=total)?.points||0:0;
-  $('ownedRewardCount').textContent=String(REWARDS.filter(reward=>total>=reward.points).length);
+  const total=totalScore(),unlockScore=rewardProgressScore(),next=REWARDS.find(reward=>!rewardAvailable(reward)),previous=next?[...REWARDS].reverse().find(reward=>reward.points<=unlockScore)?.points||0:0;
+  $('ownedRewardCount').textContent=String(REWARDS.filter(rewardAvailable).length);
   $('rewardsTotal').textContent=formatPoints(total);
   $('rewardsNextLabel').textContent=next?`Sonraki ödül: ${next.title}`:'Tüm ödüller açıldı';
-  $('rewardsNextBar').style.width=`${next?Math.min(100,(total-previous)/(next.points-previous)*100):100}%`;
-  $('rewardsNextHint').textContent=next?`${formatPoints(next.points-total)} puan kaldı • ${formatPoints(next.points)} genel puanda açılır`:'Tebrikler, bütün ödüllerin kilidini açtın.';
-  function rewardCard(reward){const kind=rewardKind(reward),unlocked=total>=reward.points,progress=reward.points===0?100:Math.min(100,Math.max(0,total/reward.points*100)),inUse=reward.theme&&reward.theme===activeBackdropTheme();
+  $('rewardsNextBar').style.width=`${next?Math.min(100,(unlockScore-previous)/(next.points-previous)*100):100}%`;
+  $('rewardsNextHint').textContent=next?`${formatPoints(next.points-unlockScore)} puan kaldı • ${formatPoints(next.points)} genel puanda açılır`:'Tebrikler, bütün ödüllerin kilidini açtın.';
+  function rewardCard(reward){const kind=rewardKind(reward),unlocked=rewardAvailable(reward),progress=reward.points===0?100:Math.min(100,Math.max(0,unlockScore/reward.points*100)),inUse=reward.theme&&reward.theme===activeBackdropTheme();
     const pack=reward.feature==='radio'?'osman':reward.feature==='pirates'?'pirates':null;
     const packOn=pack&&selectedMusicPack()===pack;
     const narratorOn=reward.narrator&&selectedNarratorPack()===reward.narrator;
@@ -559,8 +565,8 @@ function renderRewards(){
     return `<article class="reward-card reward-kind-${kind} ${unlocked?'is-unlocked':'is-locked'}">${rewardIllustration(reward,kind)}<div class="reward-card-body"><div class="reward-card-meta"><span class="reward-state ${active?'is-active':''}">${stateLabel}</span></div><h3>${reward.title}</h3><p>${reward.description}</p><div class="reward-price"><span>${priceLabel}</span><strong>${formatPoints(reward.points)} <small>puan</small></strong></div>${unlocked?'':`<div class="reward-progress" aria-label="${Math.round(progress)} yüzde"><i style="width:${progress}%"></i></div><small class="reward-remaining">${formatPoints(reward.points-total)} puan kaldı</small>`}<div class="reward-actions">${action}</div></div></article>`;
   }
   $('rewardsList').innerHTML=Object.entries(REWARD_KINDS).filter(([kind])=>rewardFilter==='all'||rewardFilter==='owned'||rewardFilter===kind).map(([kind,label])=>{
-    const items=REWARDS.filter(reward=>rewardKind(reward)===kind&&(rewardFilter!=='owned'||total>=reward.points));if(!items.length)return '';
-    return `<section class="reward-section reward-kind-${kind}"><div class="reward-section-heading"><h2>${label}</h2><span>${items.filter(item=>total>=item.points).length} / ${items.length} açık</span></div><div class="reward-card-grid">${items.map(rewardCard).join('')}</div></section>`;
+    const items=REWARDS.filter(reward=>rewardKind(reward)===kind&&(rewardFilter!=='owned'||rewardAvailable(reward)));if(!items.length)return '';
+    return `<section class="reward-section reward-kind-${kind}"><div class="reward-section-heading"><h2>${label}</h2><span>${items.filter(rewardAvailable).length} / ${items.length} açık</span></div><div class="reward-card-grid">${items.map(rewardCard).join('')}</div></section>`;
   }).join('')||'<p class="reward-empty">Henüz sahip olduğun ödül yok.</p>';
   $('rewardsList').querySelectorAll('.hub-use[data-theme]').forEach(button=>button.addEventListener('click',()=>toggleBackdrop(button.dataset.theme)));
   $('rewardsList').querySelectorAll('[data-music-pack]').forEach(button=>button.addEventListener('click',()=>toggleMusicPack(button.dataset.musicPack)));
@@ -836,7 +842,7 @@ function startStoryChapter(chapterId){
 function endStoryRun(){if(!state.story)return;state.difficulty=state.story.previousDifficulty;state.story=null;}
 function completeStoryChapter(){
   const chapter=STORY_CHAPTERS.find(item=>item.id===state.story.id),run={correct:state.correct,wrong:state.wrong,passed:state.passed,score:state.score},goals=chapter.goals.map(goal=>goal.test(run));
-  const progress=readStory(),previous=chapterGoals(progress,chapter),merged=previous.map((done,index)=>done||goals[index]),newStars=merged.filter(Boolean).length-previous.filter(Boolean).length;
+  const progress=readStory(),previous=storedChapterGoals(progress,chapter),merged=previous.map((done,index)=>done||goals[index]),newStars=merged.filter(Boolean).length-previous.filter(Boolean).length;
   progress[chapter.id]={goals:merged,best:Math.max(progress[chapter.id]?.best??-Infinity,state.score)};localStorage.setItem('harfharf-story',JSON.stringify(progress));
   return{chapter,goals,cleared:merged[0],bonus:newStars*STORY_STAR_BONUS,jokers:grantJokers(newStars)};
 }
@@ -1341,17 +1347,42 @@ if(readAchievementIds()===null)checkAchievements();
 /* Ayarlar: ek tercihler */
 function syncSettingsExtras(){
   applyProfile();
+  syncPromoUI();
   const volume=Math.round(musicVolume()*100);
   $('musicVolume').value=volume;$('musicVolumeValue').textContent=`%${volume}`;$('musicVolume').style.setProperty('--fill',`${volume}%`);
   document.querySelectorAll('#ttsGroup button').forEach(button=>button.classList.toggle('active',(button.dataset.tts==='on')===ttsEnabled()));
   document.querySelectorAll('#motionGroup button').forEach(button=>button.classList.toggle('active',(button.dataset.motion==='reduce')===reduceMotion()));
   const active=activeBackdropTheme(),total=totalScore();
-  $('themeGroup').innerHTML=REWARDS.filter(reward=>reward.theme).map(reward=>{const open=total>=reward.points;return `<button type="button" class="${reward.theme===active?'active':''}${open?'':' locked'}" data-theme="${reward.theme}"${open?'':' disabled'}>${open?`${reward.icon} `:''}${reward.title}${open?'':` · ${formatPoints(reward.points)}`}</button>`;}).join('');
+  $('themeGroup').innerHTML=REWARDS.filter(reward=>reward.theme).map(reward=>{const open=rewardAvailable(reward);return `<button type="button" class="${reward.theme===active?'active':''}${open?'':' locked'}" data-theme="${reward.theme}"${open?'':' disabled'}>${open?`${reward.icon} `:''}${reward.title}${open?'':` · ${formatPoints(reward.points)}`}</button>`;}).join('');
   $('themeGroup').querySelectorAll('button:not([disabled])').forEach(button=>button.addEventListener('click',()=>{toggleBackdrop(button.dataset.theme);syncSettingsExtras();}));
   const stats=readStats(),mistakes=readMistakes().length;
   $('dataSummary').innerHTML=`<span><b>${formatPoints(Math.max(stats.games||0,readHistory().length))}</b>Oyun</span><span><b>${formatPoints(stats.correct||0)}</b>Doğru</span><span><b>${formatPoints(total)}</b>Puan</span><span><b>${mistakes}</b>Yanlış</span>`;
   $('clearMistakesBtn').disabled=!mistakes;
 }
+function syncPromoUI(){
+  const active=promoActive();
+  $('promoCodeStatus').textContent=active?'Promosyon kodu etkin. Tüm bölümler ve özellikler açık.':'Kodunu girerek oyunun tüm bölümlerini ve özelliklerini aç.';
+  $('removePromoCodeBtn').classList.toggle('hidden',!active);
+}
+function refreshPromoAccess(){
+  syncPromoUI();syncRewardPerks();applyBackdrop();updateTotal();renderRewards();syncSettingsExtras();
+}
+$('applyPromoCodeBtn').addEventListener('click',()=>{
+  if($('promoCodeInput').value.trim().toLowerCase()!=='zeno2027'){
+    $('promoCodeStatus').textContent='Bu promosyon kodu geçerli değil.';
+    toast('Promosyon kodu geçersiz.');
+    return;
+  }
+  localStorage.setItem(PROMO_KEY,'zeno2027');
+  $('promoCodeInput').value='';
+  refreshPromoAccess();
+});
+$('promoCodeInput').addEventListener('keydown',event=>{if(event.key==='Enter')$('applyPromoCodeBtn').click();});
+$('removePromoCodeBtn').addEventListener('click',()=>{
+  localStorage.removeItem(PROMO_KEY);
+  refreshPromoAccess();
+  toast('Promosyon kodu silindi. Kaydedilmiş ilerlemen kaldığı yerden devam ediyor.');
+});
 $('avatarPicker').innerHTML=['',...AVATARS].map(avatar=>`<button type="button" data-avatar="${avatar}" aria-label="${avatar?`Avatar ${avatar}`:'Varsayılan avatar'}">${avatar||'👤'}</button>`).join('');
 $('avatarPicker').querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>saveProfile({avatar:button.dataset.avatar})));
 $('profileName').addEventListener('input',event=>saveProfile({name:event.target.value.slice(0,14)}));
@@ -1366,7 +1397,7 @@ document.querySelectorAll('#motionGroup button').forEach(button=>button.addEvent
 $('clearMistakesBtn').addEventListener('click',()=>{if(!readMistakes().length)return;if(!confirm('Yanlışlarım listesi temizlensin mi?'))return;localStorage.removeItem('harfharf-mistakes');syncSettingsExtras();toast('Yanlışlarım temizlendi');});
 $('resetProgressBtn').addEventListener('click',()=>{
   if(!confirm('Tüm ilerlemen silinecek: Harf Yolu, puanlar, ödüller, kazanımlar, jokerler ve geçmiş. Bu işlem geri alınamaz. Devam edilsin mi?'))return;
-  ['harfharf-total','harfharf-history','harfharf-story','harfharf-mistakes','harfharf-jokers','harfharf-daily',NARRATOR_PACK_KEY,MOOD_KEY,STATS_KEY,ACH_KEY,PERFORMANCE_KEY,RADIO_KEY,MUSIC_PACK_KEY,BACKDROP_KEY,OPENING_KEY].forEach(key=>localStorage.removeItem(key));
+  ['harfharf-total','harfharf-history','harfharf-story','harfharf-mistakes','harfharf-jokers','harfharf-daily',NARRATOR_PACK_KEY,MOOD_KEY,STATS_KEY,ACH_KEY,PERFORMANCE_KEY,RADIO_KEY,MUSIC_PACK_KEY,BACKDROP_KEY,OPENING_KEY,PROMO_KEY].forEach(key=>localStorage.removeItem(key));
   location.reload();
 });
 function initializeOpeningScreen(){
