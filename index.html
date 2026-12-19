@@ -311,10 +311,10 @@
       <div class="zeno-subhead">
         <span class="zeno-subhead-kicker">SERBEST OYUN</span>
         <h2 id="selectionTitle">Bir kategori seç</h2>
-        <p class="free-play-note">Burada dilediğin gibi takıl: puan kazanılmaz, kaybedilmez. Kategorilerde oynadığın oyunlar Harf Yolu ilerlemeni, genel puanını ve liderlik tablosunu etkilemez. Tek istisna: Günün Meydan Okuması tamamlanınca bonus puan verir.</p>
+        <p class="free-play-note">Serbest oyunlar genel puanını ve Harf Yolu ilerlemeni etkilemez.</p>
       </div>
-      <div id="specialModes" class="selection-options special-modes"></div>
       <div class="play-options" aria-label="Oyun ayarları">
+        <strong class="play-options-title">Oyun ayarları</strong>
         <div class="play-option">
           <span class="play-option-label">Soru zorluğu</span>
           <div class="zeno-segmented" id="difficultyGroup">
@@ -332,12 +332,20 @@
           </div>
         </div>
       </div>
-      <div id="selectionOptions" class="selection-options"></div>
-      <button id="quickPlayButton" class="quick-play-button zeno-gold-cta" type="button">
-        <span class="quick-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <span class="quick-play-copy"><strong>Hızlı Oyna</strong><small id="quickPlayHint">Seçeneklerden biri rastgele seçilsin</small></span>
-        <b>OYNA →</b>
-      </button>
+      <section class="category-section">
+        <div class="category-section-head">
+          <h3 id="categoryListTitle">Oyun kategorileri</h3>
+          <button id="quickPlayButton" class="category-random" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
+            Rastgele oyna <small class="sr-only" id="quickPlayHint">Seçeneklerden biri rastgele seçilsin</small>
+          </button>
+        </div>
+        <div id="selectionOptions" class="category-grid"></div>
+      </section>
+      <section id="specialModesSection" class="category-section">
+        <div class="category-section-head"><h3>Özel oyunlar</h3></div>
+        <div id="specialModes" class="special-mode-list"></div>
+      </section>
       <div class="selection-settings">
         <button id="selectionSettings" type="button">⚙ Ses Ayarları</button>
       </div>
@@ -430,7 +438,21 @@
         <div class="hub-summary-main"><span>GENEL PUAN</span><strong id="rewardsTotal">0</strong></div>
         <div class="hub-next"><span id="rewardsNextLabel">Sonraki ödül</span><div class="hub-bar"><i id="rewardsNextBar"></i></div><small id="rewardsNextHint"></small></div>
       </div>
-      <div id="rewardsList" class="hub-list zeno-squircle-list"></div>
+      <div class="reward-filters" id="rewardFilters" role="group" aria-label="Ödül türü">
+        <button type="button" class="active" data-reward-filter="all" aria-pressed="true">Tümü</button>
+        <button type="button" data-reward-filter="owned" aria-pressed="false">Sahip olduklarım <b id="ownedRewardCount">0</b></button>
+        <button type="button" data-reward-filter="theme" aria-pressed="false">Temalar</button>
+        <button type="button" data-reward-filter="opening" aria-pressed="false">Açılışlar</button>
+        <button type="button" data-reward-filter="music" aria-pressed="false">Müzik</button>
+        <button type="button" data-reward-filter="voice" aria-pressed="false">Sesler</button>
+        <button type="button" data-reward-filter="profile" aria-pressed="false">Profil</button>
+      </div>
+      <div class="reward-view-controls" id="rewardViewControls" role="group" aria-label="Ödül görünümü">
+        <span>Görünüm</span>
+        <button type="button" data-reward-view="list" aria-pressed="true" class="active"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12M3 6h2M3 12h2M3 18h2"/></svg>Liste</button>
+        <button type="button" data-reward-view="cards" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Kart</button>
+      </div>
+      <div id="rewardsList" class="reward-collection view-list"></div>
       <div id="achievementsList" class="hub-list zeno-squircle-list hidden"></div>
       <p class="hub-note" id="rewardsNote">Harf Yolu'ndaki her doğru cevap +10 puan kazandırır, yanlış cevap −10 puan götürür. Bölüm puanın genel puanına eklenir; ödül eşiğine ulaştığında ödül otomatik olarak açılır. Kategorilerdeki serbest oyunlar puanı etkilemez; Günün Meydan Okuması ise tamamlanınca bonus puan ve joker verir.</p>
     </section>
@@ -497,6 +519,19 @@
             </div>
           </div>
         </article>
+        <article class="settings-card performance-card tone-emerald">
+          <div class="settings-card-body">
+            <div class="settings-card-head"><div><small>OYUN GEÇMİŞİ</small><strong>Kişisel istatistikler</strong></div></div>
+            <dl class="performance-grid">
+              <div><dt>Başarı oranı</dt><dd id="profileAccuracy">—</dd></div>
+              <div><dt>En hızlı cevap</dt><dd id="profileFastest">—</dd></div>
+              <div><dt>En güçlü kategori</dt><dd id="profileCategory">—</dd></div>
+              <div><dt>En uzun seri</dt><dd id="profileStreak">0</dd></div>
+              <div><dt>Tamamlanan oyun</dt><dd id="profileGames">0</dd></div>
+            </dl>
+            <p class="settings-hint">İstatistikler tamamlanan oyunlardan hesaplanır. Her 3 ardışık doğru cevap Harf Yolu’nda 5 puan bonus getirir.</p>
+          </div>
+        </article>
 
 
       </div>
@@ -539,11 +574,19 @@
               <button type="button" class="settings-test-btn" id="voicePreviewBtn">▶ Dinle</button>
             </div>
             <div class="zeno-segmented" id="voiceGroup">
-              <button type="button" class="active" data-voice="female-gemini">Gemini · Kadın</button>
-              <button type="button" data-voice="male-gemini">Gemini · Erkek</button>
-              <button type="button" data-voice="duo-gemini">Gemini · Sırayla kadın ve erkek</button>
+              <button type="button" class="active" data-voice="female-elevenlabs">Kadın</button>
+              <button type="button" data-voice="male-elevenlabs">Erkek</button>
+              <button type="button" data-voice="duo-elevenlabs">Sırayla</button>
             </div>
-            <p class="settings-hint">Türkçe soru seslendirmesi için Gemini sunucusunu seç.</p>
+            <label class="narrator-pack-label" for="narratorPackSelect">Sunucu paketi</label>
+            <select id="narratorPackSelect" class="narrator-pack-select"><option value="standard">Standart sunucular</option></select>
+            <label class="narrator-pack-label" for="moodSelect">Duygu durumu</label>
+            <div class="mood-controls">
+              <select id="moodSelect" class="narrator-pack-select"><option value="standard">Doğal</option></select>
+              <button type="button" class="settings-test-btn" id="moodPreviewBtn">▶ Dinle</button>
+            </div>
+            <p class="settings-hint" id="moodHint">Duygu durumları 5.000 puanda açılır.</p>
+            <p class="settings-hint">Kadın, erkek veya dönüşümlü seslendirmeyi seç. Yeni sunucular ödüllerden açılır.</p>
           </div>
         </article>
 
@@ -619,7 +662,7 @@
     <section id="gameScreen" class="screen game-screen hidden">
       <div class="game-top"><button class="back-button" id="quitButton">← <span>Oyundan çık</span></button><div class="game-category" id="gameCategory">✦ Karışık</div><div class="game-top-right"><span class="live-tag"><i></i> CANLI TUR</span><button class="icon-button small" id="gameSoundToggle" aria-label="Sesi aç veya kapat">♫</button></div></div>
       <div class="game-layout"><aside class="ring-panel"><div class="ring-wrap"><svg class="progress-ring" viewBox="0 0 320 320" aria-label="29 harflik yarışma ilerlemesi"><circle class="ring-track" cx="160" cy="160" r="132"></circle><circle class="ring-progress" id="ringProgress" cx="160" cy="160" r="132"></circle></svg><div id="letterRing" class="letter-ring"></div><div class="ring-center"><span class="ring-kicker">ŞİMDİKİ HARF</span><strong id="activeLetter">A</strong><span class="ring-index" id="questionCount">01 <i>/</i> 29</span></div></div><div class="live-score"><span>BU YARIŞMA</span><strong id="roundScore">0 <small>PUAN</small></strong></div></aside>
-        <div class="question-column"><div class="question-meta"><span id="questionCategory">GENEL KÜLTÜR</span><span id="difficultyLabel">KOLAY</span></div><div class="timer-row"><div class="timer-track"><div id="timerBar"></div></div><span id="timerText">3.0</span></div><div class="question-card"><div class="question-label"><span class="pulse-dot"></span> SORU <span id="questionNumber">01</span></div><h2 id="questionText"></h2><div id="answers" class="answers"></div><div class="answer-feedback hidden" id="answerFeedback"></div></div><div class="joker-bar" id="jokerBar" aria-label="Jokerler"></div><div class="question-actions"><button class="skip-button" id="skipButton">Pas geç <span>↗</span></button><span class="keyboard-tip">CEVAP İÇİN <kbd>1</kbd> — <kbd>4</kbd> TUŞLARINI KULLAN</span></div></div>
+        <div class="question-column"><div class="question-meta"><span id="questionCategory">GENEL KÜLTÜR</span><span id="difficultyLabel">KOLAY</span></div><div class="timer-row"><div class="timer-track"><div id="timerBar"></div></div><span id="timerText">3.0</span></div><div class="question-card"><div class="question-label"><span class="pulse-dot"></span> SORU <span id="questionNumber">01</span></div><h2 id="questionText"></h2><div id="answers" class="answers"></div><div class="answer-feedback hidden" id="answerFeedback"></div></div><div class="joker-bar" id="jokerBar" aria-label="Jokerler"></div></div>
       </div>
     </section>
 
@@ -656,14 +699,33 @@
     <button id="musicIntroCancel" class="music-intro-cancel" aria-label="Geri dön">✕</button>
     <div class="music-intro-content">
       <p class="music-intro-kicker"><span></span> BU TURUN MÜZİĞİ <span></span></p>
-      <div id="musicPoster" class="music-poster" data-track="">
-        <div class="poster-sun"></div><div class="poster-rays"></div><div class="poster-vinyl"><i></i></div>
-        <span class="poster-emblem" id="posterEmblem">♫</span>
-        <span class="poster-edition">ARŞİVDEN • 45'LİK</span>
-        <span class="poster-wordmark">HAFIZANDA<br />KALAN ŞARKILAR</span>
+      <div id="musicPoster" class="music-dial" aria-hidden="true">
+        <svg id="musicDialWheel" viewBox="0 0 320 320" class="music-dial-wheel"></svg>
+        <span class="music-dial-mark">Z</span>
+        <div class="now-playing-cover">
+          <svg class="cover-art" viewBox="0 0 320 320" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <linearGradient id="coverBase" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c3024"/><stop offset=".48" stop-color="#147d52"/><stop offset="1" stop-color="#082b23"/></linearGradient>
+              <linearGradient id="coverLines" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a6ffbd"/><stop offset=".48" stop-color="#36e18a"/><stop offset="1" stop-color="#0e8355"/></linearGradient>
+              <radialGradient id="coverGlow"><stop stop-color="#9effa8" stop-opacity=".7"/><stop offset="1" stop-color="#37d777" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="320" height="320" fill="url(#coverBase)"/>
+            <circle cx="243" cy="77" r="140" fill="url(#coverGlow)"/>
+            <g id="coverLinesGroup" fill="none" stroke="url(#coverLines)"></g>
+          </svg>
+          <span class="cover-brand">ZENO</span>
+          <span class="cover-edition">BİLGİ YARIŞMASI</span>
+          <span class="cover-count-label">BAŞLANGICA</span>
+          <span class="cover-ready">HAZIR</span>
+        </div>
+        <div class="now-playing-progress" aria-hidden="true">
+          <svg viewBox="0 0 420 42" preserveAspectRatio="none"><g id="stageBars" class="stage-bars" fill="currentColor"></g></svg>
+          <span class="now-playing-track"><i></i></span>
+          <div class="now-playing-times"><span>YARIŞMA AÇILIŞI</span><span id="introTime">4 sn</span></div>
+        </div>
+        <span id="musicCountdown" class="music-countdown waiting"></span>
       </div>
       <div class="music-intro-copy"><span class="music-now-playing"><i></i> ŞİMDİ ÇALIYOR</span><h1 id="musicIntroTitle">Parça adı</h1><p>Birazdan oyun başlıyor</p></div>
-      <div id="musicCountdown" class="music-countdown" aria-live="polite">3</div>
       <span id="musicIntroCaption" class="music-intro-caption">OYUN BAŞLIYOR</span>
     </div>
   </section>
@@ -694,13 +756,14 @@
     <button type="button" id="closeCredits" class="cinema-close" aria-label="Jeneriği kapat">✕</button>
     <div class="credits-stage" id="creditsStage">
       <div class="credits-roll">
+      <section class="credits-slide credits-opening"><small>Bilgi Yarışması</small><p>ZENO</p></section>
       <section class="credits-slide"><small>Yapımcı</small><p>Eren Dönmez</p></section>
       <section class="credits-slide"><small>Yazılım geliştirme</small><p>Eren Dönmez</p></section>
       <section class="credits-slide"><small>Kod geliştirme desteği</small><p>OpenAI Codex</p></section>
       <section class="credits-slide"><small>Geliştirme araçları</small><p>Cursor · Grok Builds</p></section>
       <section class="credits-slide"><small>Müzik</small><p>Google Lyria</p></section>
-      <section class="credits-slide"><small>Seslendirme</small><p>Google Gemini</p></section>
-      <section class="credits-slide"><small>Zeno</small><p>Oynadığınız için teşekkürler.</p><p class="credits-copyright">© 2027 Zeno. Tüm hakları saklıdır.</p></section>
+      <section class="credits-slide"><small>Seslendirme</small><p>Zeno Sunucuları</p></section>
+      <section class="credits-slide credits-ending"><small>Zeno</small><p>Oynadığınız için teşekkürler.</p><p class="credits-copyright">© 2027 Zeno. Tüm hakları saklıdır.</p></section>
       </div>
     </div>
   </dialog>

@@ -1,4 +1,4 @@
-import { isGeminiVoice, synthesizeGemini } from './gemini-voices.mjs';
+import { isElevenLabsVoice, synthesizeElevenLabs } from './elevenlabs-voices.mjs';
 import { createServer } from 'node:http';
 import { createReadStream } from 'node:fs';
 import { readFile, readdir, stat } from 'node:fs/promises';
@@ -46,6 +46,12 @@ const files = new Map([
   ['/data/dizi-yabanci-guncel.json', ['data/dizi-yabanci-guncel.json', 'application/json; charset=utf-8']],
   ['/data/dizi-yabanci-nostalji.json', ['data/dizi-yabanci-nostalji.json', 'application/json; charset=utf-8']],
 ]);
+for (const scene of ['general','sport','cinema','series','music','history','geography','science']) {
+  for (const suffix of ['', '-mobile']) {
+    const path = `assets/game-scenes/${scene}${suffix}.svg`;
+    files.set(`/${path}`, [path, 'image/svg+xml']);
+  }
+}
 const musicFolders = new Set(['zeno', 'oyun', 'film/yerli/nostalji',
   'radyo/Osman İşmen Radyosu', 'radyo/Karayip Korsanları Radyosu']);
 
@@ -149,26 +155,28 @@ async function handleTts(request, response) {
   try {
     const body = await readJson(request);
     const text = typeof body.text === 'string' ? body.text.trim() : '';
-    const speaker = typeof body.voice === 'string' ? body.voice : 'female-gemini';
-    if (!text || text.length > 600 || !isGeminiVoice(speaker)) {
+    const speaker = typeof body.voice === 'string' ? body.voice : 'female-elevenlabs';
+    if (!text || text.length > 600 || !isElevenLabsVoice(speaker)) {
       throw Object.assign(new Error('Seslendirme metni veya sunucu seçimi geçersiz.'), { status: 400 });
     }
-    const { buffer, mimeType } = await synthesizeGemini(text, speaker);
+    const { buffer, mimeType } = await synthesizeElevenLabs(text, speaker, typeof body.pack === 'string' ? body.pack : 'standard', typeof body.mood === 'string' ? body.mood : 'standard');
     response.writeHead(200, { 'Content-Type': mimeType, 'Cache-Control': 'no-store' });
     response.end(buffer);
   } catch (error) {
     const status = Number(error.statusCode || error.status || 502);
     const messages = {
       400: 'Seslendirme metni veya sunucu seçimi geçersiz.',
-      401: 'Gemini API anahtarı geçersiz.',
-      403: 'Gemini API anahtarının bu model için yetkisi yok.',
-      404: 'Gemini TTS modeli bulunamadı.',
-      429: 'Gemini TTS kotası doldu, biraz sonra tekrar dene.',
-      503: 'Gemini API anahtarı yapılandırılmalı.',
+      401: 'Ses hizmetinin erişim anahtarı geçersiz.',
+      402: 'Seçilen sunucu sesi mevcut planda kullanılamıyor.',
+      403: 'Bu sunucu sesi için erişim izni yok.',
+      404: 'Sunucu sesi bulunamadı.',
+      422: 'Ses seçimi veya metin kabul edilmedi.',
+      429: 'Seslendirme kotası veya istek sınırı doldu.',
+      503: 'Ses hizmeti yapılandırılmalı.',
     };
     console.error('TTS request failed:', status);
     response.writeHead(status, { 'Content-Type': 'application/json; charset=utf-8' });
-    response.end(JSON.stringify({ error: messages[status] || 'Gemini ses oluşturamadı.' }));
+    response.end(JSON.stringify({ error: messages[status] || 'Seslendirme oluşturulamadı.' }));
   }
 }
 

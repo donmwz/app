@@ -63,14 +63,50 @@ const foreignCurrentFilmQuestions=fetch('/data/film-yabanci-guncel.json').then(r
 const foreignNostalgiaFilmQuestions=fetch('/data/film-yabanci-nostalji.json').then(response=>{if(!response.ok)throw new Error('Yabancı nostalji film soru dosyası yüklenemedi.');return response.json();}).catch(error=>{console.error(error);return null;});
 const foreignCurrentSeriesQuestions=fetch('/data/dizi-yabanci-guncel.json').then(response=>{if(!response.ok)throw new Error('Güncel yabancı dizi soru dosyası yüklenemedi.');return response.json();}).catch(error=>{console.error(error);return null;});
 const foreignNostalgiaSeriesQuestions=fetch('/data/dizi-yabanci-nostalji.json').then(response=>{if(!response.ok)throw new Error('Yabancı nostalji dizi soru dosyası yüklenemedi.');return response.json();}).catch(error=>{console.error(error);return null;});
-const state={theme:'general',difficulty:'easy',speed:'normal',voice:'female-gemini',selectionPath:[],selectionLabels:[],questions:QUESTIONS,musicTracks:[],menuAudio:null,menuMusicActive:false,gameStartPending:false,index:0,score:0,correct:0,wrong:0,passed:0,muted:false,timer:null,deadline:0,locked:false,audio:null,backgroundAudio:null,backgroundTrack:null,countdownAudioContext:null,musicIntroActive:false,musicIntroTimer:null,musicCountdownTimer:null,speechController:null,questionToken:0,ttsNoticeShown:false};
+const state={theme:'general',difficulty:'easy',speed:'normal',voice:'female-elevenlabs',selectionPath:[],selectionLabels:[],questions:QUESTIONS,musicTracks:[],menuAudio:null,menuMusicActive:false,gameStartPending:false,index:0,score:0,correct:0,wrong:0,passed:0,muted:false,timer:null,deadline:0,locked:false,audio:null,backgroundAudio:null,backgroundTrack:null,countdownAudioContext:null,musicIntroActive:false,musicIntroTimer:null,musicCountdownTimer:null,speechController:null,questionToken:0,ttsNoticeShown:false};
 const STANDARD_GAME_TRACK='zeno/Standart Tema.mp3';
 const TRACK_TITLES={};
+let gameMusicPlayer=null,pendingMusicAudio=null,gameMusicGain=null;
+function routeGameMusic(audio){
+  if(gameMusicGain)return;
+  const context=state.countdownAudioContext;
+  if(!context)return;
+  try{
+    const source=context.createMediaElementSource(audio),gain=context.createGain();
+    source.connect(gain);gain.connect(context.destination);gameMusicGain=gain;
+  }catch{}
+}
+function setGameMusicVolume(audio,volume){
+  if(gameMusicGain&&audio===gameMusicPlayer){audio.volume=1;gameMusicGain.gain.value=volume;}
+  else audio.volume=volume;
+}
+const musicUnlockButton=document.createElement('button');
+musicUnlockButton.type='button';musicUnlockButton.className='music-unlock-button hidden';musicUnlockButton.textContent='♫ Müziği aç';document.body.append(musicUnlockButton);
+function clearMusicUnlock(audio){if(pendingMusicAudio===audio){pendingMusicAudio=null;musicUnlockButton.classList.add('hidden');}}
+function playMusicAudio(audio){
+  audio.play().then(()=>clearMusicUnlock(audio)).catch(error=>{
+    if(error.name==='NotAllowedError'){pendingMusicAudio=audio;musicUnlockButton.classList.remove('hidden');}
+    else if(error.name!=='AbortError'){clearMusicUnlock(audio);toast('Müzik dosyası çalınamadı.');}
+  });
+}
+function primeGameMusic(){
+  prepareCountdownAudio();
+  if(state.muted)return;
+  const audio=gameMusicPlayer||(gameMusicPlayer=new Audio());
+  routeGameMusic(audio);
+  if(state.backgroundAudio===audio||audio.zenoPrimed||audio.zenoPriming)return;
+  audio.zenoPriming=true;
+  audio.src='/music/zeno/Standart%20Tema.mp3';audio.zenoTrack=STANDARD_GAME_TRACK;audio.muted=true;
+  audio.play().then(()=>{audio.zenoPrimed=true;if(state.backgroundAudio!==audio&&audio.muted){audio.pause();audio.currentTime=0;}}).catch(()=>{}).finally(()=>{audio.zenoPriming=false;});
+}
+musicUnlockButton.addEventListener('click',()=>{if(pendingMusicAudio)playMusicAudio(pendingMusicAudio);});
+document.addEventListener('pointerdown',event=>{if(state.countdownAudioContext?.state==='suspended')prepareCountdownAudio();if(event.target!==musicUnlockButton&&pendingMusicAudio&&!state.muted)playMusicAudio(pendingMusicAudio);});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&state.countdownAudioContext?.state==='suspended')prepareCountdownAudio();});
 async function loadGameMusic(){
   if(selectedMusicPack()){const tracks=await loadSelectedMusicTracks();if(tracks.length)return tracks;}
   return [STANDARD_GAME_TRACK];
 }
-function stopBackgroundMusic(){if(state.backgroundAudio){state.backgroundAudio.pause();state.backgroundAudio.currentTime=0;state.backgroundAudio=null;}state.backgroundTrack=null;}
+function stopBackgroundMusic(){if(state.backgroundAudio){clearMusicUnlock(state.backgroundAudio);state.backgroundAudio.pause();state.backgroundAudio.currentTime=0;state.backgroundAudio=null;}state.backgroundTrack=null;}
 function pickBackgroundTrack(){
   if(!state.musicTracks.length)return null;
   const scope=state.selectionPath.join('/')||'general',bagKey=`harfharf-track-bag:${scope}`,lastKey=`harfharf-last-track:${scope}`;
@@ -83,20 +119,40 @@ function playTrack(track,volume,defer=false){
   if(!track)return;
   state.backgroundTrack=track;
   if(state.muted)return;
-  const audio=new Audio(`/music/${track.split('/').map(encodeURIComponent).join('/')}`);audio.preload='auto';audio.volume=volume*musicVolume();state.backgroundAudio=audio;
+  const audio=gameMusicPlayer||(gameMusicPlayer=new Audio());
+  audio.pause();
+  if(audio.zenoTrack!==track){audio.src=`/music/${track.split('/').map(encodeURIComponent).join('/')}`;audio.zenoTrack=track;}else{audio.currentTime=0;}
+  routeGameMusic(audio);
+  audio.muted=false;audio.preload='auto';setGameMusicVolume(audio,volume*musicVolume());state.backgroundAudio=audio;
   audio.onended=()=>{if(state.backgroundAudio===audio){state.backgroundAudio=null;playNextBackgroundTrack();}};
   audio.onerror=()=>{if(state.backgroundAudio===audio){state.backgroundAudio=null;state.backgroundTrack=null;toast('Arka plan müziği yüklenemedi.');}};
   if(defer)return;
-  audio.play().catch(()=>{if(state.backgroundAudio!==audio)return;state.backgroundAudio=null;state.backgroundTrack=null;toast('Arka plan müziği yüklenemedi.');});
+  playMusicAudio(audio);
 }
 function playNextBackgroundTrack(){if(state.muted||!state.musicTracks.length||(state.musicIntroActive&&!state.musicCountdownStarted)||(!state.musicIntroActive&&$('gameScreen').classList.contains('hidden')))return;playTrack(pickBackgroundTrack(),state.musicIntroActive ? .38 : .2);}
 function startBackgroundMusic(){stopBackgroundMusic();playNextBackgroundTrack();}
-function syncBackgroundMusic(){if(state.muted||(state.musicIntroActive&&!state.musicCountdownStarted)){state.backgroundAudio?.pause();return;}if(state.backgroundAudio){state.backgroundAudio.volume=(state.musicIntroActive ? .38 : .2)*musicVolume();state.backgroundAudio.play().catch(()=>{});return;}if((state.musicIntroActive||!$('gameScreen').classList.contains('hidden'))&&state.musicTracks.length)playTrack(state.backgroundTrack||pickBackgroundTrack(),state.musicIntroActive ? .38 : .2);}
+function syncBackgroundMusic(){if(state.muted||(state.musicIntroActive&&!state.musicCountdownStarted)){state.backgroundAudio?.pause();return;}if(state.backgroundAudio){setGameMusicVolume(state.backgroundAudio,(state.musicIntroActive ? .38 : .2)*musicVolume());playMusicAudio(state.backgroundAudio);return;}if((state.musicIntroActive||!$('gameScreen').classList.contains('hidden'))&&state.musicTracks.length)playTrack(state.backgroundTrack||pickBackgroundTrack(),state.musicIntroActive ? .38 : .2);}
 function prepareCountdownAudio(){
   try{const AudioContextClass=window.AudioContext||window.webkitAudioContext;if(!AudioContextClass)return;const context=state.countdownAudioContext||(state.countdownAudioContext=new AudioContextClass());if(context.state==='suspended')context.resume().catch(()=>{});}catch{}
 }
+function playOpeningChord(number){
+  if(state.muted)return;
+  try{
+    const context=state.countdownAudioContext;if(!context)return;
+    const now=context.currentTime,volume=musicVolume()*.055;
+    const notes=({3:[164.81,329.63],2:[196,392],1:[246.94,493.88,739.99]})[number]||[];
+    notes.forEach((frequency,index)=>{
+      const oscillator=context.createOscillator(),gain=context.createGain(),start=now+index*.075;
+      oscillator.type=index===0?'triangle':'sine';oscillator.frequency.value=frequency;
+      gain.gain.setValueAtTime(.0001,start);gain.gain.exponentialRampToValueAtTime(Math.max(.0001,volume/(index+1)),start+.008);
+      gain.gain.exponentialRampToValueAtTime(.0001,start+.19);
+      oscillator.connect(gain);gain.connect(context.destination);oscillator.start(start);oscillator.stop(start+.2);
+    });
+  }catch{}
+}
 function playCountdownTick(number){
   if(state.muted)return;
+  if(selectedOpening()==='stage'){playOpeningChord(number);return;}
   try{
     const AudioContextClass=window.AudioContext||window.webkitAudioContext;if(!AudioContextClass)return;
     const context=state.countdownAudioContext||(state.countdownAudioContext=new AudioContextClass());if(context.state==='suspended')context.resume().catch(()=>{});
@@ -119,10 +175,23 @@ const REWARDS=[
   {points:1000,icon:'📻',title:'Osman İşmen Radyosu',description:'Yarışma sırasında Osman İşmen Orkestrası parçalarını çal.',feature:'radio'},
   {points:1500,icon:'🎛️',title:'Zeno Classic',description:'Zeno’nun klasik yarışma programı teması: ana ekran ve Harf Yolu.',theme:'zeno'},
   {points:2000,icon:'🏴‍☠️',title:'Karayip Korsanları Müzik Paketi',description:'Karayip Korsanları parçalarını yarışma müziği olarak seç.',feature:'pirates'},
+  {points:2500,icon:'🎙️',title:'Sahne Sunucuları',description:'Charlotte ve George ile yeni bir sunucu çifti.',narrator:'sahne'},
+  {points:3000,icon:'🎬',title:'Klasik Açılış Paketi',description:'Önceki 29 harfli Zeno çarkını ve klasik geri sayım seslerini yeniden kullan.',feature:'opening'},
+  {points:3500,icon:'🎤',title:'Final Sunucuları',description:'Matilda ve Daniel ile yeni bir sunucu çifti.',narrator:'final'},
   {points:5000,icon:'🏅',title:'Özel profil rozeti',description:'Profilinde görünen altın oyuncu rozeti.'},
+  {points:5000,icon:'🎭',title:'Duygu Durumları',description:'Şakacı, eğlenceli, coşkulu, bilge, sakin, gizemli, ciddi, heyecanlı ve öğretici okuma tarzlarını aç.',feature:'moods'},
 ];
 
 if(window.ZENO_AURORA) REWARDS.unshift(window.ZENO_AURORA.reward);
+const OPENING_KEY='harfharf-opening';
+function selectedOpening(){
+  return localStorage.getItem(OPENING_KEY)==='classic'&&rewardUnlocked('opening')?'classic':'stage';
+}
+function setOpening(value){
+  if(value==='classic'&&rewardUnlocked('opening'))localStorage.setItem(OPENING_KEY,'classic');
+  else localStorage.removeItem(OPENING_KEY);
+  renderRewards();
+}
 const STORY_STAGES=[
   {id:'general',title:'Genel Kültür',icon:'🌐',description:'Yolculuğun ilk durağı: alfabeyi baştan sona tamamla.',path:['general']},
   {id:'film-local-nostalgia',title:'Yeşilçam',icon:'🎞️',description:'Yerli film klasikleriyle nostalji turu.',path:['media','film','local','nostalgia']},
@@ -181,6 +250,45 @@ function toggleBackdrop(theme){
 }
 const activeBackdropTheme=()=>document.body.classList.contains('backdrop-istanbul')?'istanbul':document.body.classList.contains('backdrop-aurora')?window.ZENO_AURORA.id:'zeno';
 const RADIO_KEY='harfharf-radio',MUSIC_PACK_KEY='harfharf-music-pack';
+const NARRATOR_PACK_KEY='harfharf-narrator-pack';
+const NARRATOR_PACKS={standard:'Standart sunucular',sahne:'Sahne Sunucuları',final:'Final Sunucuları'};
+const MOOD_KEY='harfharf-narrator-mood';
+const MOODS={standard:'Doğal',sakaci:'Şakacı',eglenceli:'Eğlenceli',coskulu:'Coşkulu',bilge:'Bilge',sakin:'Sakin',enerjik:'Enerjik',gizemli:'Gizemli',ciddi:'Ciddi',heyecanli:'Heyecanlı',ogretici:'Öğretici'};
+function selectedMood(){
+  const mood=localStorage.getItem(MOOD_KEY)||'standard';
+  return rewardUnlocked('moods')&&Object.hasOwn(MOODS,mood)?mood:'standard';
+}
+function syncMoods(){
+  const select=$('moodSelect');if(!select)return;
+  const unlocked=rewardUnlocked('moods');
+  select.replaceChildren(...Object.entries(MOODS).map(([id,label])=>{const option=new Option(label,id);option.disabled=id!=='standard'&&!unlocked;return option;}));
+  select.value=selectedMood();
+  if(!unlocked)localStorage.removeItem(MOOD_KEY);
+  $('moodPreviewBtn').disabled=!unlocked;
+  $('moodHint').textContent=unlocked?'Seçilen duygu, tüm sunucu seslerine uygulanır.':'Duygu durumları 5.000 puanda açılır.';
+}
+function selectedNarratorPack(){
+  const pack=localStorage.getItem(NARRATOR_PACK_KEY)||'standard';
+  return pack==='standard'||(NARRATOR_PACKS[pack]&&REWARDS.some(r=>r.narrator===pack&&totalScore()>=r.points))?pack:'standard';
+}
+function syncNarratorPacks(){
+  const select=$('narratorPackSelect');if(!select)return;
+  const old=localStorage.getItem(NARRATOR_PACK_KEY);
+  const migrated={enerjik:'enerjik',sakaci:'sakaci',sakin:'sakin',arena:'coskulu'}[old];
+  if(migrated){if(rewardUnlocked('moods'))localStorage.setItem(MOOD_KEY,migrated);localStorage.removeItem(NARRATOR_PACK_KEY);}
+  const active=selectedNarratorPack();
+  if(active==='standard')localStorage.removeItem(NARRATOR_PACK_KEY);
+  select.replaceChildren(...Object.entries(NARRATOR_PACKS).map(([id,label])=>{
+    const option=new Option(label,id);
+    if(id!=='standard'&&!REWARDS.some(r=>r.narrator===id&&totalScore()>=r.points)){option.disabled=true;option.textContent=`${label} · ${REWARDS.find(r=>r.narrator===id).points.toLocaleString('tr-TR')} puan`;}
+    return option;
+  }));select.value=active;
+}
+function setNarratorPack(pack){
+  if(pack==='standard')localStorage.removeItem(NARRATOR_PACK_KEY);
+  else if(REWARDS.some(r=>r.narrator===pack&&totalScore()>=r.points))localStorage.setItem(NARRATOR_PACK_KEY,pack);
+  syncNarratorPacks();
+}
 const MUSIC_PACKS={
   osman:{feature:'radio',folder:'radyo/Osman İşmen Radyosu'},
   pirates:{feature:'pirates',folder:'radyo/Karayip Korsanları Radyosu'}
@@ -207,9 +315,33 @@ async function loadSelectedMusicTracks(){
 }
 const radioPlayer={tracks:[],durations:{},index:-1,audio:null,start:0,ready:false,raf:0};
 function syncRewardPerks(){
+  syncNarratorPacks();
+  syncMoods();
   if(!rewardUnlocked('radio')&&localStorage.getItem(RADIO_KEY)==='1')localStorage.removeItem(RADIO_KEY);
   const saved=localStorage.getItem(MUSIC_PACK_KEY);
   if(saved&&(!MUSIC_PACKS[saved]||!rewardUnlocked(MUSIC_PACKS[saved].feature)))localStorage.removeItem(MUSIC_PACK_KEY);
+}
+/* Kişisel oyun istatistikleri */
+const PERFORMANCE_KEY='harfharf-performance';
+function readPerformance(){try{const value=JSON.parse(localStorage.getItem(PERFORMANCE_KEY)||'{}');return value&&typeof value==='object'?value:{};}catch{return{};}}
+function savePerformance(){
+  const stats=readPerformance(),categories={...(stats.categories||{})};
+  for(const entry of state.performanceAnswers||[]){
+    const category=entry.category||'Genel',previous=categories[category]||{correct:0,total:0};
+    categories[category]={correct:previous.correct+(entry.correct?1:0),total:previous.total+1};
+  }
+  const fastest=[stats.fastest,state.fastest].filter(value=>Number.isFinite(value)&&value>0);
+  localStorage.setItem(PERFORMANCE_KEY,JSON.stringify({games:(stats.games||0)+1,total:(stats.total||0)+(state.performanceAnswers||[]).length,correct:(stats.correct||0)+state.correct,fastest:fastest.length?Math.min(...fastest):null,bestStreak:Math.max(stats.bestStreak||0,state.bestStreak||0),categories}));
+}
+function renderPerformance(){
+  if(!$('profileAccuracy'))return;
+  const stats=readPerformance(),entries=Object.entries(stats.categories||{}).filter(([,v])=>v.total>0);
+  entries.sort((a,b)=>(b[1].correct/b[1].total-a[1].correct/a[1].total)||b[1].total-a[1].total);
+  $('profileAccuracy').textContent=stats.total?'%'+Math.round(stats.correct/stats.total*100):'—';
+  $('profileFastest').textContent=stats.fastest?(stats.fastest/1000).toLocaleString('tr-TR',{maximumFractionDigits:2})+' sn':'—';
+  $('profileCategory').textContent=entries[0]?.[0]||'—';
+  $('profileStreak').textContent=String(stats.bestStreak||0);
+  $('profileGames').textContent=String(stats.games||0);
 }
 /* Oyuncu profili */
 const PROFILE_KEY='harfharf-profile',AVATARS=['😎','🦊','🐱','🐼','🦉','🐯','🦁','🐧','🚀','🎓','👑','🧠','⚡','🌙','🎮','🔥'];
@@ -218,6 +350,7 @@ const playerRank=level=>level>=25?'Efsane':level>=15?'Uzman':level>=10?'Bilgin':
 function readProfile(){try{const profile=JSON.parse(localStorage.getItem(PROFILE_KEY)||'{}');return{name:typeof profile.name==='string'?profile.name.trim().slice(0,14):'',avatar:AVATARS.includes(profile.avatar)?profile.avatar:''};}catch{return{name:'',avatar:''};}}
 function saveProfile(patch){localStorage.setItem(PROFILE_KEY,JSON.stringify({...readProfile(),...patch}));applyProfile();}
 function applyProfile(){
+  renderPerformance();
   const {name,avatar}=readProfile(),score=totalScore(),display=name||'Oyuncu',face=avatar||(score>=REWARDS.at(-1).points?'🏅':'👤');
   const nameEl=document.querySelector('.player-copy strong'),faceEl=document.querySelector('.player-avatar');
   if(nameEl)nameEl.textContent=display.toLocaleUpperCase('tr-TR');if(faceEl)faceEl.textContent=face;
@@ -256,11 +389,11 @@ document.querySelectorAll('#speedGroup button').forEach(button=>button.addEventL
 function updateSettingsSummary(){setGroup('difficultyGroup',state.difficulty);setGroup('speedGroup',state.speed);}
 updateSettingsSummary();
 const VOICE_KEY='harfharf-voice';
-const VALID_VOICES=['female-gemini','male-gemini','duo-gemini'];
-function currentGeminiVoice(){return state.voice==='duo-gemini'?(state.index%2===0?'female-gemini':'male-gemini'):state.voice;}
+const VALID_VOICES=['female-elevenlabs','male-elevenlabs','duo-elevenlabs'];
+function currentNarratorVoice(){return state.voice==='duo-elevenlabs'?(state.index%2===0?'female-elevenlabs':'male-elevenlabs'):state.voice;}
 {
-  const saved=localStorage.getItem(VOICE_KEY);
-  state.voice=VALID_VOICES.includes(saved)?saved:(saved?.startsWith('male')||saved==='p-bilge'||saved==='p-spiker'||saved==='p-gizemli'||saved==='p-robot'?'male-gemini':'female-gemini');
+  const saved=localStorage.getItem(VOICE_KEY)?.replace('-gemini','-elevenlabs');
+  state.voice=VALID_VOICES.includes(saved)?saved:(saved?.startsWith('male')||saved==='p-bilge'||saved==='p-spiker'||saved==='p-gizemli'||saved==='p-robot'?'male-elevenlabs':'female-elevenlabs');
 }
 function setVoice(id){
   if(!VALID_VOICES.includes(id))return;
@@ -278,6 +411,11 @@ function syncVoiceUi(){
 }
 $('voiceGroup').querySelectorAll('button').forEach(btn=>btn.addEventListener('click',()=>setVoice(btn.dataset.voice)));
 $('voicePreviewBtn').addEventListener('click',previewVoice);
+$('narratorPackSelect').addEventListener('change',event=>setNarratorPack(event.target.value));
+$('moodSelect').addEventListener('change',event=>{if(rewardUnlocked('moods'))localStorage.setItem(MOOD_KEY,event.target.value);syncMoods();});
+$('moodPreviewBtn').addEventListener('click',()=>{if(state.muted){toast('Önce sesleri açmalısın.');return;}speak('Zeno bilgi yarışmasına hoş geldiniz!');});
+syncNarratorPacks();
+syncMoods();
 syncVoiceUi();syncAudioUi();syncRewardPerks();
 function syncAudioUi(){
   const icon=state.muted?'♩':'♫';
@@ -306,8 +444,20 @@ document.querySelectorAll('#audioStateGroup button').forEach(btn=>btn.addEventLi
 
 
 function setActiveLobbyTab(id){document.querySelectorAll('.lobby-nav button').forEach(button=>button.classList.toggle('active',button.id===id));}
-function stopMenuMusic(){if(radioPlayer.audio)closeRadioPlayer(false);state.menuMusicActive=false;if(state.menuAudio){state.menuAudio.pause();state.menuAudio.currentTime=0;state.menuAudio=null;}}
-function playZenoTrack(filename){if(state.menuAudio&&state.menuTrack===filename&&!state.menuAudio.paused)return;stopMenuMusic();state.menuMusicActive=true;state.menuTrack=filename;const audio=new Audio(`/music/zeno/${encodeURIComponent(filename)}`);audio.preload='auto';audio.loop=true;audio.volume=state.muted?0:.34*musicVolume();state.menuAudio=audio;audio.play().catch(()=>{if(state.menuAudio!==audio)return;state.menuAudio=null;state.menuMusicActive=false;if(filename===themeMusic('Kazanan Sensin_jenerik.mp3'))document.addEventListener('pointerdown',playZenoHomeMusic,{once:true});else toast('Menü müziği yüklenemedi.');});}
+function stopMenuMusic(){if(radioPlayer.audio)closeRadioPlayer(false);state.menuMusicActive=false;if(state.menuAudio){clearMusicUnlock(state.menuAudio);state.menuAudio.pause();state.menuAudio.currentTime=0;state.menuAudio=null;}}
+function playZenoTrack(filename){
+  if(state.menuAudio&&state.menuTrack===filename&&!state.menuAudio.paused)return;
+  stopMenuMusic();state.menuMusicActive=true;state.menuTrack=filename;
+  const audio=new Audio(`/music/zeno/${encodeURIComponent(filename)}`),skipIntro=filename===ISTANBUL_MUSIC;
+  audio.preload='auto';audio.loop=!skipIntro;audio.volume=state.muted?0:.34*musicVolume();
+  if(skipIntro){
+    const startAt=35;
+    try{audio.currentTime=startAt;}catch{}
+    audio.addEventListener('loadedmetadata',()=>{if(audio.duration>startAt&&audio.currentTime<startAt-.1)audio.currentTime=startAt;},{once:true});
+    audio.onended=()=>{if(state.menuAudio!==audio)return;audio.currentTime=startAt;if(!state.muted)playMusicAudio(audio);};
+  }
+  state.menuAudio=audio;if(!state.muted)playMusicAudio(audio);
+}
 const ISTANBUL_MUSIC='uskudara-gideriken.mp3';
 const themeMusic=track=>document.body.classList.contains('backdrop-istanbul')?ISTANBUL_MUSIC:track;
 const ONLINE_MUSIC='Darbuka_Joyride.mp3';
@@ -359,29 +509,76 @@ $('navHome').addEventListener('click',closeHubScreen);
 $('navCategories').addEventListener('click',()=>{setActiveLobbyTab('navCategories');openCategoryPicker();});
 document.querySelectorAll('.hub-back,.hub-home').forEach(button=>button.addEventListener('click',closeHubScreen));
 const formatPoints=value=>Number(value).toLocaleString('tr-TR');
+const REWARD_KINDS={theme:'Temalar',opening:'Oyun açılışları',music:'Müzik paketleri',voice:'Ses ve duygu',profile:'Profil'};
+let rewardFilter='all';
+const REWARD_VIEW_KEY='harfharf-reward-view';
+let rewardView=localStorage.getItem(REWARD_VIEW_KEY)==='cards'?'cards':'list';
+function syncRewardView(){
+  $('rewardsList').classList.toggle('view-list',rewardView==='list');
+  $('rewardsList').classList.toggle('view-cards',rewardView==='cards');
+  $('rewardViewControls').querySelectorAll('[data-reward-view]').forEach(button=>{
+    const active=button.dataset.rewardView===rewardView;
+    button.classList.toggle('active',active);button.setAttribute('aria-pressed',String(active));
+  });
+}
+$('rewardViewControls').addEventListener('click',event=>{
+  const button=event.target.closest('[data-reward-view]');if(!button)return;
+  rewardView=button.dataset.rewardView;localStorage.setItem(REWARD_VIEW_KEY,rewardView);syncRewardView();
+});
+syncRewardView();
+function rewardKind(reward){return reward.theme?'theme':reward.feature==='opening'?'opening':reward.narrator||reward.feature==='moods'?'voice':reward.feature==='radio'||reward.feature==='pirates'?'music':'profile';}
+function rewardIllustration(reward,kind){
+  if(kind==='theme')return `<div class="reward-art reward-art-theme reward-art-${reward.theme}" aria-hidden="true"><i></i><i></i><i></i></div>`;
+  if(kind==='opening')return '<div class="reward-art reward-art-opening" aria-hidden="true"><span class="opening-art-bars">▂ ▅ ▇ ▃ ▆</span></div>';
+  const paths={music:'<path d="M9 17V5l11-2v12M9 17c0 2-5 3-5 0s5-4 5 0zm11-2c0 2-5 3-5 0s5-4 5 0z"/>',voice:'<rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3m-4 0h8"/>',profile:'<circle cx="12" cy="9" r="6"/><path d="m8 14-2 8 6-3 6 3-2-8m-4-9 1 2 2.5.4-1.8 1.8.4 2.5L12 12.5l-2.1 1.2.4-2.5L8.5 9.4 11 9z"/>'};
+  return `<div class="reward-art reward-art-${kind}" aria-hidden="true"><span class="reward-art-orbit"></span><span class="reward-art-emblem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${paths[kind]}</svg></span></div>`;
+}
 function renderRewards(){
   const total=totalScore(),next=REWARDS.find(reward=>total<reward.points),previous=next?[...REWARDS].reverse().find(reward=>reward.points<=total)?.points||0:0;
-  const tones=['tone-emerald','tone-rose','tone-cyan','tone-violet','tone-gold','tone-gold'];
+  $('ownedRewardCount').textContent=String(REWARDS.filter(reward=>total>=reward.points).length);
   $('rewardsTotal').textContent=formatPoints(total);
   $('rewardsNextLabel').textContent=next?`Sonraki ödül: ${next.title}`:'Tüm ödüller açıldı';
   $('rewardsNextBar').style.width=`${next?Math.min(100,(total-previous)/(next.points-previous)*100):100}%`;
   $('rewardsNextHint').textContent=next?`${formatPoints(next.points-total)} puan kaldı • ${formatPoints(next.points)} genel puanda açılır`:'Tebrikler, bütün ödüllerin kilidini açtın.';
-  $('rewardsList').innerHTML=REWARDS.map((reward,idx)=>{const unlocked=total>=reward.points,progress=reward.points===0?100:Math.min(100,total/reward.points*100),inUse=reward.theme&&reward.theme===activeBackdropTheme(),tone=unlocked?tones[idx%tones.length]:'tone-sapphire';
+  function rewardCard(reward){const kind=rewardKind(reward),unlocked=total>=reward.points,progress=reward.points===0?100:Math.min(100,Math.max(0,total/reward.points*100)),inUse=reward.theme&&reward.theme===activeBackdropTheme();
     const pack=reward.feature==='radio'?'osman':reward.feature==='pirates'?'pirates':null;
     const packOn=pack&&selectedMusicPack()===pack;
+    const narratorOn=reward.narrator&&selectedNarratorPack()===reward.narrator;
+    const openingOn=reward.feature==='opening'&&selectedOpening()==='classic';
     let status;
     if(reward.theme&&unlocked)status='<button class="hub-use'+(inUse?' active':'')+'" data-theme="'+reward.theme+'">'+(inUse?'Kullanılıyor ✓':'Kullan')+'</button>';
     else if(pack&&unlocked)status='<button class="hub-use'+(packOn?' active':'')+'" data-music-pack="'+pack+'">'+(packOn?'Kullanılıyor ✓':'Paketi Kullan')+'</button>';
-    else status='<small>'+(unlocked?'AÇILDI ✓':formatPoints(reward.points-total)+' puan kaldı')+'</small>';
-    const action=status+(reward.theme?'<button class="hub-preview" data-preview="'+reward.theme+'">Önizle</button>':pack?'<button class="hub-preview radio-sample-btn" data-music-preview="'+pack+'">▶ Dinle</button>':reward.feature==='voicepack'&&unlocked?'<button class="hub-preview" data-open-settings="1">Ayarlar</button>':'');
-    return `<article class="hub-item zeno-squircle-card ${tone} ${unlocked?'unlocked':'locked'}"><span class="hub-item-icon">${unlocked?reward.icon:ICON_LOCK}</span><div class="hub-item-copy"><strong>${reward.title}</strong><small>${reward.description}</small><div class="hub-bar"><i style="width:${progress}%"></i></div></div><div class="hub-item-side"><b>${formatPoints(reward.points)}</b>${action}</div></article>`;}).join('');
+    else if(reward.narrator&&unlocked)status='<button class="hub-use'+(narratorOn?' active':'')+'" data-narrator-pack="'+reward.narrator+'">'+(narratorOn?'Kullanılıyor ✓':'Paketi Kullan')+'</button>';
+    else if(reward.feature==='opening'&&unlocked)status='<button class="hub-use'+(openingOn?' active':'')+'" data-opening="classic">Klasik Çark</button><button class="hub-use'+(!openingOn?' active':'')+'" data-opening="stage">Zeno Akış</button>';
+    else if(reward.feature==='moods'&&unlocked)status='<button class="hub-use" data-open-moods="1">Duygu seç</button>';
+    else status=unlocked&&kind==='profile'?'<small>Profilinde etkin</small>':'';
+    const action=status+(reward.theme?'<button class="hub-preview" data-preview="'+reward.theme+'">Önizle</button>':pack?'<button class="hub-preview radio-sample-btn" data-music-preview="'+pack+'">▶ Dinle</button>':reward.narrator&&unlocked?'<button class="hub-preview" data-narrator-preview="'+reward.narrator+'">▶ Dinle</button>':'');
+    const active=inUse||packOn||narratorOn||openingOn;
+    const stateLabel=active?'Kullanımda':unlocked?'Açık':'Kilitli';
+    const priceLabel=reward.points===0?'Başlangıç':'Açılma puanı';
+    return `<article class="reward-card reward-kind-${kind} ${unlocked?'is-unlocked':'is-locked'}">${rewardIllustration(reward,kind)}<div class="reward-card-body"><div class="reward-card-meta"><span class="reward-state ${active?'is-active':''}">${stateLabel}</span></div><h3>${reward.title}</h3><p>${reward.description}</p><div class="reward-price"><span>${priceLabel}</span><strong>${formatPoints(reward.points)} <small>puan</small></strong></div>${unlocked?'':`<div class="reward-progress" aria-label="${Math.round(progress)} yüzde"><i style="width:${progress}%"></i></div><small class="reward-remaining">${formatPoints(reward.points-total)} puan kaldı</small>`}<div class="reward-actions">${action}</div></div></article>`;
+  }
+  $('rewardsList').innerHTML=Object.entries(REWARD_KINDS).filter(([kind])=>rewardFilter==='all'||rewardFilter==='owned'||rewardFilter===kind).map(([kind,label])=>{
+    const items=REWARDS.filter(reward=>rewardKind(reward)===kind&&(rewardFilter!=='owned'||total>=reward.points));if(!items.length)return '';
+    return `<section class="reward-section reward-kind-${kind}"><div class="reward-section-heading"><h2>${label}</h2><span>${items.filter(item=>total>=item.points).length} / ${items.length} açık</span></div><div class="reward-card-grid">${items.map(rewardCard).join('')}</div></section>`;
+  }).join('')||'<p class="reward-empty">Henüz sahip olduğun ödül yok.</p>';
   $('rewardsList').querySelectorAll('.hub-use[data-theme]').forEach(button=>button.addEventListener('click',()=>toggleBackdrop(button.dataset.theme)));
   $('rewardsList').querySelectorAll('[data-music-pack]').forEach(button=>button.addEventListener('click',()=>toggleMusicPack(button.dataset.musicPack)));
+  $('rewardsList').querySelectorAll('[data-narrator-pack]').forEach(button=>button.addEventListener('click',()=>{const pack=button.dataset.narratorPack;setNarratorPack(selectedNarratorPack()===pack?'standard':pack);renderRewards();}));
+  $('rewardsList').querySelectorAll('[data-narrator-preview]').forEach(button=>button.addEventListener('click',()=>{if(state.muted){toast('Önce sesleri açmalısın.');return;}speak('Zeno bilgi yarışmasına hoş geldiniz!',button.dataset.narratorPreview);}));
+  $('rewardsList').querySelectorAll('[data-open-moods]').forEach(button=>button.addEventListener('click',()=>{openSettingsScreen();$('moodSelect').focus();}));
+  $('rewardsList').querySelectorAll('[data-opening]').forEach(button=>button.addEventListener('click',()=>setOpening(button.dataset.opening)));
   renderAchievements();applyRewardsTab();
   $('rewardsList').querySelectorAll('.hub-preview[data-preview]').forEach(button=>button.addEventListener('click',()=>startBackdropPreview(button.dataset.preview)));
   $('rewardsList').querySelectorAll('[data-open-settings]').forEach(button=>button.addEventListener('click',openSettingsScreen));
   $('rewardsList').querySelectorAll('[data-music-preview]').forEach(button=>button.addEventListener('click',()=>openRadioPlayer(button.dataset.musicPreview)));
 }
+$('rewardFilters').addEventListener('click',event=>{
+  const button=event.target.closest('[data-reward-filter]');if(!button)return;
+  rewardFilter=button.dataset.rewardFilter;
+  $('rewardFilters').querySelectorAll('button').forEach(item=>{const active=item===button;item.classList.toggle('active',active);item.setAttribute('aria-pressed',String(active));});
+  renderRewards();
+});
 const RADIO_SAMPLE_SEC=15,RADIO_ARTIST='Osman İşmen Orkestrası',RADIO_OTHER_ARTIST='Yeşilçam Nostalji';
 const radioTrackArtist=track=>isOsmanTrack(track)?RADIO_ARTIST:track.startsWith(MUSIC_PACKS.pirates.folder+'/')?'Karayip Korsanları Film Müziği':RADIO_OTHER_ARTIST;
 const RADIO_ICONS={play:'<svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>',pause:'<svg viewBox="0 0 24 24"><rect x="6.5" y="5" width="4" height="14" rx="1.2" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="1.2" fill="currentColor"/></svg>'};
@@ -717,13 +914,14 @@ function completeDaily(){
   return{streak,bonus,jokers:grantJokers(1)};
 }
 async function startCustomGame(mode,questions,label){
-  if(state.gameStartPending)return;stopMenuMusic();state.gameStartPending=true;
+  if(state.gameStartPending)return;primeGameMusic();stopMenuMusic();state.gameStartPending=true;
   state.mode=mode;state.freePlay=true;state.selectionPath=[];state.selectionLabels=[label];state.theme='general';applyTheme();
-  try{state.questions=questions;state.musicTracks=await loadGameMusic();beginMusicIntro();}finally{state.gameStartPending=false;}
+  try{state.questions=questions;state.theme=SPECIAL_EVENTS.find(item=>item.title===label)?.theme||'general';applyTheme();state.musicTracks=await loadGameMusic();beginMusicIntro();}finally{state.gameStartPending=false;}
 }
 async function startDaily(){
   if(state.gameStartPending)return;
   if(readDaily().days?.[dateKey()]){toast('Bugünkü meydan okumayı tamamladın. Yarın yeni set geliyor!');return;}
+  primeGameMusic();
   const questions=await buildDailyQuestions();if(!questions){toast('Günlük sorular yüklenemedi.');return;}
   startCustomGame('daily',questions,'Günün Meydan Okuması');
 }
@@ -731,22 +929,61 @@ function startReview(){
   const list=readMistakes();if(!list.length){toast('Henüz tekrar edilecek soru yok.');return;}
   startCustomGame('review',shuffle(list.slice(0,29).map(({letter,text,options,answer,category})=>({letter,text,options:[...options],answer,category}))),'Yanlışlarım');
 }
+function categoryGlyph(id){
+  const icons={
+    general:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z"/>',
+    knowledge:'<path d="M4 5h6c2 0 2 2 2 2s0-2 2-2h6v14h-6c-2 0-2 1-2 1s0-1-2-1H4zM12 7v13"/>',
+    media:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M7 5l3 4m3-4 3 4"/>',
+    music:'<path d="M9 17V6l11-3v12M9 17c0 3-6 4-6 1s6-5 6-1zm11-2c0 3-6 4-6 1s6-5 6-1z"/>',
+    sport:'<path d="M7 4h10v6a5 5 0 0 1-10 0zM7 6H4v3c0 2 2 4 5 4m8-7h3v3c0 2-2 4-5 4M12 15v4m-4 2h8"/>',
+    history:'<path d="m3 9 9-6 9 6H3zm2 11h14M7 10v7m5-7v7m5-7v7M3 18h18"/>',
+    geography:'<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/>',
+    science:'<path d="M9 3h6m-5 0v7l-5 8a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-8V3M7 15h10"/>',
+    film:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14m10-14v14M3 10h4m-4 4h4m10-4h4m-4 4h4"/>',
+    series:'<rect x="3" y="6" width="18" height="14" rx="3"/><path d="m8 2 4 4 4-4"/>',
+    local:'<path d="M5 21V3m0 1c5-3 9 3 15 0v10c-6 3-10-3-15 0"/>',
+    foreign:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z"/>',
+    daily:'<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4m8-4v4M4 10h16m-11 5 2 2 4-4"/>',
+    review:'<path d="M4 12a8 8 0 1 1 3 6M4 7v5h5m3-5v5l3 2"/>',
+  };
+  return `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icons[id]||'<rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/>'}</svg>`;
+}
+const SPECIAL_EVENTS=[
+  {id:'cinema',title:'Sinema Haftası',description:'Yeşilçam klasikleriyle 29 harf',bank:filmNostalgiaQuestions,category:'Dizi & Film',icon:'film',theme:'cinema'},
+  {id:'history',title:'Tarih Gecesi',description:'Çağlar boyunca tarih soruları',bank:historyQuestions,category:'Tarih',icon:'history',theme:'general'},
+  {id:'sport',title:'Spor Turnuvası',description:'Spor dünyasından 29 harf',bank:sportQuestions,category:'Spor',icon:'sport',theme:'sport'},
+];
+async function startEvent(id){
+  if(state.gameStartPending)return;
+  const event=SPECIAL_EVENTS.find(item=>item.id===id);if(!event)return;
+  const bank=await event.bank,key={easy:'kolay',normal:'orta',hard:'zor'}[state.difficulty],rows=bank?.[key];
+  if(!Array.isArray(rows)||rows.length!==ALPHABET.length){toast('Etkinlik soruları yüklenemedi.');return;}
+  try{await startCustomGame('event',rows.map(item=>normalizeFilmQuestion(item,rows,event.category)),event.title);}
+  catch(error){console.error(error);toast('Etkinlik soruları yüklenemedi.');}
+}
 function renderSpecialModes(){
   const box=$('specialModes');if(!box)return;
+  $('specialModesSection').classList.toggle('hidden',Boolean(state.selectionPath.length));
   if(state.selectionPath.length){box.innerHTML='';return;}
   const daily=readDaily(),done=daily.days?.[dateKey()],streak=currentStreak(daily),nextStreak=daily.last===prevDateKey()?(daily.streak||0)+1:1,mistakes=readMistakes().length;
-  box.innerHTML=`<button type="button" class="selection-option zeno-squircle-card tone-gold" data-mode="daily"><span class="selection-option-icon">🔥</span><span class="selection-option-copy"><small>GÜNLÜK • ${streak} GÜN SERİ</small><strong>Günün Meydan Okuması</strong><em>${done?`Bugün tamamlandı: ${done.correct}/${ALPHABET.length} doğru • yarın yeni set`:`Herkes için aynı 29 soru • +${dailyBonus(nextStreak)} puan bonus`}</em></span><span class="selection-option-arrow">${done?'✓':'→'}</span></button><button type="button" class="selection-option zeno-squircle-card tone-rose" data-mode="review"><span class="selection-option-icon">🧠</span><span class="selection-option-copy"><small>TEKRAR • ${mistakes} SORU</small><strong>Yanlışlarım</strong><em>${mistakes?'Yanlış ve pas geçtiğin soruları tekrar çalış':'Henüz yanlış soru yok, harika!'}</em></span><span class="selection-option-arrow">${mistakes?'→':'–'}</span></button>`;
+  box.innerHTML=`<button type="button" class="category-row" data-mode="daily"><span class="category-icon">${categoryGlyph('daily')}</span><span class="category-copy"><strong>Günün Meydan Okuması</strong><small>${done?`Tamamlandı · ${done.correct}/${ALPHABET.length} doğru`:`${streak} gün seri · +${dailyBonus(nextStreak)} puan bonus`}</small></span><span class="category-arrow" aria-hidden="true">›</span></button><button type="button" class="category-row" data-mode="review"><span class="category-icon">${categoryGlyph('review')}</span><span class="category-copy"><strong>Yanlışlarım</strong><small>${mistakes?String(mistakes)+' soru · Tekrar çalış':'Tekrar edilecek soru yok'}</small></span><span class="category-arrow" aria-hidden="true">›</span></button>`;
+  SPECIAL_EVENTS.forEach(event=>{
+    const button=document.createElement('button');button.type='button';button.className='category-row event-row';
+    button.innerHTML=`<span class="category-icon">${categoryGlyph(event.icon)}</span><span class="category-copy"><strong>${event.title}</strong><small>${event.description}</small></span><span class="category-arrow" aria-hidden="true">›</span>`;
+    button.addEventListener('click',()=>startEvent(event.id));box.append(button);
+  });
   box.querySelector('[data-mode="daily"]').addEventListener('click',startDaily);
   box.querySelector('[data-mode="review"]').addEventListener('click',startReview);
 }
 function renderCategoryPicker(){
   const path=categoryPath(),current=path.at(-1),options=current?current.children||[]:CATEGORY_TREE;
-  const tones=['tone-emerald','tone-rose','tone-violet','tone-gold'];
   $('selectionTitle').textContent=current?current.label:'Bir kategori seç';
+  $('selectionScreen').querySelector('.free-play-note').classList.toggle('hidden',Boolean(current));
+  $('categoryListTitle').textContent=current?'Alt kategoriler':'Oyun kategorileri';
   $('selectionBreadcrumb').textContent=path.length?path.map(node=>node.label).join('  ›  ').toLocaleUpperCase('tr-TR'):'SERBEST OYUN • 29 HARF';
   $('quickPlayHint').textContent=current?`${current.label} içinden rastgele bir alt tür seç`:'Rastgele kategori ve alt tür seç';
   $('selectionOptions').innerHTML='';renderSpecialModes();
-  options.forEach((node,idx)=>{const button=document.createElement('button');button.type='button';button.className=`selection-option zeno-squircle-card ${tones[idx%tones.length]}`;button.innerHTML=`<span class="selection-option-icon">${node.icon}</span><span class="selection-option-copy"><small>${node.children?.length?'ALT KATEGORİLER':'29 HARF • SERBEST OYUN'}</small><strong>${escapeHtml(node.label)}</strong><em>${escapeHtml(node.description||(node.children?'Alt seçenekleri gör':'Bu modda başla'))}</em></span><span class="selection-option-arrow">${node.children?.length?'›':'→'}</span>`;button.addEventListener('click',()=>selectCategory(node));$('selectionOptions').append(button);});
+  options.forEach(node=>{const button=document.createElement('button');button.type='button';button.className='category-row';button.dataset.category=node.id;button.innerHTML=`<span class="category-icon">${categoryGlyph(node.id)}</span><span class="category-copy"><strong>${escapeHtml(node.label)}</strong><small>${escapeHtml(node.description||(node.children?'Alt seçenekleri gör':'29 harf · Oyuna başla'))}</small></span><span class="category-arrow" aria-hidden="true">›</span>`;button.addEventListener('click',()=>selectCategory(node));$('selectionOptions').append(button);});
   const quick=$('quickPlayButton');quick.disabled=!options.length;
 }
 function openCategoryPicker(){endStoryRun();playZenoMenuMusic();setActiveLobbyTab('navCategories');state.selectionPath=[];state.selectionLabels=[];state.theme='general';applyTheme();showHubScreen('selectionScreen');renderCategoryPicker();window.scrollTo(0,0);}
@@ -766,7 +1003,7 @@ function normalizeFilmQuestion(item,rows=[],category='Dizi & Film'){
   return{letter:item.harf,text:item.soru,options,answer,category};
 }
 async function startSelectedGame(path){
-  if(state.gameStartPending)return;stopMenuMusic();state.gameStartPending=true;state.mode=state.story?'story':'free';state.freePlay=!state.story;
+  if(state.gameStartPending)return;primeGameMusic();stopMenuMusic();state.gameStartPending=true;state.mode=state.story?'story':'free';state.freePlay=!state.story;
   state.selectionPath=path.map(node=>node.id);state.selectionLabels=path.map(node=>node.label);state.theme=path[0].theme||({media:'cinema',general:'general',music:'music',sport:'sport'})[path[0].id];applyTheme();
   try{
     state.questions=QUESTIONS;state.musicTracks=[];
@@ -789,22 +1026,57 @@ async function startSelectedGame(path){
       if(!Array.isArray(rows)||rows.length!==ALPHABET.length){toast('Seçilen oyun soru seti yüklenemedi.');return;}
       state.questions=rows.map(item=>normalizeFilmQuestion(item,rows,categoryLabel));
     }
+    if(state.story?.id===STORY_CHAPTERS.at(-1).id){
+      state.questions=[...state.questions,{letter:'M',text:'42 kilometre 195 metrelik koşu yarışının adı nedir?',options:['Maraton','Mil koşusu','Mekik koşusu','Meydan koşusu'],answer:0,category:'Büyük Final',final:true}];
+    }
     state.musicTracks=await loadGameMusic();
     beginMusicIntro();
   }catch(error){console.error(error);toast('Soru seti yüklenemedi.');}finally{state.gameStartPending=false;}
 }
+const OPENING_PALETTES=['aurora','violet','ocean','sunset','mint','indigo'];
+function applyOpeningPalette(){
+  const previous=localStorage.getItem('harfharf-opening-palette');
+  const choices=OPENING_PALETTES.filter(palette=>palette!==previous);
+  const palette=choices[Math.floor(Math.random()*choices.length)];
+  $('musicIntro').dataset.palette=palette;
+  localStorage.setItem('harfharf-opening-palette',palette);
+}
+function renderMusicDial(){
+  $('coverLinesGroup').innerHTML=Array.from({length:52},(_,i)=>{
+    const y=-115+i*10;
+    return `<path d="M-45 ${y} C65 ${y+125} 99 ${y+151} 171 ${y+90} S267 ${y-20} 368 ${y+27}" stroke-width="${i%5===0?2.2:1}" opacity="${.4+(i%6)*.1}"/>`;
+  }).join('');
+  const point=(radius,angle)=>[160+radius*Math.cos(angle),160+radius*Math.sin(angle)];
+  const ticks=Array.from({length:116},(_,i)=>{
+    const angle=i*Math.PI*2/116-Math.PI/2,[x1,y1]=point(i%4===0?144:148,angle),[x2,y2]=point(152,angle);
+    return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" class="dial-tick ${i%4===0?'major':''}"/>`;
+  }).join('');
+  const letters=ALPHABET.map((letter,i)=>{
+    const angle=i*Math.PI*2/ALPHABET.length-Math.PI/2,[x,y]=point(125,angle);
+    return `<g class="dial-letter ${i===0?'active':''}"><circle cx="${x}" cy="${y}" r="10"/><text x="${x}" y="${y}" text-anchor="middle" dominant-baseline="central">${letter}</text></g>`;
+  }).join('');
+  $('musicDialWheel').innerHTML=`<circle class="dial-rim" cx="160" cy="160" r="157"/><g class="dial-ticks">${ticks}</g><circle class="dial-band" cx="160" cy="160" r="137"/><g class="dial-letters">${letters}</g><circle class="dial-inner" cx="160" cy="160" r="108"/><g transform="translate(160 160)"><g class="dial-pattern"><circle r="91"/><rect x="-60" y="-60" width="120" height="120" rx="8"/><rect x="-60" y="-60" width="120" height="120" rx="8" transform="rotate(45)"/></g></g>`;
+  $('stageBars').innerHTML=Array.from({length:42},(_,i)=>{
+    const height=8+((i*17+11)%31);
+    return `<rect x="${i*10}" y="${42-height}" width="5" height="${height}" rx="2" style="--bar-delay:${-(i%7)*.13}s;--bar-speed:${.65+(i%5)*.12}s"/>`;
+  }).join('');
+}
 function beginMusicIntro(){
   clearTimeout(state.musicIntroTimer);clearInterval(state.musicCountdownTimer);state.musicCountdownTimer=null;state.musicIntroActive=true;state.musicCountdownStarted=false;$('selectionScreen').classList.add('hidden');
+  const stage=selectedOpening()==='stage';
+  $('musicIntro').classList.toggle('opening-stage',stage);
+  if(stage)applyOpeningPalette();
+  $('musicIntro').querySelector('.music-intro-kicker').innerHTML=stage?'<span></span> ŞİMDİ ÇALIYOR <span></span>':'<span></span> BU TURUN MÜZİĞİ <span></span>';
   prepareCountdownAudio();
   const track=pickBackgroundTrack(),title=track?(TRACK_TITLES[track]||track.split('/').at(-1).replace(/\.mp3$/i,'')):'Bu oyun için müzik eklenmedi';
-  $('musicIntroTitle').textContent=title;$('musicPoster').dataset.track=track||'';$('posterEmblem').textContent=track?.includes('Hekimoğlu.mp3')?'⚔':track?.includes('Nihavend Longa.mp3')?'❋':'✦';const nowPlaying=document.querySelector('.music-now-playing');if(nowPlaying)nowPlaying.innerHTML=`<i></i> ${track?'SIRADAKİ PARÇA':'MÜZİK BEKLENİYOR'}`;
-  const countdown=$('musicCountdown');countdown.textContent='';countdown.classList.add('waiting');$('musicIntroCaption').textContent=track?'BİRAZDAN BAŞLIYOR':'MÜZİK EKLENMEMİŞ';
+  $('musicIntroTitle').textContent=title;$('musicPoster').dataset.track=track||'';renderMusicDial();const nowPlaying=document.querySelector('.music-now-playing');if(nowPlaying)nowPlaying.innerHTML=`<i></i> ${track?'SIRADAKİ PARÇA':'MÜZİK BEKLENİYOR'}`;
+  const countdown=$('musicCountdown');countdown.textContent='';countdown.classList.add('waiting');$('introTime').textContent='4 sn';$('musicIntroCaption').textContent=track?'BİRAZDAN BAŞLIYOR':'MÜZİK EKLENMEMİŞ';
   $('musicIntro').classList.remove('hidden');$('musicIntro').setAttribute('aria-hidden','false');if(track)playTrack(track,.38,true);
   state.musicIntroTimer=setTimeout(()=>{
-    let count=3;countdown.textContent=String(count);countdown.classList.remove('waiting');$('musicIntroCaption').textContent='OYUN BAŞLIYOR';countdown.classList.add('tick');state.musicCountdownStarted=true;syncBackgroundMusic();if(nowPlaying&&track)nowPlaying.innerHTML='<i></i> ŞİMDİ ÇALIYOR';playCountdownTick(count);
+    let count=3;countdown.textContent=String(count);$('introTime').textContent='3 sn';countdown.classList.remove('waiting');$('musicIntroCaption').textContent='OYUN BAŞLIYOR';countdown.classList.add('tick');state.musicCountdownStarted=true;syncBackgroundMusic();if(nowPlaying&&track)nowPlaying.innerHTML='<i></i> ŞİMDİ ÇALIYOR';playCountdownTick(count);
     state.musicCountdownTimer=setInterval(()=>{
       count-=1;
-      if(count>0){countdown.textContent=String(count);countdown.classList.remove('tick');void countdown.offsetWidth;countdown.classList.add('tick');playCountdownTick(count);return;}
+      if(count>0){countdown.textContent=String(count);$('introTime').textContent=count+' sn';countdown.classList.remove('tick');void countdown.offsetWidth;countdown.classList.add('tick');playCountdownTick(count);return;}
       clearInterval(state.musicCountdownTimer);state.musicCountdownTimer=null;state.musicIntroTimer=null;state.musicIntroActive=false;$('musicIntro').classList.add('hidden');$('musicIntro').setAttribute('aria-hidden','true');startGame();
     },1000);
   },1000);
@@ -848,20 +1120,36 @@ $('homeStatReward').addEventListener('click',()=>$('navRewards').click());
 $('homeStatBest').addEventListener('click',()=>$('navLeaderboard').click());
 const currentQuestion=()=>state.questions[state.index]||QUESTIONS[state.index];
 function shuffle(items){for(let i=items.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[items[i],items[j]]=[items[j],items[i]];}return items;}
+function gameScene(){
+  const path=state.selectionPath||[],label=state.selectionLabels?.[0];
+  if(path[0]==='sport'||state.theme==='sport')return 'sport';
+  if(path[0]==='music'||state.theme==='music')return 'music';
+  if(path[0]==='media')return path[1]==='series'?'series':'cinema';
+  if(state.theme==='cinema')return 'cinema';
+  if(path[0]==='knowledge'){
+    if(path[1]==='history')return 'history';
+    if(path[1]==='geography')return 'geography';
+    if(path[1]==='science')return 'science';
+  }
+  if(label==='Tarih Gecesi')return 'history';
+  return 'general';
+}
 function startGame(){
   stopTimer();clearTimeout(state.nextTimer);state.gameId=(state.gameId||0)+1;
   state.index=0;state.score=0;state.correct=0;state.wrong=0;state.passed=0;state.results=[];state.locked=false;state.jokerUsed={};
+  state.streak=0;state.bestStreak=0;state.streakBonus=0;state.fastest=null;state.performanceAnswers=[];
   applyTheme();
+  document.body.dataset.scene=gameScene();
   document.body.classList.add('in-game');
-  showHubScreen('gameScreen');$('gameCategory').textContent=state.selectionLabels.length?state.selectionLabels.join(' · '):THEMES[state.theme].label;window.scrollTo(0,0);if(state.backgroundAudio)state.backgroundAudio.volume=.2*musicVolume();else if(!state.muted){const track=state.backgroundTrack||pickBackgroundTrack();if(track)playTrack(track,.2);}
-  $('difficultyLabel').textContent={daily:'GÜNLÜK',review:'TEKRAR'}[state.mode]||DIFFICULTIES[state.difficulty].label;document.querySelector('.live-score span').textContent={free:'SERBEST OYUN',daily:'GÜNLÜK',review:'TEKRAR'}[state.mode]||'BU YARIŞMA';makeRing();renderQuestion();
+  showHubScreen('gameScreen');$('gameCategory').textContent=state.selectionLabels.length?state.selectionLabels.join(' · '):THEMES[state.theme].label;window.scrollTo(0,0);if(state.backgroundAudio)setGameMusicVolume(state.backgroundAudio,.2*musicVolume());else if(!state.muted){const track=state.backgroundTrack||pickBackgroundTrack();if(track)playTrack(track,.2);}
+  $('difficultyLabel').textContent={daily:'GÜNLÜK',review:'TEKRAR',event:'ETKİNLİK'}[state.mode]||DIFFICULTIES[state.difficulty].label;document.querySelector('.live-score span').textContent={free:'SERBEST OYUN',daily:'GÜNLÜK',review:'TEKRAR',event:'ETKİNLİK'}[state.mode]||'BU YARIŞMA';makeRing();renderQuestion();
 }
 const roundScoreHtml=()=>state.freePlay?`${state.correct} <small>DOĞRU</small>`:`${state.score} <small>PUAN</small>`;
 function renderQuestion(){
   if(state.index>=state.questions.length){finishGame();return;}
   stopTimer();state.locked=false;state.jokerUsed={};resetTimerUi();const question=currentQuestion(),letter=question.letter||ALPHABET[state.index],count=4;
   $('activeLetter').textContent=letter;$('questionCount').innerHTML=`${String(state.index+1).padStart(2,'0')} <i>/</i> ${state.questions.length}`;$('questionNumber').textContent=String(state.index+1).padStart(2,'0');
-  $('questionCategory').textContent=question.category.toLocaleUpperCase('tr-TR')+(letter==='Ğ'?' · ŞIKLAR Ğ İÇERİR':'');$('questionText').textContent=question.text;$('roundScore').innerHTML=roundScoreHtml();
+  $('questionCategory').textContent=question.category.toLocaleUpperCase('tr-TR')+(question.final?' · 30 PUAN':'')+(letter==='Ğ'?' · ŞIKLAR Ğ İÇERİR':'');$('questionText').textContent=question.text;$('roundScore').innerHTML=roundScoreHtml();
   const completedLetters=new Set(state.questions.slice(0,state.index).map(item=>item.letter));
   document.querySelectorAll('.ring-letter').forEach((el,i)=>{el.classList.toggle('done',completedLetters.has(ALPHABET[i]));el.classList.toggle('current',ALPHABET[i]===letter);});
   const circumference=2*Math.PI*132;$('ringProgress').style.strokeDashoffset=String(circumference*(1-state.index/state.questions.length));
@@ -872,27 +1160,51 @@ function renderQuestion(){
   updateJokerBar();
   if(!state.muted&&ttsEnabled())announceQuestion(question.text);else startTimer();
 }
-const activeSpeed=()=>SPEEDS[state.mode==='story'||state.mode==='daily'?'normal':state.speed]*1000;
+const activeSpeed=()=>{
+  if(state.mode==='story')return (state.difficulty==='hard'?4:5)*1000;
+  return SPEEDS[state.mode==='daily'?'normal':state.speed]*1000;
+};
 function stopTimer(){clearInterval(state.timer);state.timer=null;state.timerActive=false;}
 function resetTimerUi(){const duration=activeSpeed();$('timerBar').style.width='100%';$('timerText').textContent=(duration/1000).toFixed(1);}
 function scheduleNext(ms){clearTimeout(state.nextTimer);const id=state.gameId;state.nextTimer=setTimeout(()=>{if(id!==state.gameId)return;state.index++;renderQuestion();},ms);}
 function startTimer(){stopTimer();state.duration=activeSpeed();state.deadline=Date.now()+state.duration;state.timerActive=true;resetTimerUi();updateJokerBar();state.timer=setInterval(()=>{const left=Math.max(0,state.deadline-Date.now());$('timerBar').style.width=`${Math.min(100,left/state.duration*100)}%`;$('timerText').textContent=(left/1000).toFixed(1);if(left<=0){stopTimer();resolveQuestion('timeout');}},50);}
-function answer(optionIndex,button){if(state.locked||button.disabled)return;state.locked=true;stopTimer();stopSpeech();const q=currentQuestion(),correct=optionIndex===q.answer;document.querySelectorAll('.answer-button').forEach(b=>b.disabled=true);
-  state.results[state.index]=correct?'correct':'wrong';
-  if(correct)clearMistake(q);else recordMistake(q);
-  const delta=state.freePlay?0:10;
-  if(correct){state.score+=delta;state.correct++;button.classList.add('correct');feedback(delta?`Doğru cevap! +${delta} puan`:'Doğru cevap!',true);}else{state.wrong++;state.score-=delta;button.classList.add('wrong');const right=[...document.querySelectorAll('.answer-button')].find(b=>b.textContent.slice(1).trim()===q.options[q.answer]);right?.classList.add('correct');feedback(`Doğru cevap: ${q.options[q.answer]}${delta?` · −${delta} puan`:''}`,false);}
-  $('roundScore').innerHTML=roundScoreHtml();if(!state.muted)speak(correct?'Doğru cevap.':`Doğru cevap: ${q.options[q.answer]}`);scheduleNext(1100);updateJokerBar();
+function trackAnswer(question,correct){
+  state.performanceAnswers.push({category:question.category,correct});
+  if(correct&&state.deadline){
+    const elapsed=Math.max(1,state.duration-Math.max(0,state.deadline-Date.now()));
+    state.fastest=state.fastest===null?elapsed:Math.min(state.fastest,elapsed);
+  }
 }
-function feedback(text,correct){const el=$('answerFeedback');el.textContent=text;el.style.color=correct?'#a9d2ad':'#dfaaa0';el.classList.remove('hidden');}
-function resolveQuestion(kind){if(state.locked)return;state.locked=true;stopTimer();stopSpeech();state.results[state.index]='pass';document.querySelectorAll('.answer-button').forEach(b=>b.disabled=true);const question=currentQuestion();if(kind!=='joker'){state.passed++;recordMistake(question);}feedback(kind==='skip'?'Pas geçildi.':kind==='joker'?'Pas jokeri kullanıldı.':`Süre doldu. Doğru cevap: ${question.options[question.answer]}`,false);scheduleNext(850);updateJokerBar();}
-function finishGame(){stopTimer();stopSpeech();stopBackgroundMusic();document.body.classList.remove('in-game');const playedDifficulty=state.difficulty,storyResult=state.story?completeStoryChapter():null;endStoryRun();renderStoryResult(storyResult);const dailyResult=state.mode==='daily'?completeDaily():null,previous=totalScore(),gain=state.mode==='story'?state.score+(storyResult?.bonus||0):(dailyResult?.bonus||0),updated=Math.max(0,previous+gain);if(state.mode==='story'||dailyResult)localStorage.setItem('harfharf-total',updated);updateTotal();$('gameScreen').classList.add('hidden');$('resultScreen').classList.remove('hidden');$('correctCount').textContent=state.correct;$('wrongCount').textContent=state.wrong;$('passCount').textContent=state.passed;
+function answer(optionIndex,button){
+  if(state.locked||button.disabled)return;
+  state.locked=true;stopTimer();stopSpeech();
+  const q=currentQuestion(),correct=optionIndex===q.answer;
+  document.querySelectorAll('.answer-button').forEach(b=>b.disabled=true);
+  state.results[state.index]=correct?'correct':'wrong';trackAnswer(q,correct);
+  if(correct)clearMistake(q);else recordMistake(q);
+  const delta=state.freePlay?0:q.final?30:10;
+  if(correct){
+    state.correct++;state.streak++;state.bestStreak=Math.max(state.bestStreak,state.streak);state.score+=delta;
+    if(!state.freePlay&&state.streak%3===0){state.score+=5;state.streakBonus+=5;}
+  }else{state.wrong++;state.streak=0;state.score-=state.freePlay?0:10;}
+  $('roundScore').innerHTML=roundScoreHtml();scheduleNext(650);updateJokerBar();
+}
+function resolveQuestion(kind){
+  if(state.locked)return;
+  state.locked=true;stopTimer();stopSpeech();state.results[state.index]='pass';state.streak=0;
+  document.querySelectorAll('.answer-button').forEach(b=>b.disabled=true);
+  const question=currentQuestion();trackAnswer(question,false);
+  if(kind!=='joker'){state.passed++;recordMistake(question);}
+  scheduleNext(650);updateJokerBar();
+}
+function finishGame(){savePerformance();stopTimer();stopSpeech();stopBackgroundMusic();document.body.classList.remove('in-game');const playedDifficulty=state.difficulty,storyResult=state.story?completeStoryChapter():null;endStoryRun();renderStoryResult(storyResult);const dailyResult=state.mode==='daily'?completeDaily():null,previous=totalScore(),gain=state.mode==='story'?state.score+(storyResult?.bonus||0):(dailyResult?.bonus||0),updated=Math.max(0,previous+gain);if(state.mode==='story'||dailyResult)localStorage.setItem('harfharf-total',updated);updateTotal();$('gameScreen').classList.add('hidden');$('resultScreen').classList.remove('hidden');$('correctCount').textContent=state.correct;$('wrongCount').textContent=state.wrong;$('passCount').textContent=state.passed;
   $('resultScoreLabel').textContent=state.freePlay?'DOĞRU CEVAP':'OYUN SKORU';
   $('resultEarned').innerHTML=dailyResult?`✦ <b>+${dailyResult.bonus} puan</b> günlük bonus • 🔥 ${dailyResult.streak} gün seri${dailyResult.jokers.length?` • 🃏 +1 ${jokerLabel(dailyResult.jokers[0])}`:''}`:state.mode==='review'?`✦ <b>Tekrar</b> • doğru bildiklerin listeden çıktı • kalan ${readMistakes().length}`:state.freePlay?'✦ <b>Serbest oyun</b> • puan değişmedi':`✦ <b id="earnedText">${Math.max(0,state.score).toLocaleString('tr-TR')} puan</b> eklendi`;
   if(state.mode==='story'){const history=readHistory();history.unshift({date:new Date().toISOString(),score:state.score,correct:state.correct,wrong:state.wrong,passed:state.passed,difficulty:playedDifficulty,category:state.selectionLabels.length?state.selectionLabels.join(' · '):THEMES[state.theme].label});localStorage.setItem('harfharf-history',JSON.stringify(history.slice(0,200)));}
   bumpStats({games:1,correct:state.correct,...(state.questions.length&&state.correct===state.questions.length?{perfect:1}:{}),...(state.mode==='free'?{free:1}:{}),...(state.mode==='review'?{review:1}:{}),...(state.mode==='daily'?{daily:1}:{})});
   const unlocked=REWARDS.filter(reward=>previous<reward.points&&updated>=reward.points),newAchievements=checkAchievements(),unlockEl=$('resultUnlock'),unlockLines=[unlocked.length?`🎁 Yeni ödül açıldı: ${unlocked.map(reward=>reward.title).join(', ')}`:'',newAchievements.length?`🏆 Yeni kazanım: ${newAchievements.map(item=>item.title).join(', ')}`:''].filter(Boolean);
   unlockEl.textContent=unlockLines.join(' • ');unlockEl.classList.toggle('hidden',!unlockLines.length);
+  if(state.streakBonus&&state.mode==='story')$('resultEarned').innerHTML+=` · Seri bonusu: +${state.streakBonus} puan`;
   renderResultScreen(previous,updated);
 }
 function renderResultScreen(previousTotal,total){
@@ -906,15 +1218,34 @@ function renderResultScreen(previousTotal,total){
   $('replayButton').classList.toggle('hidden',state.mode==='review'?!readMistakes().length:state.mode==='daily'||!state.selectionPath.length);
 }
 $('replayButton').addEventListener('click',()=>state.mode==='review'?startReview():startSelectedGame(categoryNodes(state.selectionPath)));
+async function playNarration(data,signal,done=()=>{},failed=()=>{}){
+  if(signal.aborted)return;
+  const context=state.countdownAudioContext;
+  if(context&&context.state==='running'){
+    const buffer=await context.decodeAudioData(data.slice(0));
+    if(signal.aborted)return;
+    const source=context.createBufferSource();source.buffer=buffer;source.connect(context.destination);
+    state.narrationSource=source;
+    source.onended=()=>{source.disconnect();if(state.narrationSource===source)state.narrationSource=null;if(!signal.aborted)done();};
+    source.start();return;
+  }
+  const url=URL.createObjectURL(new Blob([data],{type:'audio/mpeg'}));
+  const audio=new Audio(url);state.audio=audio;
+  audio.onended=()=>{URL.revokeObjectURL(url);if(!signal.aborted)done();};
+  audio.onerror=()=>{URL.revokeObjectURL(url);if(!signal.aborted)failed();};
+  signal.addEventListener('abort',()=>{audio.pause();URL.revokeObjectURL(url);},{once:true});
+  try{await audio.play();}catch(error){URL.revokeObjectURL(url);throw error;}
+}
 async function announceQuestion(text){
   const token=++state.questionToken;state.speechController?.abort();state.speechController=new AbortController();
+  const signal=state.speechController.signal;
   try{
-    const response=await fetch('/api/tts',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text,voice:currentGeminiVoice()}),signal:state.speechController.signal});
-    if(!response.ok){let msg='Gemini TTS şu anda kullanılamıyor.';try{const err=await response.json();if(err?.error)msg=err.error;}catch{}throw new Error(msg);}
-    const audioUrl=URL.createObjectURL(await response.blob());if(token!==state.questionToken){URL.revokeObjectURL(audioUrl);return;}
-    const audio=new Audio(audioUrl);state.audio=audio;audio.onended=()=>{URL.revokeObjectURL(audioUrl);if(token===state.questionToken&&!state.locked)beginQuestionTimer();};audio.onerror=()=>{URL.revokeObjectURL(audioUrl);if(token===state.questionToken&&!state.locked)browserSpeak(text,()=>{if(token===state.questionToken&&!state.locked)beginQuestionTimer();});};
-    await audio.play();
-  }catch(error){if(error.name==='AbortError')return;if(token!==state.questionToken)return;if(!state.ttsNoticeShown){toast(`${error?.message||'Gemini kullanılamıyor.'} Tarayıcı sesi deneniyor.`);state.ttsNoticeShown=true;}if(!state.locked)browserSpeak(text,()=>{if(token===state.questionToken&&!state.locked)beginQuestionTimer();});}
+    const response=await fetch('/api/tts',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text,voice:currentNarratorVoice(),pack:selectedNarratorPack(),mood:selectedMood()}),signal:state.speechController.signal});
+    if(!response.ok){let msg='Seslendirme şu anda kullanılamıyor.';try{const err=await response.json();if(err?.error)msg=err.error;}catch{}throw new Error(msg);}
+    const data=await response.arrayBuffer();if(token!==state.questionToken)return;
+    const done=()=>{if(token===state.questionToken&&!state.locked)beginQuestionTimer();};
+    await playNarration(data,signal,done,()=>{if(token===state.questionToken&&!state.locked)browserSpeak(text,done);});
+  }catch(error){if(error.name==='AbortError')return;if(token!==state.questionToken)return;if(!state.ttsNoticeShown){toast(`${error?.message||'Seslendirme kullanılamıyor.'} Tarayıcı sesi deneniyor.`);state.ttsNoticeShown=true;}if(!state.locked)browserSpeak(text,()=>{if(token===state.questionToken&&!state.locked)beginQuestionTimer();});}
 }
 function browserSpeak(text,done=()=>{}){
   if(!('speechSynthesis' in window)){done();return;}
@@ -922,8 +1253,8 @@ function browserSpeak(text,done=()=>{}){
   const utterance=new SpeechSynthesisUtterance(text);
   utterance.lang='tr-TR';
   const voices=window.speechSynthesis.getVoices().filter(v=>v.lang.toLowerCase().startsWith('tr'));
-  const male=currentGeminiVoice()==='male-gemini';
-  const match=voices.find(v=>(/male|erkek|tolga|ahmet/i.test(v.name)&&!/female/i.test(v.name))===male);
+  const male=currentNarratorVoice()==='male-elevenlabs';
+  const match=voices.find(v=>male?(/\bmale\b|erkek|tolga|ahmet|yigit|yiğit/i.test(v.name)&&!/female/i.test(v.name)):/female|kadın|kadin|yelda|emel|filiz|aylin|selin/i.test(v.name));
   if(match||voices[0])utterance.voice=match||voices[0];
   utterance.pitch=male?0.85:1.1;
   let finished=false;
@@ -932,17 +1263,17 @@ function browserSpeak(text,done=()=>{}){
   window.speechSynthesis.speak(utterance);
 }
 function beginQuestionTimer(){if(state.timerActive||state.locked)return;document.querySelectorAll('.answer-button:not(.eliminated)').forEach(button=>button.disabled=false);startTimer();}
-async function speak(text){
+async function speak(text,pack=selectedNarratorPack(),mood=selectedMood()){
+  prepareCountdownAudio();
   const controller=new AbortController();state.speechController?.abort();state.speechController=controller;
-  let url='';
-  try{const response=await fetch('/api/tts',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text,voice:currentGeminiVoice()}),signal:controller.signal});if(!response.ok){let msg='Gemini kullanılamıyor.';try{const err=await response.json();if(err?.error)msg=err.error;}catch{}throw new Error(msg);}url=URL.createObjectURL(await response.blob());if(controller.signal.aborted){URL.revokeObjectURL(url);return;}const audio=new Audio(url);state.audio=audio;audio.onended=()=>URL.revokeObjectURL(url);audio.onerror=()=>URL.revokeObjectURL(url);await audio.play();}
-  catch(error){if(url)URL.revokeObjectURL(url);if(error.name!=='AbortError'){toast(`${error?.message||'Gemini kullanılamıyor.'} Tarayıcı sesi deneniyor.`);browserSpeak(text);}}
+  try{const response=await fetch('/api/tts',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text,voice:currentNarratorVoice(),pack,mood}),signal:controller.signal});if(!response.ok){let msg='Seslendirme kullanılamıyor.';try{const err=await response.json();if(err?.error)msg=err.error;}catch{}throw new Error(msg);}await playNarration(await response.arrayBuffer(),controller.signal);}
+  catch(error){if(error.name!=='AbortError'){toast(`${error?.message||'Seslendirme kullanılamıyor.'} Tarayıcı sesi deneniyor.`);browserSpeak(text);}}
 }
-function stopSpeech(){state.questionToken++;state.speechController?.abort();state.speechController=null;window.speechSynthesis?.cancel();if(state.audio){state.audio.pause();state.audio=null;}}
+function stopSpeech(){state.questionToken++;state.speechController?.abort();state.speechController=null;window.speechSynthesis?.cancel();if(state.narrationSource){state.narrationSource.onended=null;try{state.narrationSource.stop();}catch{}state.narrationSource.disconnect();state.narrationSource=null;}if(state.audio){state.audio.pause();state.audio=null;}}
 function escapeHtml(value){return value.replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));}
 function toggleSound(){state.muted=!state.muted;if(state.muted){radioPlayer.audio?.pause();stopSpeech();state.menuAudio?.pause();}else if(state.menuMusicActive)state.menuAudio?.play().catch(()=>{});syncBackgroundMusic();syncAudioUi();if(state.muted){if(!$('gameScreen').classList.contains('hidden')&&!state.locked)beginQuestionTimer();}toast(state.muted?'Seslendirme kapatıldı':'Seslendirme açıldı');}
 function toast(text){const el=$('toast');el.textContent=text;el.classList.remove('hidden');setTimeout(()=>el.classList.add('hidden'),1500);}
-$('againButton').addEventListener('click',()=>{$('resultScreen').classList.add('hidden');$('setupScreen').classList.remove('hidden');setActiveLobbyTab('navHome');state.theme='general';applyTheme();document.body.classList.remove('in-game');playZenoHomeMusic();window.scrollTo(0,0);});$('skipButton').addEventListener('click',()=>resolveQuestion('skip'));$('soundToggle').addEventListener('click',toggleSound);$('gameSoundToggle').addEventListener('click',toggleSound);$('quitButton').addEventListener('click',()=>{stopTimer();clearTimeout(state.nextTimer);state.gameId++;stopSpeech();stopBackgroundMusic();document.body.classList.remove('in-game');if(state.story){openStory();return;}$('gameScreen').classList.add('hidden');$('selectionScreen').classList.add('hidden');$('setupScreen').classList.remove('hidden');playZenoHomeMusic();window.scrollTo(0,0);});
+$('againButton').addEventListener('click',()=>{$('resultScreen').classList.add('hidden');$('setupScreen').classList.remove('hidden');setActiveLobbyTab('navHome');state.theme='general';applyTheme();document.body.classList.remove('in-game');playZenoHomeMusic();window.scrollTo(0,0);});$('soundToggle').addEventListener('click',toggleSound);$('gameSoundToggle').addEventListener('click',toggleSound);$('quitButton').addEventListener('click',()=>{stopTimer();clearTimeout(state.nextTimer);state.gameId++;stopSpeech();stopBackgroundMusic();document.body.classList.remove('in-game');if(state.story){openStory();return;}$('gameScreen').classList.add('hidden');$('selectionScreen').classList.add('hidden');$('setupScreen').classList.remove('hidden');playZenoHomeMusic();window.scrollTo(0,0);});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!$('storySheet').classList.contains('hidden')){closeStorySheet();return;}if(state.musicIntroActive&&event.key==='Escape'){cancelMusicIntro();return;}if($('gameScreen').classList.contains('hidden')||state.locked)return;if(event.key>='1'&&event.key<='5'){const button=$('answers').children[Number(event.key)-1];button?.click();}if(event.key==='Escape')$('quitButton').click();});
 /* Kazanımlar */
 const STATS_KEY='harfharf-stats',ACH_KEY='harfharf-ach';
@@ -999,6 +1330,8 @@ function applyRewardsTab(){
   const tab=state.rewardsTab==='achievements'?'achievements':'rewards',isAch=tab==='achievements';
   document.querySelectorAll('#rewardsTabs button').forEach(button=>button.classList.toggle('active',button.dataset.tab===tab));
   $('rewardsList').classList.toggle('hidden',isAch);$('achievementsList').classList.toggle('hidden',!isAch);
+  $('rewardFilters').classList.toggle('hidden',isAch);
+  $('rewardViewControls').classList.toggle('hidden',isAch);
   $('rewardsHero').classList.toggle('hidden',isAch);$('achievementsHero').classList.toggle('hidden',!isAch);
   $('rewardsNote').classList.toggle('hidden',isAch);
 }
@@ -1026,14 +1359,14 @@ applyProfile();
 $('musicVolume').addEventListener('input',event=>{
   const value=Number(event.target.value)/100;localStorage.setItem(MUSIC_VOL_KEY,String(value));$('musicVolumeValue').textContent=`%${event.target.value}`;event.target.style.setProperty('--fill',`${event.target.value}%`);
   if(state.menuAudio&&!state.muted)state.menuAudio.volume=.34*value;
-  if(state.backgroundAudio)state.backgroundAudio.volume=(state.musicIntroActive?.38:.2)*value;
+  if(state.backgroundAudio)setGameMusicVolume(state.backgroundAudio,(state.musicIntroActive?.38:.2)*value);
 });
 document.querySelectorAll('#ttsGroup button').forEach(button=>button.addEventListener('click',()=>{const on=button.dataset.tts==='on';on?localStorage.removeItem(TTS_KEY):localStorage.setItem(TTS_KEY,'0');syncSettingsExtras();}));
 document.querySelectorAll('#motionGroup button').forEach(button=>button.addEventListener('click',()=>{const reduce=button.dataset.motion==='reduce';reduce?localStorage.setItem(MOTION_KEY,'1'):localStorage.removeItem(MOTION_KEY);applyMotionPref();syncSettingsExtras();}));
 $('clearMistakesBtn').addEventListener('click',()=>{if(!readMistakes().length)return;if(!confirm('Yanlışlarım listesi temizlensin mi?'))return;localStorage.removeItem('harfharf-mistakes');syncSettingsExtras();toast('Yanlışlarım temizlendi');});
 $('resetProgressBtn').addEventListener('click',()=>{
   if(!confirm('Tüm ilerlemen silinecek: Harf Yolu, puanlar, ödüller, kazanımlar, jokerler ve geçmiş. Bu işlem geri alınamaz. Devam edilsin mi?'))return;
-  ['harfharf-total','harfharf-history','harfharf-story','harfharf-mistakes','harfharf-jokers','harfharf-daily',STATS_KEY,ACH_KEY,RADIO_KEY,MUSIC_PACK_KEY,BACKDROP_KEY].forEach(key=>localStorage.removeItem(key));
+  ['harfharf-total','harfharf-history','harfharf-story','harfharf-mistakes','harfharf-jokers','harfharf-daily',NARRATOR_PACK_KEY,MOOD_KEY,STATS_KEY,ACH_KEY,PERFORMANCE_KEY,RADIO_KEY,MUSIC_PACK_KEY,BACKDROP_KEY,OPENING_KEY].forEach(key=>localStorage.removeItem(key));
   location.reload();
 });
 function initializeOpeningScreen(){
