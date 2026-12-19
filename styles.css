@@ -353,6 +353,7 @@ body:has(#storyScreen:not(.hidden)) #lobbyNav.lobby-nav,body:has(#resultScreen:n
 .lobby-nav-inner{width:min(100%,740px);height:100%;margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
 #lobbyNav.lobby-nav button{position:relative;height:100%;margin:0;padding:6px 4px 4px;border:0;border-radius:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;background:transparent;color:#8c9cc9;box-shadow:none;cursor:pointer;transition:color .2s,background .2s}
 #lobbyNav.lobby-nav button svg{width:23px;height:23px;display:block;transition:transform .2s}
+#lobbyNav.lobby-nav button svg{flex:0 0 23px;align-self:center;overflow:visible}
 #lobbyNav.lobby-nav button small{font:600 11.5px/1 "DM Sans",sans-serif;letter-spacing:.1px}
 #lobbyNav.lobby-nav button:hover{color:#dce6ff}
 #lobbyNav.lobby-nav button:hover svg{transform:translateY(-2px)}
@@ -1292,6 +1293,7 @@ body.backdrop-istanbul .reward-price strong { color:#f6d891 }
 /* Keep category icons and labels on a consistent grid, including emoji glyphs on mobile. */
 #selectionScreen .category-row { display:grid; grid-template-columns:40px minmax(0,1fr) 18px; column-gap:11px }
 #selectionScreen .category-icon { width:40px; height:40px; margin:0; flex:none; display:grid; place-items:center; overflow:hidden; font-size:20px; line-height:1 }
+#selectionScreen .category-icon { align-self:center; justify-self:center; text-align:center; font-family:"Apple Color Emoji","Segoe UI Emoji",sans-serif; }
 #selectionScreen .category-icon svg { display:block; width:20px; height:20px; margin:0 }
 #selectionScreen .category-copy { flex:none; align-self:center }
 #selectionScreen .category-arrow { justify-self:end; align-self:center }
@@ -1754,4 +1756,14 @@ body.in-game[data-scene] .joker-bar button{border-color:color-mix(in srgb,var(--
   .music-intro.opening-stage .music-intro-content{width:min(100%,340px);max-height:100%;justify-content:center}
   .music-intro.opening-stage .music-dial{width:min(76vw,300px,38svh)!important;max-width:100%}
   .music-intro.opening-stage .now-playing-cover,.music-intro.opening-stage .now-playing-progress{display:block!important}
+}
+
+/* Keep the countdown and track title centered in the currently visible mobile viewport. */
+@media(max-width:600px){
+  .music-intro{height:100vh;height:100dvh;min-height:100%;inset:0;overflow-y:auto;overscroll-behavior:contain;padding-top:calc(12px + env(safe-area-inset-top));padding-bottom:calc(12px + env(safe-area-inset-bottom))}
+  .music-intro-content{width:min(100%,360px);margin:auto;flex:0 0 auto}
+  .music-intro.opening-stage{height:100vh;height:100dvh;min-height:100%;}
+  #lobbyNav.lobby-nav button{min-width:0;overflow:visible}
+  #lobbyNav.lobby-nav button svg{flex:0 0 21px;align-self:center;transform:none}
+  #lobbyNav.lobby-nav button small{display:block;max-width:100%;white-space:nowrap;line-height:1.1;text-align:center}
 }

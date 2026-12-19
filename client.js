@@ -833,7 +833,10 @@ function categoryNodes(ids){let siblings=CATEGORY_TREE;return ids.map(id=>{const
 function startStoryChapter(chapterId){
   const chapter=STORY_CHAPTERS.find(item=>item.id===chapterId);if(!chapter||state.gameStartPending)return;
   state.story={id:chapter.id,previousDifficulty:state.story?.previousDifficulty??state.difficulty};state.lastStoryId=chapter.id;state.difficulty=chapter.difficulty;
-  startSelectedGame(categoryNodes(chapter.stage.path)).then(()=>{if(!state.musicIntroActive&&$('gameScreen').classList.contains('hidden'))endStoryRun();});
+  // startSelectedGame resolves as soon as the opening starts. Keep the story
+  // state alive while its countdown is visible; the previous check treated
+  // that intentional transition as a failed launch and returned to the lobby.
+  startSelectedGame(categoryNodes(chapter.stage.path));
 }
 function endStoryRun(){if(!state.story)return;state.difficulty=state.story.previousDifficulty;state.story=null;}
 function completeStoryChapter(){
@@ -1073,7 +1076,11 @@ function beginMusicIntro(){
   const track=pickBackgroundTrack(),title=track?(TRACK_TITLES[track]||track.split('/').at(-1).replace(/\.mp3$/i,'')):'Bu oyun için müzik eklenmedi';
   $('musicIntroTitle').textContent=title;$('musicPoster').dataset.track=track||'';renderMusicDial();const nowPlaying=document.querySelector('.music-now-playing');if(nowPlaying)nowPlaying.innerHTML=`<i></i> ${track?'SIRADAKİ PARÇA':'MÜZİK BEKLENİYOR'}`;
   const countdown=$('musicCountdown');countdown.textContent='';countdown.classList.add('waiting');$('introTime').textContent='4 sn';$('musicIntroCaption').textContent=track?'BİRAZDAN BAŞLIYOR':'MÜZİK EKLENMEMİŞ';
-  $('musicIntro').classList.remove('hidden');$('musicIntro').setAttribute('aria-hidden','false');if(track)playTrack(track,.38,true);
+  $('musicIntro').classList.remove('hidden');$('musicIntro').setAttribute('aria-hidden','false');
+  // Mobile browsers can retain the scroll offset of a deeply nested category.
+  // Reset before presenting the fixed opening so it always fills the viewport.
+  window.scrollTo(0,0);
+  if(track)playTrack(track,.38,true);
   state.musicIntroTimer=setTimeout(()=>{
     let count=3;countdown.textContent=String(count);$('introTime').textContent='3 sn';countdown.classList.remove('waiting');$('musicIntroCaption').textContent='OYUN BAŞLIYOR';countdown.classList.add('tick');state.musicCountdownStarted=true;syncBackgroundMusic();if(nowPlaying&&track)nowPlaying.innerHTML='<i></i> ŞİMDİ ÇALIYOR';playCountdownTick(count);
     state.musicCountdownTimer=setInterval(()=>{
@@ -1242,6 +1249,18 @@ async function playNarration(data,signal,done=()=>{},failed=()=>{}){
   signal.addEventListener('abort',()=>{audio.pause();URL.revokeObjectURL(url);},{once:true});
   try{await audio.play();}catch(error){URL.revokeObjectURL(url);throw error;}
 }
+function playBrowserNarration(text,signal,done=()=>{},failed=()=>{}){
+  if(!('speechSynthesis' in window)||!('SpeechSynthesisUtterance' in window)){failed();return;}
+  window.speechSynthesis.cancel();
+  const utterance=new SpeechSynthesisUtterance(text);
+  utterance.lang='tr-TR';utterance.rate=0.96;
+  const voice=window.speechSynthesis.getVoices().find(item=>item.lang?.toLocaleLowerCase('tr').startsWith('tr'));
+  if(voice)utterance.voice=voice;
+  utterance.onend=()=>{if(!signal.aborted)done();};
+  utterance.onerror=()=>{if(!signal.aborted)failed();};
+  signal.addEventListener('abort',()=>window.speechSynthesis.cancel(),{once:true});
+  window.speechSynthesis.speak(utterance);
+}
 async function announceQuestion(text){
   const token=++state.questionToken;state.speechController?.abort();state.speechController=new AbortController();
   const signal=state.speechController.signal;
@@ -1252,7 +1271,13 @@ async function announceQuestion(text){
     const data=await response.arrayBuffer();if(token!==state.questionToken)return;
     const done=()=>{if(token===state.questionToken&&!state.locked)beginQuestionTimer();};
     await playNarration(data,signal,done,()=>{if(token===state.questionToken&&!state.locked){if(!state.ttsNoticeShown){toast('ElevenLabs sesi çalınamadı. Ses ayarlarını kontrol et.');state.ttsNoticeShown=true;}beginQuestionTimer();}});
-  }catch(error){if(error.name==='AbortError')return;if(token!==state.questionToken)return;if(!state.ttsNoticeShown){const detail=error instanceof TypeError?'Ses sunucusuna ulaşılamadı. Telefonda bilgisayarın yerel IP adresini ve 3001 portunu kullan.':error?.message||'ElevenLabs seslendirmesi kullanılamıyor.';toast(detail);state.ttsNoticeShown=true;}if(!state.locked)beginQuestionTimer();}
+  }catch(error){if(error.name==='AbortError')return;if(token!==state.questionToken)return;
+    if(error?.message?.includes('yapılandırılmalı')){
+      const done=()=>{if(token===state.questionToken&&!state.locked)beginQuestionTimer();};
+      playBrowserNarration(text,signal,done,()=>{if(!state.locked)beginQuestionTimer();});
+      return;
+    }
+    if(!state.ttsNoticeShown){const detail=error instanceof TypeError?'Ses sunucusuna ulaşılamadı. Telefonda bilgisayarın yerel IP adresini ve 3001 portunu kullan.':error?.message||'ElevenLabs seslendirmesi kullanılamıyor.';toast(detail);state.ttsNoticeShown=true;}if(!state.locked)beginQuestionTimer();}
 }
 function beginQuestionTimer(){if(state.timerActive||state.locked)return;document.querySelectorAll('.answer-button:not(.eliminated)').forEach(button=>button.disabled=false);startTimer();}
 async function speak(text,pack=selectedNarratorPack(),mood=selectedMood()){
