@@ -348,7 +348,8 @@ body.backdrop-istanbul .home-stage-decor{display:none}
 #setupScreen button.home-stat:hover{transform:translateY(-3px);filter:brightness(1.07)}
 
 #lobbyNav.lobby-nav{position:fixed;z-index:20;left:0;right:0;bottom:0;transform:none;width:100%;max-width:none;height:calc(68px + env(safe-area-inset-bottom));padding:0 12px env(safe-area-inset-bottom);display:block;border:0;border-top:1px solid #264599;border-radius:0;background:linear-gradient(180deg,#0b1544f2 0%,#070d2ef8 100%);box-shadow:0 -10px 30px #040721b8;backdrop-filter:blur(16px)}
-body.in-game #lobbyNav.lobby-nav,body:has(#storyScreen:not(.hidden)) #lobbyNav.lobby-nav,body:has(#resultScreen:not(.hidden)) #lobbyNav.lobby-nav,body:has(#musicIntro:not(.hidden)) #lobbyNav.lobby-nav{display:none!important}
+body.in-game #lobbyNav.lobby-nav{display:none!important}
+body:has(#storyScreen:not(.hidden)) #lobbyNav.lobby-nav,body:has(#resultScreen:not(.hidden)) #lobbyNav.lobby-nav,body:has(#musicIntro:not(.hidden)) #lobbyNav.lobby-nav{display:none!important}
 .lobby-nav-inner{width:min(100%,740px);height:100%;margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
 #lobbyNav.lobby-nav button{position:relative;height:100%;margin:0;padding:6px 4px 4px;border:0;border-radius:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;background:transparent;color:#8c9cc9;box-shadow:none;cursor:pointer;transition:color .2s,background .2s}
 #lobbyNav.lobby-nav button svg{width:23px;height:23px;display:block;transition:transform .2s}
@@ -1288,6 +1289,12 @@ body.backdrop-istanbul .reward-price strong { color:#f6d891 }
 #selectionScreen .category-copy strong { color:#f3f6ff; font:800 15px/1.2 Manrope,sans-serif }
 #selectionScreen .category-copy small { color:#bdccef; font:500 12px/1.35 "DM Sans",sans-serif }
 #selectionScreen .category-arrow { color:#a9c5f9; font:600 23px/1 Manrope,sans-serif; padding:0 2px }
+/* Keep category icons and labels on a consistent grid, including emoji glyphs on mobile. */
+#selectionScreen .category-row { display:grid; grid-template-columns:40px minmax(0,1fr) 18px; column-gap:11px }
+#selectionScreen .category-icon { width:40px; height:40px; margin:0; flex:none; display:grid; place-items:center; overflow:hidden; font-size:20px; line-height:1 }
+#selectionScreen .category-icon svg { display:block; width:20px; height:20px; margin:0 }
+#selectionScreen .category-copy { flex:none; align-self:center }
+#selectionScreen .category-arrow { justify-self:end; align-self:center }
 #selectionScreen .category-random {
   display:inline-flex; align-items:center; gap:7px; padding:8px 11px; border-radius:10px;
   border:1px solid #5574c1; background:#1a2b6b; color:#d9e8ff;
@@ -1312,7 +1319,8 @@ body.backdrop-istanbul #selectionScreen .category-icon {
 }
 @media(max-width:420px) {
   #selectionScreen .play-option { flex-direction:column; align-items:stretch; gap:5px }
-  #selectionScreen .category-row { padding:9px 10px }
+  #selectionScreen .category-row { grid-template-columns:38px minmax(0,1fr) 16px; column-gap:9px; padding:9px 10px }
+  #selectionScreen .category-icon { width:38px; height:38px }
 }
 @media(prefers-reduced-motion:reduce) {
   #selectionScreen .category-row { transition:none }

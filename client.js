@@ -62,7 +62,7 @@ const foreignCurrentFilmQuestions=fetch('/data/film-yabanci-guncel.json').then(r
 const foreignNostalgiaFilmQuestions=fetch('/data/film-yabanci-nostalji.json').then(response=>{if(!response.ok)throw new Error('Yabancı nostalji film soru dosyası yüklenemedi.');return response.json();}).catch(error=>{console.error(error);return null;});
 const foreignCurrentSeriesQuestions=fetch('/data/dizi-yabanci-guncel.json').then(response=>{if(!response.ok)throw new Error('Güncel yabancı dizi soru dosyası yüklenemedi.');return response.json();}).catch(error=>{console.error(error);return null;});
 const foreignNostalgiaSeriesQuestions=fetch('/data/dizi-yabanci-nostalji.json').then(response=>{if(!response.ok)throw new Error('Yabancı nostalji dizi soru dosyası yüklenemedi.');return response.json();}).catch(error=>{console.error(error);return null;});
-const state={theme:'general',difficulty:'easy',voice:'female-elevenlabs',selectionPath:[],selectionLabels:[],questions:QUESTIONS,musicTracks:[],menuAudio:null,menuMusicActive:false,gameStartPending:false,index:0,score:0,correct:0,wrong:0,passed:0,muted:false,timer:null,deadline:0,locked:false,audio:null,backgroundAudio:null,backgroundTrack:null,countdownAudioContext:null,musicIntroActive:false,musicIntroTimer:null,musicCountdownTimer:null,speechController:null,questionToken:0,ttsNoticeShown:false};
+const state={theme:'general',difficulty:'easy',voice:'female-elevenlabs',selectionPath:[],selectionLabels:[],questions:QUESTIONS,musicTracks:[],menuAudio:null,menuMusicActive:false,gameStartPending:false,gameOpeningReady:false,index:0,score:0,correct:0,wrong:0,passed:0,muted:false,timer:null,deadline:0,locked:false,audio:null,backgroundAudio:null,backgroundTrack:null,countdownAudioContext:null,musicIntroActive:false,musicIntroTimer:null,musicCountdownTimer:null,speechController:null,questionToken:0,ttsNoticeShown:false};
 const STANDARD_GAME_TRACK='zeno/Standart Tema.mp3';
 const TRACK_TITLES={};
 let gameMusicPlayer=null,pendingMusicAudio=null,gameMusicGain=null;
@@ -1064,7 +1064,7 @@ function renderMusicDial(){
   }).join('');
 }
 function beginMusicIntro(){
-  clearTimeout(state.musicIntroTimer);clearInterval(state.musicCountdownTimer);state.musicCountdownTimer=null;state.musicIntroActive=true;state.musicCountdownStarted=false;$('selectionScreen').classList.add('hidden');
+  clearTimeout(state.musicIntroTimer);clearInterval(state.musicCountdownTimer);state.musicCountdownTimer=null;state.gameOpeningReady=false;state.musicIntroActive=true;state.musicCountdownStarted=false;$('selectionScreen').classList.add('hidden');
   const stage=selectedOpening()==='stage';
   $('musicIntro').classList.toggle('opening-stage',stage);
   if(stage)applyOpeningPalette();
@@ -1079,7 +1079,7 @@ function beginMusicIntro(){
     state.musicCountdownTimer=setInterval(()=>{
       count-=1;
       if(count>0){countdown.textContent=String(count);$('introTime').textContent=count+' sn';countdown.classList.remove('tick');void countdown.offsetWidth;countdown.classList.add('tick');playCountdownTick(count);return;}
-      clearInterval(state.musicCountdownTimer);state.musicCountdownTimer=null;state.musicIntroTimer=null;state.musicIntroActive=false;$('musicIntro').classList.add('hidden');$('musicIntro').setAttribute('aria-hidden','true');startGame();
+      clearInterval(state.musicCountdownTimer);state.musicCountdownTimer=null;state.musicIntroTimer=null;state.musicIntroActive=false;state.gameOpeningReady=true;$('musicIntro').classList.add('hidden');$('musicIntro').setAttribute('aria-hidden','true');startGame();
     },1000);
   },1000);
 }
@@ -1137,6 +1137,8 @@ function gameScene(){
   return 'general';
 }
 function startGame(){
+  if(!state.gameOpeningReady){beginMusicIntro();return;}
+  state.gameOpeningReady=false;
   stopTimer();clearTimeout(state.nextTimer);state.gameId=(state.gameId||0)+1;
   state.index=0;state.score=0;state.correct=0;state.wrong=0;state.passed=0;state.results=[];state.locked=false;state.jokerUsed={};
   state.streak=0;state.bestStreak=0;state.streakBonus=0;state.fastest=null;state.performanceAnswers=[];
@@ -1250,7 +1252,7 @@ async function announceQuestion(text){
     const data=await response.arrayBuffer();if(token!==state.questionToken)return;
     const done=()=>{if(token===state.questionToken&&!state.locked)beginQuestionTimer();};
     await playNarration(data,signal,done,()=>{if(token===state.questionToken&&!state.locked){if(!state.ttsNoticeShown){toast('ElevenLabs sesi çalınamadı. Ses ayarlarını kontrol et.');state.ttsNoticeShown=true;}beginQuestionTimer();}});
-  }catch(error){if(error.name==='AbortError')return;if(token!==state.questionToken)return;if(!state.ttsNoticeShown){const detail=error instanceof TypeError?'Ses sunucusuna ulaşılamadı; telefonun ve bilgisayarın aynı ağa bağlı olduğundan emin ol.':error?.message||'ElevenLabs seslendirmesi kullanılamıyor.';toast(detail);state.ttsNoticeShown=true;}if(!state.locked)beginQuestionTimer();}
+  }catch(error){if(error.name==='AbortError')return;if(token!==state.questionToken)return;if(!state.ttsNoticeShown){const detail=error instanceof TypeError?'Ses sunucusuna ulaşılamadı. Telefonda bilgisayarın yerel IP adresini ve 3001 portunu kullan.':error?.message||'ElevenLabs seslendirmesi kullanılamıyor.';toast(detail);state.ttsNoticeShown=true;}if(!state.locked)beginQuestionTimer();}
 }
 function beginQuestionTimer(){if(state.timerActive||state.locked)return;document.querySelectorAll('.answer-button:not(.eliminated)').forEach(button=>button.disabled=false);startTimer();}
 async function speak(text,pack=selectedNarratorPack(),mood=selectedMood()){

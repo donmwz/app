@@ -9,7 +9,7 @@ import dotenv from 'dotenv';
 const ROOT = fileURLToPath(new URL('.', import.meta.url));
 dotenv.config({ path: resolve(ROOT, '.env.local') });
 dotenv.config({ path: resolve(ROOT, '.env') });
-const PORT = Number(process.env.PORT || 3000);
+const PORT = Number(process.env.PORT || 3001);
 process.on('unhandledRejection', (error) => {
   console.error('Unhandled async error:', error instanceof Error ? error.message : String(error));
 });
