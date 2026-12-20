@@ -1813,6 +1813,7 @@ body.in-game[data-scene] .joker-bar button{border-color:color-mix(in srgb,var(--
 .opening-card-caption{color:#dfc78f}
 .opening-card-title{margin-top:5px;color:#f4f7ff;font:800 clamp(25px,7vw,34px)/1.03 Manrope,sans-serif;letter-spacing:-1.3px}
 .opening-card-foot{margin-top:14px;color:#b5c9eb;font-size:8px;letter-spacing:1.2px}
+.opening-countdown-time{margin-top:5px;color:#ffe0a0;font:800 11px/1.2 "DM Sans",sans-serif;letter-spacing:.5px}
 .music-dial .music-countdown{position:absolute;z-index:3;top:20%;left:8%;display:grid;width:54px;height:54px;place-items:center;border:1px solid #f3d18d;border-radius:50%;background:#111b3af2;color:#ffe5aa;font:800 29px/1 Manrope,sans-serif;box-shadow:0 5px 15px #02081755;backdrop-filter:none}
 .music-dial .music-countdown.waiting{visibility:hidden}
 .music-countdown.tick{animation:zenoCountPop .18s ease-out both}
@@ -1843,6 +1844,49 @@ body.reduce-motion .music-intro-content,body.reduce-motion .music-countdown.tick
 #settingsScreen .settings-share-btn>b{color:#83f4de;font:700 20px/1 Manrope,sans-serif}
 @media(max-width:600px){#settingsScreen .settings-share-btn{width:100%;margin:16px auto 7px;min-height:60px;padding:9px 12px;gap:10px}#settingsScreen .settings-share-btn:hover{transform:none}}
 
+/* Polished Zeno stage for the race countdown. */
+.music-intro{
+  background:
+    radial-gradient(ellipse at 50% 44%,#1d4675 0%,#142b53 30%,transparent 62%),
+    radial-gradient(ellipse at 50% 0%,#263f71 0%,transparent 42%),
+    linear-gradient(155deg,#080f25 0%,#101a38 52%,#080d20 100%)
+}
+.music-intro:before,.music-intro:after{display:block!important;position:absolute;left:50%;top:50%;width:min(92vw,650px);height:min(92vw,650px);inset:auto;transform:translate(-50%,-50%);border:1px solid #e3bd7040;border-radius:50%;animation:none!important;opacity:.7}
+.music-intro:after{width:min(76vw,530px);height:min(76vw,530px);border-color:#57dccc24;opacity:.65}
+.music-intro-stars{display:block!important;background-image:radial-gradient(#d9eaff99 1px,transparent 1.5px),radial-gradient(#e9c57688 1px,transparent 1.5px);background-size:71px 71px,113px 113px;background-position:12px 15px,42px 62px;opacity:.22;animation:none!important}
+.music-intro-content{width:min(100%,374px);animation:zenoOpeningEnter .28s ease-out both}
+.music-intro-kicker{align-self:center;gap:8px;margin-bottom:17px;padding:7px 13px;border:1px solid #6be2d065;border-radius:999px;background:#0b1736c9;color:#a8fff0;font-size:9px;letter-spacing:1.4px;box-shadow:0 5px 20px #03091845}
+.music-intro-kicker span{width:12px;height:2px;border-radius:2px;background:#75e8d5}
+.music-dial{width:min(76vw,286px,38vh);filter:drop-shadow(0 18px 28px #02081766)}
+.opening-card{
+  padding:19px 20px 17px;border:1px solid #e5c174a6;border-radius:25px;
+  background:linear-gradient(150deg,#203f68 0%,#122951 48%,#111a3a 100%);
+  box-shadow:0 0 0 5px #e8c67410,0 0 0 1px #55dacd35,0 22px 48px #02081775,inset 0 1px #ffffff26
+}
+.opening-card:before{background:radial-gradient(circle at 50% 23%,#e9c87530,transparent 33%),linear-gradient(135deg,#51e5d51b,transparent 50%)}
+.opening-card:after{content:"";position:absolute;z-index:-1;inset:8px;border:1px solid #d8e8ff18;border-radius:18px;pointer-events:none}
+.opening-card-eyebrow{display:inline-flex;align-items:center;gap:7px;color:#dbeaff;font-size:8px;letter-spacing:1.7px}
+.opening-card-eyebrow:before{content:"";width:6px;height:6px;border-radius:50%;background:#73e8d8;box-shadow:0 0 8px #73e8d8}
+.opening-card-mark{top:13%!important;right:50%!important;width:112px!important;height:112px!important;transform:translateX(50%);border:2px solid #f4d18b!important;border-radius:22px!important;box-shadow:0 7px 20px #02081770,0 0 0 5px #f1cf8517}
+.opening-card-rule{width:52px;height:3px;margin:15px 0 10px;border-radius:3px;background:linear-gradient(90deg,#f0c97d,#63e2d2)}
+.opening-card-caption{color:#f1cf88;font-size:8px;letter-spacing:1.8px}
+.opening-card-title{margin-top:7px;font-size:clamp(27px,7.4vw,36px);line-height:1.02;letter-spacing:-1.6px;text-shadow:0 3px 12px #06112a66}
+.opening-card-foot{display:flex;align-items:center;gap:7px;width:100%;margin-top:13px;padding-top:10px;border-top:1px solid #d2e5ff22;color:#bcd0f0;font-size:8px;letter-spacing:1.3px}
+.opening-card-foot:before{content:"";width:5px;height:5px;border-radius:50%;background:#f3cc7d}
+.opening-countdown-time{align-self:flex-end;margin-top:6px;padding:3px 7px;border:1px solid #f0cf8a4a;border-radius:999px;background:#0b1736a8;color:#fff0bd;font:800 9px/1.1 Manrope,sans-serif;letter-spacing:.4px}
+.music-dial .music-countdown{top:44%;left:50%;width:62px;height:62px;transform:translate(-50%,-50%);border:1px solid #ffffff!important;background:linear-gradient(145deg,#ffe5a3,#d99842)!important;color:#101b3b!important;font-size:34px!important;box-shadow:0 0 0 6px #122247b8,0 8px 22px #02081788!important}
+.music-countdown.tick{animation:zenoCountPop .2s cubic-bezier(.2,.8,.2,1) both}
+.music-intro-copy{margin-top:17px;padding:0 4px}
+.music-now-playing{display:inline-flex;align-items:center;gap:6px;padding:5px 8px;border:1px solid #6ddfce40;border-radius:7px;background:#0a17349c;color:#91f5e4;font-size:8px;letter-spacing:1.2px}
+.music-now-playing i{width:5px;height:5px;border-radius:50%;background:#7df2d9;box-shadow:0 0 8px #7df2d9;animation:none!important}
+.music-intro-copy h1{margin-top:9px;font-size:clamp(21px,5.8vw,27px);letter-spacing:-.7px}
+.music-intro-copy p{color:#cad7ef;font-size:12px}
+.music-intro-caption{align-self:center;margin-top:13px;padding:6px 10px;border:1px solid #e6c67b3b;border-radius:999px;background:#101a38a6;color:#f2d28a;font-size:8px;letter-spacing:1.5px}
+@media(max-width:380px){.music-intro-content{width:min(100%,340px)}.music-dial{width:min(74vw,260px,36vh)}.opening-card{padding:17px}.opening-card-mark{width:100px!important;height:100px!important}}
+@media(max-height:600px){.music-intro{overflow-y:auto}.music-intro-kicker{margin-bottom:8px}.music-dial{width:min(52vw,230px,42vh)}.music-intro-copy{margin-top:10px}.music-intro-caption{margin-top:7px}}
+body.reduce-motion .music-intro-content,body.reduce-motion .music-countdown.tick{animation:none!important}
+@keyframes zenoCountPop{from{transform:translate(-50%,-50%) scale(.9);opacity:.7}to{transform:translate(-50%,-50%) scale(1);opacity:1}}
+
 @media(max-width:600px){
   body.in-game .game-category{
     display:flex!important;align-items:center;justify-content:center;gap:5px;justify-self:stretch;
@@ -1857,7 +1901,41 @@ body.reduce-motion .music-intro-content,body.reduce-motion .music-countdown.tick
 }
 
 .zeno-opening .opening-mark{display:block;aspect-ratio:1;object-fit:cover;border-radius:14px;filter:drop-shadow(0 12px 20px #03061780);animation:none}
-.opening-card-mark{top:13%!important;right:9%!important;width:92px!important;height:92px!important;border-radius:14px!important;object-fit:cover;box-shadow:0 5px 18px #02081766}
+.opening-card-mark{top:13%!important;left:50%;right:auto!important;width:112px!important;height:112px!important;transform:translateX(-50%);border-radius:22px!important;object-fit:cover;box-shadow:0 7px 20px #02081770,0 0 0 5px #f1cf8517}
+
+/* Final opening palette: match Zeno's midnight blue, indigo and cyan UI. */
+.music-intro{
+  background:
+    radial-gradient(ellipse at 50% 38%,#163a78 0%,#101f4a 29%,transparent 61%),
+    radial-gradient(ellipse at 8% 86%,#452e8a40 0%,transparent 35%),
+    radial-gradient(ellipse at 92% 15%,#126c8b38 0%,transparent 32%),
+    linear-gradient(155deg,#070b1d 0%,#0c1430 55%,#080d20 100%)
+}
+.music-intro:before{border-color:#6e96ff35;box-shadow:0 0 55px #4b6dff0b}
+.music-intro:after{border-color:#56e0e030}
+.music-intro-kicker{border-color:#54d7e34a;background:#0c1837d9;color:#9defff;box-shadow:0 8px 26px #03081755}
+.music-intro-kicker span{background:#68e3ef}
+.opening-card{
+  border:1px solid #62d9eb9c;border-radius:25px;
+  background:linear-gradient(148deg,#172d62 0%,#101f49 54%,#171c4b 100%);
+  box-shadow:0 0 0 1px #526ff324,0 18px 48px #02081780,inset 0 1px #d8eeff20
+}
+.opening-card:before{background:radial-gradient(circle at 50% 21%,#78dfff21,transparent 34%),linear-gradient(135deg,#5b7aff15,transparent 52%)}
+.opening-card:after{border-color:#c1d7ff17}
+.opening-card-eyebrow{color:#cceaff}
+.opening-card-eyebrow:before{background:#62e8e1;box-shadow:0 0 9px #62e8e1}
+.opening-card-mark{border-color:#78e6f0!important;box-shadow:0 6px 20px #02081780,0 0 0 5px #5fe0ee14}
+.opening-card-rule{background:linear-gradient(90deg,#6486ff,#55e2e0)}
+.opening-card-caption{color:#91dfff}
+.opening-card-title{color:#f4f8ff;text-shadow:0 3px 14px #06112a80}
+.opening-card-foot{border-color:#a4baff20;color:#b9cdf1}
+.opening-card-foot:before{background:#63e5dd}
+.opening-countdown-time{border-color:#66ddeb59;background:#0b1838d9;color:#b7f8ff}
+.music-dial .music-countdown{border-color:#e5f7ff!important;background:linear-gradient(145deg,#a2f4ff,#5f8dff 72%)!important;color:#07152e!important;box-shadow:0 0 0 6px #122247c9,0 8px 24px #020817a0!important}
+.music-now-playing{border-color:#62dce84a;background:#0a1734c9;color:#9aeee8}
+.music-now-playing i{background:#73f0dc;box-shadow:0 0 8px #73f0dc}
+.music-intro-caption{border-color:#78dfff38;background:#101a38d9;color:#b6eaff}
+.music-intro-cancel{border-color:#61dbe66e;background:#0d1c40;color:#c9faff}
 
 /* Compact voice-pair cards: keep the title readable and separate choosing from listening. */
 .reward-collection.view-list .reward-card-voice-pair{grid-template-columns:78px minmax(0,1fr);}
