@@ -573,12 +573,12 @@
               <button type="button" class="active" data-voice="female-elevenlabs">Kadın</button>
               <button type="button" data-voice="male-elevenlabs">Erkek</button>
               <button type="button" data-voice="duo-elevenlabs">Sırayla</button>
-              <button type="button" data-voice="talia-elevenlabs">Talia</button>
+              <button type="button" data-voice="talia-elevenlabs">Talya</button>
               <button type="button" data-voice="elara-elevenlabs">Elara</button>
-              <button type="button" data-voice="jade-elevenlabs">Jade</button>
-              <button type="button" data-voice="lawrence-elevenlabs">Lawrence</button>
-              <button type="button" data-voice="warren-elevenlabs">Warren</button>
-              <button type="button" data-voice="caleb-elevenlabs">Caleb</button>
+              <button type="button" data-voice="jade-elevenlabs">Ceyda</button>
+              <button type="button" data-voice="lawrence-elevenlabs">Lorens</button>
+              <button type="button" data-voice="warren-elevenlabs">Varen</button>
+              <button type="button" data-voice="caleb-elevenlabs">Kaleb</button>
             </div>
             <label class="narrator-pack-label" for="narratorPackSelect">Sunucu paketi</label>
             <select id="narratorPackSelect" class="narrator-pack-select"><option value="standard">Standart sunucular</option></select>
@@ -588,7 +588,7 @@
               <button type="button" class="settings-test-btn" id="moodPreviewBtn">▶ Dinle</button>
             </div>
             <p class="settings-hint" id="moodHint">Duygu durumları 5.000 puanda açılır.</p>
-            <p class="settings-hint">ElevenLabs sunucularından ses seç. Sırayla seçeneği kadın ve erkek sunucuları dönüşümlü kullanır.</p>
+            <p class="settings-hint">Açtığın sunucu seslerinden birini seç. Sırayla seçeneği kadın ve erkek sunucuları dönüşümlü kullanır.</p>
           </div>
         </article>
 
@@ -701,6 +701,18 @@
       <div class="result-unlock hidden" id="resultUnlock"></div>
       <div id="resultStory" class="story-result hidden"></div>
       <div class="rs-actions" id="resultActions"><button class="rs-secondary" id="againButton">⌂ Ana sayfa</button><button class="rs-primary" id="replayButton">↻ Tekrar oyna</button></div>
+      <div id="celebrationOverlay" class="celebration-overlay hidden" aria-hidden="true">
+        <div class="celebration-confetti" aria-hidden="true"></div>
+        <section class="celebration-card" role="dialog" aria-modal="true" aria-labelledby="celebrationTitle">
+          <button id="celebrationClose" class="celebration-close" type="button" aria-label="Kapat">×</button>
+          <div class="celebration-emblem" aria-hidden="true"><span>✦</span><i>✧</i><b>★</b></div>
+          <p class="celebration-eyebrow" id="celebrationEyebrow">ÖDÜL KAZANDIN</p>
+          <h2 id="celebrationTitle">Harika iş çıkardın!</h2>
+          <p class="celebration-subtitle" id="celebrationSubtitle"></p>
+          <div class="celebration-items" id="celebrationItems"></div>
+          <button id="celebrationDone" class="celebration-done" type="button">Harika! <span>✦</span></button>
+        </section>
+      </div>
     </section>
   </main>
   <nav class="lobby-nav" id="lobbyNav" aria-label="Ana menü">

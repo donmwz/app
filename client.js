@@ -100,7 +100,22 @@ function primeGameMusic(){
 }
 musicUnlockButton.addEventListener('click',()=>{if(pendingMusicAudio)playMusicAudio(pendingMusicAudio);});
 document.addEventListener('pointerdown',event=>{if(state.countdownAudioContext?.state==='suspended')prepareCountdownAudio();if(event.target!==musicUnlockButton&&pendingMusicAudio&&!state.muted)playMusicAudio(pendingMusicAudio);});
-document.addEventListener('visibilitychange',()=>{if(!document.hidden&&state.countdownAudioContext?.state==='suspended')prepareCountdownAudio();});
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden){
+    if(!$('gameScreen').classList.contains('hidden')){
+      if(state.timerActive){state.pausedTimerRemaining=Math.max(0,state.deadline-Date.now());stopTimer();}
+      if(state.nextTimer){state.pausedNextRemaining=Math.max(0,state.nextDeadline-Date.now());clearTimeout(state.nextTimer);state.nextTimer=null;}
+    }
+    return;
+  }
+  if(state.countdownAudioContext?.state==='suspended')prepareCountdownAudio();
+  if($('gameScreen').classList.contains('hidden'))return;
+  if(Number.isFinite(state.pausedNextRemaining)){
+    const remaining=state.pausedNextRemaining;state.pausedNextRemaining=null;scheduleNext(remaining);
+  }else if(Number.isFinite(state.pausedTimerRemaining)){
+    const remaining=state.pausedTimerRemaining;state.pausedTimerRemaining=null;startTimer(remaining);
+  }
+});
 async function loadGameMusic(){
   if(selectedMusicPack()){const tracks=await loadSelectedMusicTracks();if(tracks.length)return tracks;}
   return [STANDARD_GAME_TRACK];
@@ -170,16 +185,20 @@ applyMotionPref();
 function applyTheme(){document.body.classList.remove('theme-general','theme-cinema','theme-music','theme-sport');if(THEMES[state.theme]?.class)document.body.classList.add(THEMES[state.theme].class);}
 applyTheme();
 const REWARDS=[
-  {points:500,icon:'🌃',title:'Night to Istanbul',description:'Ana ekran ve Harf Yolu için İstanbul gecesi teması.',theme:'istanbul'},
+  {points:500,icon:'🌃',title:'İstanbul Gecesi',description:'Ana ekran ve Harf Yolu için İstanbul gecesi teması.',theme:'istanbul'},
   {points:1000,icon:'📻',title:'Osman İşmen Radyosu',description:'Yarışma sırasında Osman İşmen Orkestrası parçalarını çal.',feature:'radio'},
-  {points:1500,icon:'🎛️',title:'Zeno Classic',description:'Zeno’nun klasik yarışma programı teması: ana ekran ve Harf Yolu.',theme:'zeno'},
+  {points:1500,icon:'🎛️',title:'Zeno Klasik',description:'Zeno’nun klasik yarışma programı teması: ana ekran ve Harf Yolu.',theme:'zeno'},
   {points:2000,icon:'🏴‍☠️',title:'Karayip Korsanları Müzik Paketi',description:'Karayip Korsanları parçalarını yarışma müziği olarak seç.',feature:'pirates'},
-  {points:2500,icon:'🎙️',title:'Sahne Sunucuları',description:'Charlotte ve George ile yeni bir sunucu çifti.',narrator:'sahne'},
+  {points:2500,icon:'🎙️',title:'Sahne Sunucuları',description:'Şarlot ve Corc ile yeni bir sunucu çifti.',narrator:'sahne'},
   {points:3000,icon:'🎬',title:'Klasik Açılış Paketi',description:'Önceki 29 harfli Zeno çarkını ve klasik geri sayım seslerini yeniden kullan.',feature:'opening'},
-  {points:3500,icon:'🎤',title:'Final Sunucuları',description:'Matilda ve Daniel ile yeni bir sunucu çifti.',narrator:'final'},
+  {points:3500,icon:'🎤',title:'Final Sunucuları',description:'Matilda ve Danyel ile yeni bir sunucu çifti.',narrator:'final'},
   {points:5000,icon:'🏅',title:'Özel profil rozeti',description:'Profilinde görünen altın oyuncu rozeti.'},
   {points:5000,icon:'🎭',title:'Duygu Durumları',description:'Şakacı, eğlenceli, coşkulu, bilge, sakin, gizemli, ciddi, heyecanlı ve öğretici okuma tarzlarını aç.',feature:'moods'},
+  {points:6000,icon:'🎙️',title:'Sunucu Ses Paketi I',description:'Talya ve Elara seslerini aç.',voices:['talia-elevenlabs','elara-elevenlabs']},
+  {points:7500,icon:'🎙️',title:'Sunucu Ses Paketi II',description:'Ceyda ve Lorens seslerini aç.',voices:['jade-elevenlabs','lawrence-elevenlabs']},
+  {points:9000,icon:'🎙️',title:'Sunucu Ses Paketi III',description:'Varen ve Kaleb seslerini aç.',voices:['warren-elevenlabs','caleb-elevenlabs']},
 ];
+const SCORE_MILESTONES=[1000,2500,5000,7500,10000,15000,20000];
 
 if(window.ZENO_AURORA) REWARDS.unshift(window.ZENO_AURORA.reward);
 const OPENING_KEY='harfharf-opening';
@@ -321,6 +340,8 @@ const radioPlayer={tracks:[],durations:{},index:-1,audio:null,start:0,ready:fals
 function syncRewardPerks(){
   syncNarratorPacks();
   syncMoods();
+  if(REWARDS.some(reward=>reward.voices?.includes(state.voice))&&!REWARDS.some(reward=>reward.voices?.includes(state.voice)&&rewardAvailable(reward))){state.voice='female-elevenlabs';localStorage.setItem(VOICE_KEY,state.voice);}
+  syncVoiceUi();
   if(!rewardUnlocked('radio')&&localStorage.getItem(RADIO_KEY)==='1')localStorage.removeItem(RADIO_KEY);
   const saved=localStorage.getItem(MUSIC_PACK_KEY);
   if(saved&&(!MUSIC_PACKS[saved]||!rewardUnlocked(MUSIC_PACKS[saved].feature)))localStorage.removeItem(MUSIC_PACK_KEY);
@@ -355,7 +376,7 @@ function readProfile(){try{const profile=JSON.parse(localStorage.getItem(PROFILE
 function saveProfile(patch){localStorage.setItem(PROFILE_KEY,JSON.stringify({...readProfile(),...patch}));applyProfile();}
 function applyProfile(){
   renderPerformance();
-  const {name,avatar}=readProfile(),score=totalScore(),display=name||'Oyuncu',face=avatar||(score>=REWARDS.at(-1).points||promoActive()?'🏅':'👤');
+  const {name,avatar}=readProfile(),score=totalScore(),display=name||'Oyuncu',face=avatar||(score>=5000||promoActive()?'🏅':'👤');
   const nameEl=document.querySelector('.player-copy strong'),faceEl=document.querySelector('.player-avatar');
   if(nameEl)nameEl.textContent=display.toLocaleUpperCase('tr-TR');if(faceEl)faceEl.textContent=face;
   if($('auroraName'))$('auroraName').textContent=display;
@@ -368,7 +389,7 @@ function applyProfile(){
     document.querySelectorAll('#avatarPicker button').forEach(button=>button.classList.toggle('active',button.dataset.avatar===avatar));
   }
 }
-const updateTotal=()=>{const score=totalScore();$('totalScore').textContent=score.toLocaleString('tr-TR');$('playerLevel').textContent=String(Math.floor(score/100)+1);if($('auroraLevel')){$('auroraLevel').textContent=String(Math.floor(score/100)+1);$('auroraXpBar').style.width=`${Math.max(6,score%100)}%`;}applyProfile();renderHomeDashboard(score);if($('voicePackGroup'))syncRewardPerks();};
+const updateTotal=()=>{const score=totalScore();$('totalScore').textContent=score.toLocaleString('tr-TR');$('playerLevel').textContent=String(Math.floor(score/100)+1);if($('auroraLevel')){$('auroraLevel').textContent=String(Math.floor(score/100)+1);$('auroraXpBar').style.width=`${Math.max(6,score%100)}%`;}applyProfile();renderHomeDashboard(score);syncRewardPerks();};
 function renderHomeDashboard(score){
   score=promoActive()?Math.max(score,...REWARDS.map(reward=>reward.points)):score;
   const next=REWARDS.find(reward=>score<reward.points),previous=next?[...REWARDS].reverse().find(reward=>reward.points<=score)?.points||0:0,history=readHistory();
@@ -378,8 +399,6 @@ function renderHomeDashboard(score){
   $('homeBestScore').textContent=(history.length?Math.max(...history.map(entry=>entry.score)):0).toLocaleString('tr-TR');$('homeBestHint').textContent=history.length?`${history.length} yarışma oynandı`:'İlk rekorunu kır';
 }
 function readHistory(){try{const history=JSON.parse(localStorage.getItem('harfharf-history')||'[]');return Array.isArray(history)?history:[];}catch{return[];}}
-updateTotal();applyBackdrop();
-
 function setGroup(group,value){document.querySelectorAll(`#${group} button`).forEach(b=>b.classList.toggle('active',b.dataset.value===value));}
 document.querySelectorAll('.category-card').forEach(button=>button.addEventListener('click',()=>{
   document.querySelectorAll('.category-card').forEach(b=>b.classList.remove('selected'));
@@ -392,13 +411,15 @@ function updateSettingsSummary(){setGroup('difficultyGroup',state.difficulty);}
 updateSettingsSummary();
 const VOICE_KEY='harfharf-voice';
 const VALID_VOICES=['female-elevenlabs','male-elevenlabs','duo-elevenlabs','talia-elevenlabs','elara-elevenlabs','jade-elevenlabs','lawrence-elevenlabs','warren-elevenlabs','caleb-elevenlabs'];
+const VOICE_LABELS={'female-elevenlabs':'Kadın','male-elevenlabs':'Erkek','duo-elevenlabs':'Sırayla','talia-elevenlabs':'Talya','elara-elevenlabs':'Elara','jade-elevenlabs':'Ceyda','lawrence-elevenlabs':'Lorens','warren-elevenlabs':'Varen','caleb-elevenlabs':'Kaleb'};
+const voiceRewardAvailable=id=>!REWARDS.some(reward=>reward.voices?.includes(id))||REWARDS.some(reward=>reward.voices?.includes(id)&&rewardAvailable(reward));
 function currentNarratorVoice(){return state.voice==='duo-elevenlabs'?(state.index%2===0?'female-elevenlabs':'male-elevenlabs'):state.voice;}
 {
   const saved=localStorage.getItem(VOICE_KEY)?.replace('-gemini','-elevenlabs');
-  state.voice=VALID_VOICES.includes(saved)?saved:(saved?.startsWith('male')||saved==='p-bilge'||saved==='p-spiker'||saved==='p-gizemli'||saved==='p-robot'?'male-elevenlabs':'female-elevenlabs');
+  state.voice=VALID_VOICES.includes(saved)&&voiceRewardAvailable(saved)?saved:(saved?.startsWith('male')||saved==='p-bilge'||saved==='p-spiker'||saved==='p-gizemli'||saved==='p-robot'?'male-elevenlabs':'female-elevenlabs');
 }
 function setVoice(id){
-  if(!VALID_VOICES.includes(id))return;
+  if(!VALID_VOICES.includes(id)||!voiceRewardAvailable(id))return;
   state.voice=id;localStorage.setItem(VOICE_KEY,id);syncVoiceUi();
 }
 function previewVoice(){
@@ -408,7 +429,12 @@ function previewVoice(){
 function syncVoiceUi(){
   document.querySelectorAll('#voiceGroup button').forEach(btn=>{
     const active=btn.dataset.voice===state.voice;
+    const unlocked=voiceRewardAvailable(btn.dataset.voice);
     btn.classList.toggle('active',active);btn.setAttribute('aria-pressed',String(active));
+    btn.disabled=!unlocked;
+    const reward=REWARDS.find(item=>item.voices?.includes(btn.dataset.voice));
+    btn.textContent=unlocked?VOICE_LABELS[btn.dataset.voice]:`${VOICE_LABELS[btn.dataset.voice]} · ${reward.points.toLocaleString('tr-TR')}`;
+    if(reward)btn.title=unlocked?`${VOICE_LABELS[btn.dataset.voice]} sesi açık`:`${reward.points.toLocaleString('tr-TR')} puanda açılır`;
   });
 }
 $('voiceGroup').querySelectorAll('button').forEach(btn=>btn.addEventListener('click',()=>setVoice(btn.dataset.voice)));
@@ -418,7 +444,7 @@ $('moodSelect').addEventListener('change',event=>{if(rewardUnlocked('moods'))loc
 $('moodPreviewBtn').addEventListener('click',()=>{if(state.muted){toast('Önce sesleri açmalısın.');return;}speak('Zeno bilgi yarışmasına hoş geldiniz!');});
 syncNarratorPacks();
 syncMoods();
-syncVoiceUi();syncAudioUi();syncRewardPerks();
+syncVoiceUi();syncAudioUi();syncRewardPerks();updateTotal();applyBackdrop();
 function syncAudioUi(){
   const icon=state.muted?'♩':'♫';
   if($('soundIcon'))$('soundIcon').textContent=icon;
@@ -528,7 +554,7 @@ $('rewardViewControls').addEventListener('click',event=>{
   rewardView=button.dataset.rewardView;localStorage.setItem(REWARD_VIEW_KEY,rewardView);syncRewardView();
 });
 syncRewardView();
-function rewardKind(reward){return reward.theme?'theme':reward.feature==='opening'?'opening':reward.narrator||reward.feature==='moods'?'voice':reward.feature==='radio'||reward.feature==='pirates'?'music':'profile';}
+function rewardKind(reward){return reward.theme?'theme':reward.feature==='opening'?'opening':reward.voices||reward.narrator||reward.feature==='moods'?'voice':reward.feature==='radio'||reward.feature==='pirates'?'music':'profile';}
 function rewardIllustration(reward,kind){
   if(kind==='theme')return `<div class="reward-art reward-art-theme reward-art-${reward.theme}" aria-hidden="true"><i></i><i></i><i></i></div>`;
   if(kind==='opening')return '<div class="reward-art reward-art-opening" aria-hidden="true"><span class="opening-art-bars">▂ ▅ ▇ ▃ ▆</span></div>';
@@ -546,19 +572,21 @@ function renderRewards(){
     const pack=reward.feature==='radio'?'osman':reward.feature==='pirates'?'pirates':null;
     const packOn=pack&&selectedMusicPack()===pack;
     const narratorOn=reward.narrator&&selectedNarratorPack()===reward.narrator;
+    const voiceOn=reward.voices?.includes(state.voice);
     const openingOn=reward.feature==='opening'&&selectedOpening()==='classic';
     let status;
     if(reward.theme&&unlocked)status='<button class="hub-use'+(inUse?' active':'')+'" data-theme="'+reward.theme+'">'+(inUse?'Kullanılıyor ✓':'Kullan')+'</button>';
     else if(pack&&unlocked)status='<button class="hub-use'+(packOn?' active':'')+'" data-music-pack="'+pack+'">'+(packOn?'Kullanılıyor ✓':'Paketi Kullan')+'</button>';
     else if(reward.narrator&&unlocked)status='<button class="hub-use'+(narratorOn?' active':'')+'" data-narrator-pack="'+reward.narrator+'">'+(narratorOn?'Kullanılıyor ✓':'Paketi Kullan')+'</button>';
+    else if(reward.voices&&unlocked)status=`<div class="voice-pair-controls">${reward.voices.map(id=>`<div class="voice-pair-row"><button type="button" class="voice-pair-select${state.voice===id?' active':''}" data-voice-reward="${id}" aria-pressed="${state.voice===id}"><span>${VOICE_LABELS[id]}</span><i>${state.voice===id?'Seçili':'Seç'}</i></button><button type="button" class="voice-pair-preview" data-voice-preview="${id}" aria-label="${VOICE_LABELS[id]} sesini dinle" title="${VOICE_LABELS[id]} sesini dinle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.8v12.4L18 12 8 5.8Z" fill="currentColor"/></svg></button></div>`).join('')}</div>`;
     else if(reward.feature==='opening'&&unlocked)status='<button class="hub-use'+(openingOn?' active':'')+'" data-opening="classic">Klasik Çark</button><button class="hub-use'+(!openingOn?' active':'')+'" data-opening="stage">Zeno Akış</button>';
     else if(reward.feature==='moods'&&unlocked)status='<button class="hub-use" data-open-moods="1">Duygu seç</button>';
     else status=unlocked&&kind==='profile'?'<small>Profilinde etkin</small>':'';
-    const action=status+(reward.theme?'<button class="hub-preview" data-preview="'+reward.theme+'">Önizle</button>':pack?'<button class="hub-preview radio-sample-btn" data-music-preview="'+pack+'">▶ Dinle</button>':reward.narrator&&unlocked?'<button class="hub-preview" data-narrator-preview="'+reward.narrator+'">▶ Dinle</button>':'');
-    const active=inUse||packOn||narratorOn||openingOn;
+    const action=status+(reward.voices?'':reward.theme?'<button class="hub-preview" data-preview="'+reward.theme+'">Önizle</button>':pack?'<button class="hub-preview radio-sample-btn" data-music-preview="'+pack+'">▶ Dinle</button>':reward.narrator&&unlocked?'<button class="hub-preview" data-narrator-preview="'+reward.narrator+'">▶ Dinle</button>':'');
+    const active=inUse||packOn||narratorOn||voiceOn||openingOn;
     const stateLabel=active?'Kullanımda':unlocked?'Açık':'Kilitli';
     const priceLabel=reward.points===0?'Başlangıç':'Açılma puanı';
-    return `<article class="reward-card reward-kind-${kind} ${unlocked?'is-unlocked':'is-locked'}">${rewardIllustration(reward,kind)}<div class="reward-card-body"><div class="reward-card-meta"><span class="reward-state ${active?'is-active':''}">${stateLabel}</span></div><h3>${reward.title}</h3><p>${reward.description}</p><div class="reward-price"><span>${priceLabel}</span><strong>${formatPoints(reward.points)} <small>puan</small></strong></div>${unlocked?'':`<div class="reward-progress" aria-label="${Math.round(progress)} yüzde"><i style="width:${progress}%"></i></div><small class="reward-remaining">${formatPoints(reward.points-total)} puan kaldı</small>`}<div class="reward-actions">${action}</div></div></article>`;
+    return `<article class="reward-card reward-kind-${kind}${reward.voices?' reward-card-voice-pair':''} ${unlocked?'is-unlocked':'is-locked'}">${rewardIllustration(reward,kind)}<div class="reward-card-body"><div class="reward-card-meta"><span class="reward-state ${active?'is-active':''}">${stateLabel}</span></div><h3>${reward.title}</h3><p>${reward.description}</p><div class="reward-price"><span>${priceLabel}</span><strong>${formatPoints(reward.points)} <small>puan</small></strong></div>${unlocked?'':`<div class="reward-progress" aria-label="${Math.round(progress)} yüzde"><i style="width:${progress}%"></i></div><small class="reward-remaining">${formatPoints(reward.points-total)} puan kaldı</small>`}<div class="reward-actions">${action}</div></div></article>`;
   }
   $('rewardsList').innerHTML=Object.entries(REWARD_KINDS).filter(([kind])=>rewardFilter==='all'||rewardFilter==='owned'||rewardFilter===kind).map(([kind,label])=>{
     const items=REWARDS.filter(reward=>rewardKind(reward)===kind&&(rewardFilter!=='owned'||rewardAvailable(reward)));if(!items.length)return '';
@@ -567,6 +595,8 @@ function renderRewards(){
   $('rewardsList').querySelectorAll('.hub-use[data-theme]').forEach(button=>button.addEventListener('click',()=>toggleBackdrop(button.dataset.theme)));
   $('rewardsList').querySelectorAll('[data-music-pack]').forEach(button=>button.addEventListener('click',()=>toggleMusicPack(button.dataset.musicPack)));
   $('rewardsList').querySelectorAll('[data-narrator-pack]').forEach(button=>button.addEventListener('click',()=>{const pack=button.dataset.narratorPack;setNarratorPack(selectedNarratorPack()===pack?'standard':pack);renderRewards();}));
+  $('rewardsList').querySelectorAll('[data-voice-reward]').forEach(button=>button.addEventListener('click',()=>{setVoice(button.dataset.voiceReward);renderRewards();}));
+  $('rewardsList').querySelectorAll('[data-voice-preview]').forEach(button=>button.addEventListener('click',()=>{if(state.muted){toast('Önce sesleri açmalısın.');return;}speak('Zeno bilgi yarışmasına hoş geldiniz!',selectedNarratorPack(),selectedMood(),button.dataset.voicePreview);}));
   $('rewardsList').querySelectorAll('[data-narrator-preview]').forEach(button=>button.addEventListener('click',()=>{if(state.muted){toast('Önce sesleri açmalısın.');return;}speak('Zeno bilgi yarışmasına hoş geldiniz!',button.dataset.narratorPreview);}));
   $('rewardsList').querySelectorAll('[data-open-moods]').forEach(button=>button.addEventListener('click',()=>{openSettingsScreen();$('moodSelect').focus();}));
   $('rewardsList').querySelectorAll('[data-opening]').forEach(button=>button.addEventListener('click',()=>setOpening(button.dataset.opening)));
@@ -1176,8 +1206,8 @@ const activeSpeed=()=>{
 };
 function stopTimer(){clearInterval(state.timer);state.timer=null;state.timerActive=false;}
 function resetTimerUi(){const duration=activeSpeed();$('timerBar').style.width='100%';$('timerText').textContent=(duration/1000).toFixed(1);}
-function scheduleNext(ms){clearTimeout(state.nextTimer);const id=state.gameId;state.nextTimer=setTimeout(()=>{if(id!==state.gameId)return;state.index++;renderQuestion();},ms);}
-function startTimer(){stopTimer();state.duration=activeSpeed();state.deadline=Date.now()+state.duration;state.timerActive=true;resetTimerUi();updateJokerBar();state.timer=setInterval(()=>{const left=Math.max(0,state.deadline-Date.now());$('timerBar').style.width=`${Math.min(100,left/state.duration*100)}%`;$('timerText').textContent=(left/1000).toFixed(1);if(left<=0){stopTimer();resolveQuestion('timeout');}},50);}
+function scheduleNext(ms){clearTimeout(state.nextTimer);const id=state.gameId;state.nextDeadline=Date.now()+ms;state.nextTimer=setTimeout(()=>{state.nextTimer=null;if(id!==state.gameId)return;state.index++;renderQuestion();},ms);}
+function startTimer(duration=activeSpeed()){stopTimer();state.duration=duration;state.deadline=Date.now()+state.duration;state.timerActive=true;resetTimerUi();updateJokerBar();state.timer=setInterval(()=>{const left=Math.max(0,state.deadline-Date.now());$('timerBar').style.width=`${Math.min(100,left/state.duration*100)}%`;$('timerText').textContent=(left/1000).toFixed(1);if(left<=0){stopTimer();resolveQuestion('timeout');}},50);}
 function trackAnswer(question,correct){
   state.performanceAnswers.push({category:question.category,correct});
   if(correct&&state.deadline){
@@ -1214,9 +1244,30 @@ function finishGame(){savePerformance();stopTimer();stopSpeech();stopBackgroundM
   bumpStats({games:1,correct:state.correct,...(state.questions.length&&state.correct===state.questions.length?{perfect:1}:{}),...(state.mode==='free'?{free:1}:{}),...(state.mode==='review'?{review:1}:{}),...(state.mode==='daily'?{daily:1}:{})});
   const unlocked=REWARDS.filter(reward=>previous<reward.points&&updated>=reward.points),newAchievements=checkAchievements(),unlockEl=$('resultUnlock'),unlockLines=[unlocked.length?`🎁 Yeni ödül açıldı: ${unlocked.map(reward=>reward.title).join(', ')}`:'',newAchievements.length?`🏆 Yeni kazanım: ${newAchievements.map(item=>item.title).join(', ')}`:''].filter(Boolean);
   unlockEl.textContent=unlockLines.join(' • ');unlockEl.classList.toggle('hidden',!unlockLines.length);
+  const milestones=SCORE_MILESTONES.filter(points=>previous<points&&updated>=points);
   if(state.streakBonus&&state.mode==='story')$('resultEarned').innerHTML+=` · Seri bonusu: +${state.streakBonus} puan`;
   renderResultScreen(previous,updated);
+  showResultCelebration(unlocked,newAchievements,milestones);
 }
+function showResultCelebration(rewards,achievements,milestones){
+  if(!rewards.length&&!achievements.length&&!milestones.length)return;
+  const overlay=$('celebrationOverlay'),items=[
+    ...rewards.map(item=>({icon:item.icon,title:item.title,detail:`${formatPoints(item.points)} puan ödülü`})),
+    ...achievements.map(item=>({icon:item.icon,title:item.title,detail:'Yeni kazanım'})),
+  ];
+  $('celebrationEyebrow').textContent=rewards.length?'ÖDÜL KAZANDIN':achievements.length?'YENİ KAZANIM':'PUAN HEDEFİNE ULAŞTIN';
+  $('celebrationTitle').textContent=rewards.length?'Harika iş çıkardın!':achievements.length?'Başarın kutlu olsun!':'Yeni bir zirve!';
+  $('celebrationSubtitle').textContent=milestones.length?`${milestones.map(formatPoints).join(' · ')} genel puan eşiğini geçtin.`:'Emeklerin yeni içeriklerin kilidini açtı.';
+  $('celebrationItems').innerHTML=items.map((item,index)=>`<article class="celebration-item" style="--item-index:${index}"><span>${item.icon}</span><div><strong>${escapeHtml(item.title)}</strong><small>${escapeHtml(item.detail)}</small></div><b>✓</b></article>`).join('');
+  $('.celebration-confetti').innerHTML=Array.from({length:46},(_,index)=>`<i style="--confetti-x:${(index*37)%100}%;--confetti-delay:${(index%13)*-0.17}s;--confetti-speed:${2.8+(index%7)*.28}s;--confetti-drift:${(index%2?1:-1)*(5+(index*7)%17)}vw;--confetti-turn:${(index*53)%300}deg;--confetti-hue:${(index*41)%360}deg"></i>`).join('');
+  overlay.classList.remove('hidden');overlay.setAttribute('aria-hidden','false');
+  requestAnimationFrame(()=>overlay.classList.add('is-visible'));
+  $('celebrationClose').focus();
+}
+function closeResultCelebration(){const overlay=$('celebrationOverlay');if(!overlay||overlay.classList.contains('hidden'))return;overlay.classList.remove('is-visible');overlay.setAttribute('aria-hidden','true');setTimeout(()=>overlay.classList.add('hidden'),220);}
+$('celebrationClose').addEventListener('click',closeResultCelebration);
+$('celebrationDone').addEventListener('click',closeResultCelebration);
+$('celebrationOverlay').addEventListener('click',event=>{if(event.target===$('celebrationOverlay'))closeResultCelebration();});
 function renderResultScreen(previousTotal,total){
   const questionCount=state.questions.length||ALPHABET.length,ratio=state.correct/questionCount,accuracy=Math.round(ratio*100),tiers=[[.86,'Efsane bir tur!','Alfabeye hükmettin. Harflerin hepsi senden yana.'],[.62,'Harika iş!','Güçlü bir performans; zirveye çok az kaldı.'],[.41,'İyi bir tur','Sağlam bir temel attın, bir sonraki turda daha da iyisi gelir.'],[0,'Bir dahakine!','Her tur yeni bir şey öğretir. Tekrar dene, harfler seni bekliyor.']],[,title,subtitle]=tiers.find(([min])=>ratio>=min);
   $('resultTitle').textContent=title;$('resultSubtitle').textContent=subtitle;$('resultAccuracy').textContent=`%${accuracy} isabet`;
@@ -1280,10 +1331,10 @@ async function announceQuestion(text){
     if(!state.ttsNoticeShown){const detail=error instanceof TypeError?'Ses sunucusuna ulaşılamadı. Telefonda bilgisayarın yerel IP adresini ve 3001 portunu kullan.':error?.message||'ElevenLabs seslendirmesi kullanılamıyor.';toast(detail);state.ttsNoticeShown=true;}if(!state.locked)beginQuestionTimer();}
 }
 function beginQuestionTimer(){if(state.timerActive||state.locked)return;document.querySelectorAll('.answer-button:not(.eliminated)').forEach(button=>button.disabled=false);startTimer();}
-async function speak(text,pack=selectedNarratorPack(),mood=selectedMood()){
+async function speak(text,pack=selectedNarratorPack(),mood=selectedMood(),voice=currentNarratorVoice()){
   prepareCountdownAudio();
   const controller=new AbortController();state.speechController?.abort();state.speechController=controller;
-  try{const response=await fetch('/api/tts',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text,voice:currentNarratorVoice(),pack,mood}),signal:controller.signal});if(!response.ok){let msg='Seslendirme kullanılamıyor.';try{const err=await response.json();if(err?.error)msg=err.error;}catch{}throw new Error(msg);}await playNarration(await response.arrayBuffer(),controller.signal);}
+  try{const response=await fetch('/api/tts',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text,voice,pack,mood}),signal:controller.signal});if(!response.ok){let msg='Seslendirme kullanılamıyor.';try{const err=await response.json();if(err?.error)msg=err.error;}catch{}throw new Error(msg);}await playNarration(await response.arrayBuffer(),controller.signal);}
   catch(error){if(error.name!=='AbortError'){const detail=error instanceof TypeError?'ElevenLabs ses sunucusuna ulaşılamadı.':error?.message||'ElevenLabs seslendirmesi kullanılamıyor.';toast(detail);}}
 }
 function stopSpeech(){state.questionToken++;state.speechController?.abort();state.speechController=null;if(state.narrationSource){state.narrationSource.onended=null;try{state.narrationSource.stop();}catch{}state.narrationSource.disconnect();state.narrationSource=null;}if(state.audio){state.audio.pause();state.audio=null;}}
@@ -1291,7 +1342,7 @@ function escapeHtml(value){return value.replace(/[&<>"']/g,char=>({'&':'&amp;','
 function toggleSound(){state.muted=!state.muted;if(state.muted){radioPlayer.audio?.pause();stopSpeech();state.menuAudio?.pause();}else if(state.menuMusicActive)state.menuAudio?.play().catch(()=>{});syncBackgroundMusic();syncAudioUi();if(state.muted){if(!$('gameScreen').classList.contains('hidden')&&!state.locked)beginQuestionTimer();}toast(state.muted?'Seslendirme kapatıldı':'Seslendirme açıldı');}
 function toast(text){const el=$('toast');el.textContent=text;el.classList.remove('hidden');setTimeout(()=>el.classList.add('hidden'),1500);}
 $('againButton').addEventListener('click',()=>{$('resultScreen').classList.add('hidden');$('setupScreen').classList.remove('hidden');setActiveLobbyTab('navHome');state.theme='general';applyTheme();document.body.classList.remove('in-game');playZenoHomeMusic();window.scrollTo(0,0);});$('soundToggle').addEventListener('click',toggleSound);$('gameSoundToggle').addEventListener('click',toggleSound);$('quitButton').addEventListener('click',()=>{stopTimer();clearTimeout(state.nextTimer);state.gameId++;stopSpeech();stopBackgroundMusic();document.body.classList.remove('in-game');if(state.story){openStory();return;}$('gameScreen').classList.add('hidden');$('selectionScreen').classList.add('hidden');$('setupScreen').classList.remove('hidden');playZenoHomeMusic();window.scrollTo(0,0);});
-document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!$('storySheet').classList.contains('hidden')){closeStorySheet();return;}if(state.musicIntroActive&&event.key==='Escape'){cancelMusicIntro();return;}if($('gameScreen').classList.contains('hidden')||state.locked)return;if(event.key>='1'&&event.key<='5'){const button=$('answers').children[Number(event.key)-1];button?.click();}if(event.key==='Escape')$('quitButton').click();});
+document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!$('celebrationOverlay').classList.contains('hidden')){closeResultCelebration();return;}if(event.key==='Escape'&&!$('storySheet').classList.contains('hidden')){closeStorySheet();return;}if(state.musicIntroActive&&event.key==='Escape'){cancelMusicIntro();return;}if($('gameScreen').classList.contains('hidden')||state.locked)return;if(event.key>='1'&&event.key<='5'){const button=$('answers').children[Number(event.key)-1];button?.click();}if(event.key==='Escape')$('quitButton').click();});
 /* Kazanımlar */
 const STATS_KEY='harfharf-stats',ACH_KEY='harfharf-ach';
 function readStats(){try{const stats=JSON.parse(localStorage.getItem(STATS_KEY)||'{}');return stats&&typeof stats==='object'?stats:{};}catch{return{};}}
