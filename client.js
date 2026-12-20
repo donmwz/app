@@ -108,7 +108,7 @@ document.addEventListener('visibilitychange',()=>{
     }
     return;
   }
-  if(state.countdownAudioContext?.state==='suspended')prepareCountdownAudio();
+  if(state.countdownAudioContext&&state.countdownAudioContext.state!=='running')prepareCountdownAudio();
   if($('gameScreen').classList.contains('hidden'))return;
   if(Number.isFinite(state.pausedNextRemaining)){
     const remaining=state.pausedNextRemaining;state.pausedNextRemaining=null;scheduleNext(remaining);
@@ -147,33 +147,31 @@ function playNextBackgroundTrack(){if(state.muted||!state.musicTracks.length||(s
 function startBackgroundMusic(){stopBackgroundMusic();playNextBackgroundTrack();}
 function syncBackgroundMusic(){if(state.muted||(state.musicIntroActive&&!state.musicCountdownStarted)){state.backgroundAudio?.pause();return;}if(state.backgroundAudio){setGameMusicVolume(state.backgroundAudio,(state.musicIntroActive ? .38 : .2)*musicVolume());playMusicAudio(state.backgroundAudio);return;}if((state.musicIntroActive||!$('gameScreen').classList.contains('hidden'))&&state.musicTracks.length)playTrack(state.backgroundTrack||pickBackgroundTrack(),state.musicIntroActive ? .38 : .2);}
 function prepareCountdownAudio(){
-  try{const AudioContextClass=window.AudioContext||window.webkitAudioContext;if(!AudioContextClass)return;const context=state.countdownAudioContext||(state.countdownAudioContext=new AudioContextClass());if(context.state==='suspended')context.resume().catch(()=>{});}catch{}
-}
-function playOpeningChord(number){
-  if(state.muted)return;
-  try{
-    const context=state.countdownAudioContext;if(!context)return;
-    const now=context.currentTime,volume=musicVolume()*.055;
-    const notes=({3:[164.81,329.63],2:[196,392],1:[246.94,493.88,739.99]})[number]||[];
-    notes.forEach((frequency,index)=>{
-      const oscillator=context.createOscillator(),gain=context.createGain(),start=now+index*.075;
-      oscillator.type=index===0?'triangle':'sine';oscillator.frequency.value=frequency;
-      gain.gain.setValueAtTime(.0001,start);gain.gain.exponentialRampToValueAtTime(Math.max(.0001,volume/(index+1)),start+.008);
-      gain.gain.exponentialRampToValueAtTime(.0001,start+.19);
-      oscillator.connect(gain);gain.connect(context.destination);oscillator.start(start);oscillator.stop(start+.2);
-    });
-  }catch{}
+  try{const AudioContextClass=window.AudioContext||window.webkitAudioContext;if(!AudioContextClass)return;const context=state.countdownAudioContext||(state.countdownAudioContext=new AudioContextClass());if(context.state!=='running'&&context.state!=='closed')context.resume().catch(()=>{});}catch{}
 }
 function playCountdownTick(number){
   if(state.muted)return;
-  if(selectedOpening()==='stage'){playOpeningChord(number);return;}
   try{
     const AudioContextClass=window.AudioContext||window.webkitAudioContext;if(!AudioContextClass)return;
     const context=state.countdownAudioContext||(state.countdownAudioContext=new AudioContextClass());if(context.state==='suspended')context.resume().catch(()=>{});
     const oscillator=context.createOscillator(),gain=context.createGain(),now=context.currentTime;
-    oscillator.type='sine';oscillator.frequency.setValueAtTime(680+number*85,now);oscillator.frequency.exponentialRampToValueAtTime(oscillator.frequency.value*.82,now+.12);
-    gain.gain.setValueAtTime(.0001,now);gain.gain.exponentialRampToValueAtTime(.12,now+.008);gain.gain.exponentialRampToValueAtTime(.0001,now+.15);
-    oscillator.connect(gain);gain.connect(context.destination);oscillator.start(now);oscillator.stop(now+.16);
+    oscillator.type='sine';oscillator.frequency.setValueAtTime(480+(3-number)*145,now);oscillator.frequency.exponentialRampToValueAtTime((480+(3-number)*145)*.94,now+.09);
+    gain.gain.setValueAtTime(.0001,now);gain.gain.exponentialRampToValueAtTime(.055*musicVolume(),now+.008);gain.gain.exponentialRampToValueAtTime(.0001,now+.12);
+    oscillator.connect(gain);gain.connect(context.destination);oscillator.start(now);oscillator.stop(now+.13);
+  }catch{}
+}
+function playQuizFeedback(kind){
+  if(state.muted)return;
+  try{
+    const AudioContextClass=window.AudioContext||window.webkitAudioContext;if(!AudioContextClass)return;
+    const context=state.countdownAudioContext||(state.countdownAudioContext=new AudioContextClass());if(context.state==='suspended')context.resume().catch(()=>{});
+    const now=context.currentTime,notes={select:[[520,0,.045,.022]],correct:[[660,0,.075,.038],[880,.065,.09,.032]],wrong:[[310,0,.07,.03],[245,.055,.09,.024]]}[kind]||[];
+    notes.forEach(([frequency,delay,duration,volume])=>{
+      const oscillator=context.createOscillator(),gain=context.createGain(),start=now+delay;
+      oscillator.type='sine';oscillator.frequency.setValueAtTime(frequency,start);
+      gain.gain.setValueAtTime(.0001,start);gain.gain.exponentialRampToValueAtTime(Math.max(.0001,volume*musicVolume()),start+.006);gain.gain.exponentialRampToValueAtTime(.0001,start+duration);
+      oscillator.connect(gain);gain.connect(context.destination);oscillator.start(start);oscillator.stop(start+duration+.015);
+    });
   }catch{}
 }
 const MUSIC_VOL_KEY='harfharf-music-vol',TTS_KEY='harfharf-tts',MOTION_KEY='harfharf-reduce-motion';
@@ -1201,8 +1199,10 @@ function trackAnswer(question,correct){
 }
 function answer(optionIndex,button){
   if(state.locked||button.disabled)return;
+  playQuizFeedback('select');
   state.locked=true;stopTimer();stopSpeech();
   const q=currentQuestion(),correct=optionIndex===q.answer;
+  playQuizFeedback(correct?'correct':'wrong');
   document.querySelectorAll('.answer-button').forEach(b=>{b.disabled=true;if(Number(b.dataset.choice)===q.answer)b.classList.add('correct');else if(Number(b.dataset.choice)===optionIndex)b.classList.add('wrong');});
   state.results[state.index]=correct?'correct':'wrong';trackAnswer(q,correct);
   if(correct)clearMistake(q);else recordMistake(q);
@@ -1268,7 +1268,7 @@ async function playNarration(data,signal,done=()=>{},failed=()=>{}){
   const context=state.countdownAudioContext;
   if(context){
     try{
-      if(context.state==='suspended')await context.resume();
+      if(context.state!=='running'&&context.state!=='closed')await context.resume();
       const buffer=await context.decodeAudioData(data.slice(0));
       if(signal.aborted)return;
       const source=context.createBufferSource();source.buffer=buffer;source.connect(context.destination);
@@ -1278,7 +1278,7 @@ async function playNarration(data,signal,done=()=>{},failed=()=>{}){
     }catch(error){if(signal.aborted)return;console.warn('Web Audio playback unavailable; using ElevenLabs audio element:',error);}
   }
   const url=URL.createObjectURL(new Blob([data],{type:'audio/mpeg'}));
-  const audio=new Audio(url);state.audio=audio;
+  const audio=new Audio(url);audio.preload='auto';audio.playsInline=true;state.audio=audio;
   audio.onended=()=>{URL.revokeObjectURL(url);if(!signal.aborted)done();};
   audio.onerror=()=>{URL.revokeObjectURL(url);if(!signal.aborted)failed();};
   signal.addEventListener('abort',()=>{audio.pause();URL.revokeObjectURL(url);},{once:true});
@@ -1286,40 +1286,48 @@ async function playNarration(data,signal,done=()=>{},failed=()=>{}){
 }
 function playBrowserNarration(text,signal,done=()=>{},failed=()=>{}){
   if(!('speechSynthesis' in window)||!('SpeechSynthesisUtterance' in window)){failed();return;}
-  window.speechSynthesis.cancel();
-  const utterance=new SpeechSynthesisUtterance(text);
-  utterance.lang='tr-TR';utterance.rate=0.96;
-  const voice=window.speechSynthesis.getVoices().find(item=>item.lang?.toLocaleLowerCase('tr').startsWith('tr'));
-  if(voice)utterance.voice=voice;
-  utterance.onend=()=>{if(!signal.aborted)done();};
-  utterance.onerror=()=>{if(!signal.aborted)failed();};
-  signal.addEventListener('abort',()=>window.speechSynthesis.cancel(),{once:true});
-  window.speechSynthesis.speak(utterance);
+  try{
+    window.speechSynthesis.cancel();window.speechSynthesis.resume();
+    const utterance=new SpeechSynthesisUtterance(text);
+    utterance.lang='tr-TR';utterance.rate=0.96;
+    const voice=window.speechSynthesis.getVoices().find(item=>item.lang?.toLocaleLowerCase('tr').startsWith('tr'));
+    if(voice)utterance.voice=voice;
+    utterance.onend=()=>{if(!signal.aborted)done();};
+    utterance.onerror=()=>{if(!signal.aborted)failed();};
+    signal.addEventListener('abort',()=>window.speechSynthesis.cancel(),{once:true});
+    window.speechSynthesis.speak(utterance);
+  }catch{failed();}
 }
 async function announceQuestion(text){
   const token=++state.questionToken;state.speechController?.abort();state.speechController=new AbortController();
-  const signal=state.speechController.signal;
+  let controller=state.speechController,signal=controller.signal;
   prepareCountdownAudio();
+  const done=()=>{if(token===state.questionToken&&!state.locked)beginQuestionTimer();};
+  const fallback=()=>{
+    if(token!==state.questionToken||state.locked)return;
+    if('speechSynthesis' in window&&'SpeechSynthesisUtterance' in window){
+      if(!state.ttsNoticeShown){toast('Sunucu sesi telefonda kullanılamadı; cihazın Türkçe sesiyle devam ediliyor.');state.ttsNoticeShown=true;}
+      playBrowserNarration(text,signal,done,done);return;
+    }
+    if(!state.ttsNoticeShown){toast('Seslendirme açılamadı; yarışma süreyle devam ediyor.');state.ttsNoticeShown=true;}
+    done();
+  };
+  let requestTimedOut=false;
+  const timeoutId=setTimeout(()=>{requestTimedOut=true;controller.abort();},14000);
   try{
-    const response=await fetch('/api/tts',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text,voice:currentNarratorVoice(),pack:selectedNarratorPack(),mood:selectedMood()}),signal:state.speechController.signal});
+    const response=await fetch('/api/tts',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text,voice:currentNarratorVoice(),pack:selectedNarratorPack(),mood:selectedMood()}),signal});
     if(!response.ok){let msg='Seslendirme şu anda kullanılamıyor.';try{const err=await response.json();if(err?.error)msg=err.error;}catch{}throw new Error(msg);}
     const data=await response.arrayBuffer();if(token!==state.questionToken)return;
-    const done=()=>{if(token===state.questionToken&&!state.locked)beginQuestionTimer();};
-    await playNarration(data,signal,done,()=>{if(token===state.questionToken&&!state.locked){if(!state.ttsNoticeShown){toast('ElevenLabs sesi çalınamadı. Ses ayarlarını kontrol et.');state.ttsNoticeShown=true;}beginQuestionTimer();}});
-  }catch(error){if(error.name==='AbortError')return;if(token!==state.questionToken)return;
-    if(error?.message?.includes('yapılandırılmalı')){
-      const done=()=>{if(token===state.questionToken&&!state.locked)beginQuestionTimer();};
-      playBrowserNarration(text,signal,done,()=>{if(!state.locked)beginQuestionTimer();});
-      return;
-    }
-    if(!state.ttsNoticeShown){const detail=error instanceof TypeError?'Ses sunucusuna ulaşılamadı. Telefonda bilgisayarın yerel IP adresini ve 3001 portunu kullan.':error?.message||'ElevenLabs seslendirmesi kullanılamıyor.';toast(detail);state.ttsNoticeShown=true;}if(!state.locked)beginQuestionTimer();}
+    await playNarration(data,signal,done,fallback);
+  }catch(error){if(error.name==='AbortError'&&!requestTimedOut)return;if(token!==state.questionToken)return;if(requestTimedOut){controller=new AbortController();signal=controller.signal;state.speechController=controller;}fallback();}
+  finally{clearTimeout(timeoutId);}
 }
 function beginQuestionTimer(){if(state.timerActive||state.locked)return;document.querySelectorAll('.answer-button:not(.eliminated)').forEach(button=>button.disabled=false);startTimer();}
 async function speak(text,pack=selectedNarratorPack(),mood=selectedMood(),voice=currentNarratorVoice()){
   prepareCountdownAudio();
   const controller=new AbortController();state.speechController?.abort();state.speechController=controller;
   try{const response=await fetch('/api/tts',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text,voice,pack,mood}),signal:controller.signal});if(!response.ok){let msg='Seslendirme kullanılamıyor.';try{const err=await response.json();if(err?.error)msg=err.error;}catch{}throw new Error(msg);}await playNarration(await response.arrayBuffer(),controller.signal);}
-  catch(error){if(error.name!=='AbortError'){const detail=error instanceof TypeError?'ElevenLabs ses sunucusuna ulaşılamadı.':error?.message||'ElevenLabs seslendirmesi kullanılamıyor.';toast(detail);}}
+  catch(error){if(error.name!=='AbortError'){if('speechSynthesis' in window&&'SpeechSynthesisUtterance' in window)playBrowserNarration(text,controller.signal,()=>{},()=>toast('Seslendirme kullanılamıyor.'));else toast(error?.message||'Seslendirme kullanılamıyor.');}}
 }
 function stopSpeech(){state.questionToken++;state.speechController?.abort();state.speechController=null;if(state.narrationSource){state.narrationSource.onended=null;try{state.narrationSource.stop();}catch{}state.narrationSource.disconnect();state.narrationSource=null;}if(state.audio){state.audio.pause();state.audio=null;}}
 function escapeHtml(value){return value.replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));}

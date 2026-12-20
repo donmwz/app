@@ -728,22 +728,38 @@
   </nav>
   <section id="musicIntro" class="music-intro hidden" aria-hidden="true" aria-label="Oyun müziği tanıtımı">
     <div class="music-intro-stars" aria-hidden="true"></div>
+    <div class="opening-broadcast-orbit orbit-one" aria-hidden="true"></div>
+    <div class="opening-broadcast-orbit orbit-two" aria-hidden="true"></div>
+    <div class="opening-stage-atmosphere" aria-hidden="true">
+      <i class="stage-beam beam-cyan"></i><i class="stage-beam beam-gold"></i><i class="stage-beam beam-coral"></i>
+      <i class="stage-spark spark-one"></i><i class="stage-spark spark-two"></i><i class="stage-spark spark-three"></i>
+      <i class="stage-spark spark-four"></i><i class="stage-spark spark-five"></i><i class="stage-spark spark-six"></i>
+      <i class="stage-spark spark-seven"></i><i class="stage-spark spark-eight"></i>
+    </div>
+    <div class="opening-grid-floor" aria-hidden="true"></div>
+    <div class="opening-light-sweep" aria-hidden="true"></div>
     <button id="musicIntroCancel" class="music-intro-cancel" aria-label="Geri dön">✕</button>
     <div class="music-intro-content">
       <p class="music-intro-kicker"><span></span> ZENO • YARIŞMA BAŞLIYOR <span></span></p>
       <div id="musicPoster" class="music-dial" aria-hidden="true">
         <div class="opening-card">
-          <span class="opening-card-eyebrow">ZENO • BİLGİ YARIŞMASI</span>
-          <img class="opening-card-mark" src="/assets/zeno-icon-192.png" alt="" width="192" height="192" />
+          <div class="opening-logo-stage">
+            <span class="opening-logo-crosshair" aria-hidden="true"></span>
+            <img class="opening-card-mark" src="/assets/zeno-icon-192.png" alt="" width="192" height="192" />
+          </div>
           <span class="opening-card-rule"></span>
           <span class="opening-card-caption">YERİNİ AL</span>
+          <span id="musicCountdown" class="music-countdown waiting"></span>
           <span class="opening-card-title">Yarışma<br>başlıyor</span>
           <span class="opening-card-foot">29 HARF • TEK HEDEF</span>
-          <span class="opening-countdown-time" id="introTime">4 sn</span>
+          <span class="opening-countdown-time sr-only" id="introTime">4 sn</span>
         </div>
-        <span id="musicCountdown" class="music-countdown waiting"></span>
       </div>
-      <div class="music-intro-copy"><span class="music-now-playing"><i></i> ŞİMDİ ÇALIYOR</span><h1 id="musicIntroTitle">Parça adı</h1><p>Birazdan oyun başlıyor</p></div>
+      <div class="opening-music-card" aria-label="Bu turun müziği">
+        <span class="opening-music-art" aria-hidden="true">♫</span>
+        <div class="opening-music-info"><span class="music-now-playing"><i></i> ŞİMDİ ÇALIYOR</span><h1 id="musicIntroTitle">Parça adı</h1><p>BU TURUN MÜZİĞİ</p></div>
+        <span class="opening-music-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      </div>
       <span id="musicIntroCaption" class="music-intro-caption">OYUN BAŞLIYOR</span>
     </div>
   </section>

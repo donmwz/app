@@ -1937,6 +1937,63 @@ body.reduce-motion .music-intro-content,body.reduce-motion .music-countdown.tick
 .music-intro-caption{border-color:#78dfff38;background:#101a38d9;color:#b6eaff}
 .music-intro-cancel{border-color:#61dbe66e;background:#0d1c40;color:#c9faff}
 
+/* Keep all opening content in normal flow so the logo and countdown never collide. */
+.music-intro{
+  background:radial-gradient(ellipse at 50% 37%,#173e76 0%,#102952 28%,transparent 64%),
+    radial-gradient(ellipse at 90% 14%,#0d638333,transparent 36%),
+    linear-gradient(155deg,#080f24 0%,#0b1733 60%,#080d20 100%)
+}
+.music-intro:before{border-color:#60b9db26;box-shadow:none}
+.music-intro:after{border-color:#4b7de51e}
+.music-intro-content{width:min(100%,350px);}
+.music-intro-kicker{align-self:center;justify-content:center;max-width:100%;margin-bottom:14px;padding:7px 12px;font-size:8px;letter-spacing:1.2px;white-space:nowrap}
+.music-dial{display:block;width:100%;height:auto;aspect-ratio:auto;filter:none}
+.opening-card{
+  display:flex;width:100%;height:auto;min-height:0;flex-direction:column;align-items:center;justify-content:flex-start;
+  padding:18px 20px 15px;border:1px solid #5fcce78c;border-radius:22px;
+  background:linear-gradient(150deg,#132a55 0%,#0d2045 55%,#11264b 100%);
+  box-shadow:0 0 0 1px #5b8ff022,0 16px 40px #02081770,inset 0 1px #d8eeff18;
+  text-align:center
+}
+.opening-card:before{background:radial-gradient(circle at 50% 17%,#55cde718,transparent 38%),linear-gradient(135deg,#5b7aff0b,transparent 56%)}
+.opening-card:after{border-color:#c1d7ff11}
+.opening-card-eyebrow{justify-content:center;position:relative;z-index:1;color:#bfd9ee;font-size:8px;letter-spacing:1.45px}
+.opening-card-mark{position:relative!important;top:auto!important;left:auto!important;right:auto!important;display:block;flex:none;width:100px!important;height:100px!important;margin:12px auto 0;transform:none!important;border:1px solid #69d8e8!important;border-radius:17px!important;box-shadow:0 5px 18px #02081775,0 0 0 4px #63d5e414!important}
+.opening-card-rule{flex:none;width:38px;height:2px;margin:12px auto 7px;background:linear-gradient(90deg,#5681f5,#55d9dd)}
+.opening-card-caption{color:#88d8ed;font-size:8px;letter-spacing:1.5px}
+.music-dial .music-countdown{position:relative;top:auto;left:auto;display:grid;width:46px;height:46px;margin:8px auto 6px;padding:0;transform:none;border:1px solid #a1e7f0!important;border-radius:50%;background:linear-gradient(145deg,#9ceefa,#5d9bef)!important;color:#0a1b38!important;font-size:25px!important;box-shadow:0 4px 14px #02081766!important}
+.music-dial .music-countdown.waiting{visibility:hidden}
+.music-countdown.tick{animation:zenoCountPop .18s ease-out both}
+.opening-card-title{position:relative;z-index:1;margin:2px 0 0;color:#f3f7ff;font-size:clamp(25px,7vw,31px);line-height:1.04;letter-spacing:-1.1px;text-align:center}
+.opening-card-foot{justify-content:center;gap:7px;width:100%;margin-top:12px;padding-top:9px;border-top:1px solid #a9c7e51c;color:#a9c3df;font-size:7px;letter-spacing:1.2px}
+.opening-card-foot:before{flex:none;background:#5ddde0}
+.opening-countdown-time{display:none}
+.music-intro-copy{margin-top:15px;padding:0 3px;text-align:center}
+.music-now-playing{justify-content:center}
+.music-intro-copy h1{margin:8px 0 3px;font-size:clamp(20px,5.4vw,24px);letter-spacing:-.55px;text-align:center}
+.music-intro-copy p{font-size:11px;text-align:center}
+.music-intro-caption{align-self:center;margin-top:10px}
+@keyframes zenoCountPop{from{transform:scale(.88);opacity:.65}to{transform:scale(1);opacity:1}}
+@media(max-width:380px){.music-intro-content{width:min(100%,330px)}.opening-card{padding:15px 16px 13px}.opening-card-mark{width:88px!important;height:88px!important;margin-top:10px}.opening-card-title{font-size:25px}}
+@media(max-height:650px){.music-intro-content{max-height:none}.music-intro{overflow-y:auto}.opening-card-mark{width:84px!important;height:84px!important;margin-top:8px}.music-dial .music-countdown{width:40px;height:40px;font-size:22px!important;margin:6px auto 4px}}
+
+/* Open, uncluttered countdown layout. */
+.music-intro-content{width:min(100%,340px)}
+.music-intro-kicker{margin-bottom:24px}
+.music-dial{width:100%}
+.opening-card{min-height:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none}
+.opening-card:before,.opening-card:after{display:none}
+.opening-card-mark{width:112px!important;height:112px!important;margin:0 auto 0;border:1px solid #6bd9e8!important;border-radius:20px!important;box-shadow:0 8px 24px #02081772,0 0 0 5px #61d7e311!important}
+.opening-card-rule{width:28px;height:2px;margin:16px auto 8px}
+.opening-card-caption{font-size:8px;letter-spacing:1.8px}
+.music-dial .music-countdown{width:58px;height:58px;margin:11px auto 8px;border:0!important;border-radius:0;background:transparent!important;color:#6fe4e5!important;font-size:48px!important;font-weight:800;line-height:1;box-shadow:none!important;text-shadow:0 0 24px #2bc9da40}
+.opening-card-title{margin:0;color:#f4f7ff;font-size:clamp(25px,7vw,31px);letter-spacing:-1.2px}
+.opening-card-foot{width:min(100%,250px);margin-top:14px;padding-top:10px;font-size:7px;letter-spacing:1.5px}
+.music-intro-copy{margin-top:22px}
+.music-intro-caption{margin-top:13px}
+@media(max-width:380px){.music-intro-kicker{margin-bottom:18px}.opening-card-mark{width:100px!important;height:100px!important}.music-intro-copy{margin-top:17px}}
+@media(max-height:650px){.music-intro-kicker{margin-bottom:12px}.opening-card-mark{width:86px!important;height:86px!important}.opening-card-rule{margin:10px auto 6px}.music-dial .music-countdown{height:48px;margin:5px auto 4px;font-size:40px!important}.music-intro-copy{margin-top:14px}}
+
 /* Compact voice-pair cards: keep the title readable and separate choosing from listening. */
 .reward-collection.view-list .reward-card-voice-pair{grid-template-columns:78px minmax(0,1fr);}
 .reward-collection.view-list .reward-card-voice-pair .reward-art{width:78px;min-width:78px;min-height:100%;}
@@ -1971,3 +2028,137 @@ body.reduce-motion .music-intro-content,body.reduce-motion .music-countdown.tick
   #lobbyNav.lobby-nav button svg{flex:0 0 21px;align-self:center;transform:none}
   #lobbyNav.lobby-nav button small{display:block;max-width:100%;white-space:nowrap;line-height:1.1;text-align:center}
 }
+
+/* Exact flat background sampled from the supplied opening reference. */
+.music-intro{background:#2a4cc4!important}
+.music-intro:before,.music-intro:after,.music-intro-stars{display:none!important;background:none!important;box-shadow:none!important}
+.music-intro:before,.music-intro:after{display:block!important;width:min(92vw,560px);height:min(92vw,560px);border:1px solid #ffffff1e;opacity:.24}
+.music-intro:after{width:min(70vw,430px);height:min(70vw,430px);border-color:#102d8755;opacity:.3}
+.music-intro-stars{display:block!important;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#d6efff 1px,transparent 1.5px);background-size:79px 79px,127px 127px;background-position:17px 24px,64px 9px;opacity:.09}
+.opening-music-card{
+  display:grid;grid-template-columns:44px minmax(0,1fr) 30px;align-items:center;gap:11px;
+  width:100%;min-height:76px;margin-top:20px;padding:10px 12px;
+  border:1px solid #d9f2ff5c;border-radius:16px;
+  background:linear-gradient(115deg,#17377bd9,#102b68ed 65%,#172b68e8);
+  box-shadow:0 8px 22px #10265d4d,inset 0 1px #ffffff24;text-align:left
+}
+.opening-music-art{position:relative;display:grid;width:44px;height:44px;place-items:center;overflow:hidden;border:1px solid #c9eeff8a;border-radius:12px;background:linear-gradient(145deg,#548bea,#273f9a);color:#efffff;font:700 23px/1 Manrope,sans-serif;box-shadow:inset 0 1px #ffffff45}
+.opening-music-art:after{content:"";position:absolute;inset:5px;border:1px solid #ffffff26;border-radius:9px}
+.opening-music-info{display:grid;min-width:0;gap:3px}
+.opening-music-info .music-now-playing{justify-self:start;gap:5px;padding:0;border:0;border-radius:0;background:transparent;font-size:7px;letter-spacing:1px}
+.opening-music-info .music-now-playing i{width:5px;height:5px}
+.opening-music-info h1{min-width:0;margin:0;overflow:hidden;color:#fff;font:800 clamp(13px,3.8vw,16px)/1.2 Manrope,sans-serif;letter-spacing:-.25px;text-overflow:ellipsis;white-space:nowrap;text-align:left}
+.opening-music-info p{margin:0;color:#c4ddff;font:700 7px/1.2 "DM Sans",sans-serif;letter-spacing:1px}
+.opening-music-wave{display:flex;height:26px;align-items:center;justify-content:center;gap:3px;color:#a8f4ef}
+.opening-music-wave i{width:3px;height:7px;border-radius:3px;background:currentColor;animation:openingWave .72s ease-in-out infinite alternate}
+.opening-music-wave i:nth-child(2){height:15px;animation-delay:-.45s}.opening-music-wave i:nth-child(3){height:22px;animation-delay:-.2s}.opening-music-wave i:nth-child(4){height:12px;animation-delay:-.58s}.opening-music-wave i:nth-child(5){height:18px;animation-delay:-.32s}
+@keyframes openingWave{from{transform:scaleY(.42);opacity:.55}to{transform:scaleY(1);opacity:1}}
+body.reduce-motion .opening-music-wave i{animation:none!important}
+@media(max-width:380px){.opening-music-card{grid-template-columns:40px minmax(0,1fr) 26px;gap:8px;margin-top:16px;padding:9px 10px}.opening-music-art{width:40px;height:40px}}
+
+/* Zeno signature broadcast motion: a few precise, light effects around the logo. */
+.opening-broadcast-orbit{position:absolute;z-index:0;top:50%;left:50%;width:min(112vw,590px);height:min(112vw,590px);border:1px solid #9ceeff20;border-radius:50%;pointer-events:none;transform:translate(-50%,-50%);will-change:transform}
+.opening-broadcast-orbit:before{content:"";position:absolute;inset:11px;border:1px dashed #c4f5ff24;border-radius:50%}
+.opening-broadcast-orbit.orbit-one{border-top-color:#a2f7ffb3;border-right-color:#82c7ff54;animation:broadcastOrbit 18s linear infinite}
+.opening-broadcast-orbit.orbit-two{width:min(93vw,490px);height:min(93vw,490px);border-color:#ffffff12;border-left-color:#9beaff66;border-bottom-color:#719dff44;animation:broadcastOrbitReverse 26s linear infinite}
+.opening-broadcast-orbit.orbit-two:before{inset:17px;border-style:solid;border-color:#8be3ee16}
+.opening-light-sweep{position:absolute;z-index:0;top:-15%;bottom:-15%;left:-45%;width:42%;pointer-events:none;background:linear-gradient(90deg,transparent,#d8faff08 38%,#d8faff1c 50%,#d8faff08 62%,transparent);transform:skewX(-18deg);animation:broadcastSweep 7s ease-in-out infinite}
+.music-intro-content{position:relative;z-index:1}
+.opening-logo-stage{position:relative;display:grid;width:154px;height:154px;place-items:center;margin:0 auto;animation:logoArrival .55s cubic-bezier(.2,.85,.2,1) both}
+.opening-logo-stage:before,.opening-logo-stage:after{content:"";position:absolute;inset:3px;border:1px solid #a3f4ff85;border-radius:50%;pointer-events:none}
+.opening-logo-stage:before{border-right-color:transparent;border-bottom-color:#75aaff55;animation:logoOrbit 5s linear infinite}
+.opening-logo-stage:after{inset:10px;border-style:dashed;border-color:#d2faff39;animation:logoOrbitReverse 12s linear infinite}
+.opening-logo-crosshair{position:absolute;z-index:0;inset:-12px;border-radius:50%;background:linear-gradient(90deg,transparent 49.7%,#c5f7ff14 50%,transparent 50.3%),linear-gradient(0deg,transparent 49.7%,#c5f7ff14 50%,transparent 50.3%);pointer-events:none}
+.opening-card-mark{position:relative!important;z-index:1;width:108px!important;height:108px!important;margin:0!important;transform:none!important;border-color:#9df4ff!important;border-radius:18px!important;box-shadow:0 7px 22px #0c2b6670,0 0 0 4px #8deaff19!important;animation:logoBreath 3.4s ease-in-out .6s infinite}
+.opening-card-rule{position:relative;overflow:hidden;background:linear-gradient(90deg,#6594ff 0%,#74e4ee 50%,#6594ff 100%);background-size:200% 100%;animation:ruleShimmer 3.5s linear infinite}
+.music-dial .music-countdown{position:relative}
+.music-dial .music-countdown:before{content:"";position:absolute;inset:-5px;border:1px solid #9cf3f2aa;border-radius:50%;opacity:0;pointer-events:none}
+.music-countdown.tick:before{animation:countdownHalo .48s ease-out both}
+.opening-card-title{animation:openingTextIn .42s ease-out .08s both}
+.opening-card-foot{animation:openingTextIn .48s ease-out .16s both}
+.opening-music-card{position:relative;overflow:hidden;animation:openingTextIn .55s ease-out .12s both}
+.opening-music-card:before{content:"";position:absolute;top:0;bottom:0;left:-45%;width:28%;background:linear-gradient(90deg,transparent,#dffcff12,transparent);transform:skewX(-20deg);animation:musicCardSweep 5.5s ease-in-out 1.4s infinite}
+.opening-music-art{animation:musicArtGlow 3s ease-in-out infinite}
+.opening-music-wave i{animation-duration:.58s}
+.music-intro-caption{animation:openingTextIn .52s ease-out .22s both}
+@keyframes broadcastOrbit{to{transform:translate(-50%,-50%) rotate(360deg)}}
+@keyframes broadcastOrbitReverse{to{transform:translate(-50%,-50%) rotate(-360deg)}}
+@keyframes broadcastSweep{0%,12%{transform:translateX(0) skewX(-18deg);opacity:0}24%{opacity:1}48%,100%{transform:translateX(340%) skewX(-18deg);opacity:0}}
+@keyframes logoOrbit{to{transform:rotate(360deg)}}
+@keyframes logoOrbitReverse{to{transform:rotate(-360deg)}}
+@keyframes logoArrival{from{opacity:0;transform:translateY(7px) scale(.9)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes logoBreath{0%,100%{box-shadow:0 7px 22px #0c2b6670,0 0 0 4px #8deaff19}50%{box-shadow:0 8px 26px #0c2b6688,0 0 0 7px #8deaff10}}
+@keyframes ruleShimmer{to{background-position:200% 0}}
+@keyframes countdownHalo{0%{transform:scale(.94);opacity:.9}100%{transform:scale(1.42);opacity:0}}
+@keyframes openingTextIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@keyframes musicCardSweep{0%,15%{transform:translateX(0) skewX(-20deg);opacity:0}32%{opacity:1}60%,100%{transform:translateX(520%) skewX(-20deg);opacity:0}}
+@keyframes musicArtGlow{0%,100%{box-shadow:inset 0 1px #ffffff45,0 0 0 0 #9af3ed00}50%{box-shadow:inset 0 1px #ffffff55,0 0 0 4px #9af3ed1a}}
+@media(max-width:380px){.opening-logo-stage{width:136px;height:136px}.opening-card-mark{width:96px!important;height:96px!important}}
+@media(max-height:650px){.opening-broadcast-orbit{width:min(92vw,420px);height:min(92vw,420px)}.opening-broadcast-orbit.orbit-two{width:min(78vw,340px);height:min(78vw,340px)}.opening-logo-stage{width:126px;height:126px}.opening-card-mark{width:90px!important;height:90px!important}}
+body.reduce-motion .opening-broadcast-orbit,body.reduce-motion .opening-light-sweep,body.reduce-motion .opening-logo-stage,body.reduce-motion .opening-logo-stage:before,body.reduce-motion .opening-logo-stage:after,body.reduce-motion .opening-card-mark,body.reduce-motion .opening-card-rule,body.reduce-motion .opening-card-title,body.reduce-motion .opening-card-foot,body.reduce-motion .opening-music-card,body.reduce-motion .opening-music-card:before,body.reduce-motion .opening-music-art,body.reduce-motion .opening-music-wave i,body.reduce-motion .music-intro-caption,body.reduce-motion .music-countdown.tick:before{animation:none!important}
+@media(prefers-reduced-motion:reduce){.opening-broadcast-orbit,.opening-light-sweep,.opening-logo-stage,.opening-logo-stage:before,.opening-logo-stage:after,.opening-card-mark,.opening-card-rule,.opening-card-title,.opening-card-foot,.opening-music-card,.opening-music-card:before,.opening-music-art,.opening-music-wave i,.music-intro-caption,.music-countdown.tick:before{animation:none!important}}
+
+/* Layered broadcast-stage background, still anchored in the requested Zeno blue. */
+.music-intro{
+  background:
+    radial-gradient(ellipse at 50% 33%,#74cfff4d 0%,#4a79eb2c 24%,transparent 52%),
+    radial-gradient(ellipse at 88% 27%,#ffc46735 0%,transparent 22%),
+    radial-gradient(ellipse at 12% 64%,#5be7dc2e 0%,transparent 26%),
+    radial-gradient(ellipse at 72% 82%,#ff82752a 0%,transparent 24%),
+    linear-gradient(150deg,#2a4cc4 0%,#2a4cc4 45%,#2546b4 70%,#203c9f 100%)!important
+}
+.music-intro-stars{opacity:.14;background-image:radial-gradient(#ffffffb8 1px,transparent 1.6px),radial-gradient(#ffe1a4a6 1px,transparent 1.7px),radial-gradient(#a8faffad 1px,transparent 1.6px);background-size:83px 83px,137px 137px,191px 191px;background-position:11px 17px,43px 66px,104px 25px}
+.opening-broadcast-orbit.orbit-one{border-top-color:#c5fbff;border-right-color:#ffdc8d;border-bottom-color:#ff9a886e;border-left-color:#85aaff48}
+.opening-broadcast-orbit.orbit-two{border-top-color:#ffe5a477;border-right-color:#96f5ed38;border-bottom-color:#b5c9ff8a;border-left-color:#9cfff080}
+.opening-grid-floor{
+  position:absolute;z-index:0;left:50%;bottom:-16vh;width:min(140vw,980px);height:min(47vh,430px);
+  border-top:1px solid #d6f5ff50;pointer-events:none;transform:translateX(-50%) perspective(360px) rotateX(62deg);transform-origin:top center;
+  background-image:linear-gradient(#d8f2ff20 1px,transparent 1px),linear-gradient(90deg,#d8f2ff20 1px,transparent 1px);
+  background-size:100% 29px,42px 100%;mask-image:linear-gradient(to bottom,#000 0%,#000 52%,transparent 100%);
+  animation:gridStageDrift 8s ease-in-out infinite alternate
+}
+.opening-grid-floor:before{content:"";position:absolute;inset:-18px -10% 50%;background:radial-gradient(ellipse at 50% 100%,#80faff32,transparent 72%)}
+.opening-grid-floor:after{content:"";position:absolute;top:0;left:50%;width:46%;height:2px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,#d9fbff,#ffd887,#d9fbff,transparent);box-shadow:0 0 16px #82ecff8a}
+@keyframes gridStageDrift{from{transform:translateX(-50%) perspective(360px) rotateX(62deg) translateY(0)}to{transform:translateX(-50%) perspective(360px) rotateX(62deg) translateY(13px)}}
+body.reduce-motion .opening-grid-floor{animation:none!important}
+@media(prefers-reduced-motion:reduce){.opening-grid-floor{animation:none!important}}
+@media(max-width:600px){.opening-grid-floor{bottom:-13vh;width:155vw;height:38vh;background-size:100% 25px,35px 100%;opacity:.8}}
+
+/* Visible but restrained stage lighting and floating highlights. */
+.opening-stage-atmosphere{position:absolute;z-index:0;inset:0;overflow:hidden;pointer-events:none}
+.opening-stage-atmosphere:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 9% 24%,#62eaff3d 0%,transparent 28%),radial-gradient(ellipse at 92% 35%,#ffbd6536 0%,transparent 26%),radial-gradient(ellipse at 50% 91%,#ff7e7630 0%,transparent 30%);animation:stageGlowBreathe 6s ease-in-out infinite alternate}
+.stage-beam{position:absolute;top:-20%;width:min(20vw,170px);height:110%;opacity:.42;transform-origin:50% 0;background:linear-gradient(180deg,transparent 0%,#9cffff08 20%,#9cffff36 46%,#9cffff0b 71%,transparent 100%);animation:stageBeamSway 5s ease-in-out infinite alternate}
+.stage-beam.beam-cyan{left:8%;transform:rotate(-18deg);background:linear-gradient(180deg,transparent,#63ebf03d 45%,transparent)}
+.stage-beam.beam-gold{left:42%;width:min(17vw,130px);opacity:.3;transform:rotate(9deg);animation-delay:-2.4s;background:linear-gradient(180deg,transparent,#ffe18a3d 47%,transparent)}
+.stage-beam.beam-coral{right:8%;opacity:.32;transform:rotate(21deg);animation-delay:-1.3s;background:linear-gradient(180deg,transparent,#ff92813b 47%,transparent)}
+.stage-spark{position:absolute;display:block;width:4px;height:4px;border-radius:50%;background:#b8fbff;box-shadow:0 0 8px 2px #91f7ff80;animation:sparkFloat 3.8s ease-in-out infinite}
+.spark-one{left:12%;top:21%;animation-delay:-.4s}.spark-two{left:25%;top:63%;width:3px;height:3px;animation-delay:-2.1s}
+.spark-three{left:82%;top:19%;background:#ffe1a1;box-shadow:0 0 8px 2px #ffd88980;animation-delay:-1.4s}
+.spark-four{left:91%;top:56%;width:3px;height:3px;background:#ffb3a4;box-shadow:0 0 8px 2px #ff9d8980;animation-delay:-2.8s}
+.spark-five{left:7%;top:78%;background:#71eee2;animation-delay:-1.7s}.spark-six{left:72%;top:76%;width:3px;height:3px;background:#ffe1a1;animation-delay:-.9s}
+.spark-seven{left:61%;top:13%;width:3px;height:3px;animation-delay:-3.1s}.spark-eight{left:38%;top:87%;background:#ffab91;animation-delay:-2.3s}
+@keyframes stageGlowBreathe{from{opacity:.65;transform:scale(1)}to{opacity:1;transform:scale(1.08)}}
+@keyframes stageBeamSway{from{translate:-10px 0;opacity:.2}to{translate:10px 0;opacity:.55}}
+@keyframes sparkFloat{0%,100%{transform:translateY(0) scale(.7);opacity:.25}50%{transform:translateY(-13px) scale(1.25);opacity:.95}}
+body.reduce-motion .opening-stage-atmosphere:before,body.reduce-motion .stage-beam,body.reduce-motion .stage-spark{animation:none!important}
+@media(prefers-reduced-motion:reduce){.opening-stage-atmosphere:before,.stage-beam,.stage-spark{animation:none!important}}
+@media(max-width:600px){.stage-beam{width:28vw;opacity:.28}.stage-beam.beam-gold{opacity:.22}.stage-beam.beam-coral{opacity:.24}.stage-spark{width:3px;height:3px}}
+
+/* A little more color, keeping the blue Zeno stage as the base. */
+.music-intro:before{border-top-color:#8feeffb8;border-right-color:#ffc86a80;border-bottom-color:#ff728052;border-left-color:#ffffff24}
+.music-intro:after{border-top-color:#ffe18a6b;border-left-color:#73f1e966;border-right-color:#ff977844}
+.opening-broadcast-orbit.orbit-one{border-top-color:#80f3f0;border-right-color:#ffc65f88;border-bottom-color:#ff718452}
+.opening-broadcast-orbit.orbit-two{border-top-color:#ffc85f88;border-left-color:#63e5e08c;border-bottom-color:#ff7b6770}
+.opening-logo-stage:before{border-top-color:#65e7f0;border-right-color:#ffd06b;border-bottom-color:#ff857e;border-left-color:#69baff}
+.opening-logo-stage:after{border-top-color:#ffffff70;border-right-color:#ffc56c6b;border-bottom-color:#74e5e866;border-left-color:#ffffff30}
+.opening-card-rule{background:linear-gradient(90deg,#59caff,#64e4e0 38%,#ffd16a 70%,#ff8a78);background-size:200% 100%}
+.opening-music-card{background:linear-gradient(112deg,#173b80e8 0%,#12326feF 54%,#1a3972eb 100%);border-color:#a5eaff75}
+.opening-music-art{background:linear-gradient(145deg,#52d5e9,#4a75db 52%,#f6a651);color:#fff}
+.opening-music-wave i:nth-child(odd){background:#68ece4}
+.opening-music-wave i:nth-child(even){background:#ffd16e}
+.opening-music-wave i:nth-child(3){background:#ff9b78}
+.opening-countdown-time{color:#ffe18b}
+
+/* Keep native scrolling while removing visible browser scroll tracks. */
+html,body,*{scrollbar-width:none;-ms-overflow-style:none}
+html::-webkit-scrollbar,body::-webkit-scrollbar,*::-webkit-scrollbar{width:0!important;height:0!important;display:none!important}
