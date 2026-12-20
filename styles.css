@@ -678,7 +678,6 @@ body:has(#previewBar:not(.hidden)) .story-hud{top:58px}
 .settings-radio-actions{display:inline-flex;align-items:center;gap:8px}
 .hub-preview.radio-sample-btn.active{border-color:#9efff0;color:#5ffae0}
 .settings-hint{margin:0;font:500 11.5px/1.35 "DM Sans",sans-serif;color:#cfe0ff}
-.settings-done-cta{max-width:520px}
 .hub-summary.hidden,.hub-list.hidden,.hub-note.hidden{display:none!important}
 .settings-row{display:flex;flex-direction:column;gap:8px;padding-top:11px;border-top:1px solid #ffffff1f}
 .settings-row-label{display:flex;align-items:center;justify-content:space-between;gap:10px;font:800 12px/1.2 "DM Sans",sans-serif;color:#fff}
@@ -899,7 +898,6 @@ body.backdrop-istanbul .free-play-note{border-color:#e3bd7280;background:#0b1336
   #settingsScreen .zeno-segmented { display:flex; flex-wrap:wrap; gap:6px }
   #settingsScreen .zeno-segmented button { min-height:42px; white-space:normal; flex:1 1 auto }
   #settingsScreen .settings-test-btn { min-height:40px }
-  #settingsScreen .settings-done-cta { margin-left:0; width:100% }
 }
 @media(prefers-reduced-motion:reduce) {
   #settingsScreen .credits-open { transition:none }
@@ -1789,6 +1787,77 @@ body.in-game[data-scene] .joker-bar button{border-color:color-mix(in srgb,var(--
   .music-intro.opening-stage .music-dial{width:min(76vw,300px,38svh)!important;max-width:100%}
   .music-intro.opening-stage .now-playing-cover,.music-intro.opening-stage .now-playing-progress{display:block!important}
 }
+
+/* Lightweight Zeno race opening: static artwork, one small entrance transition. */
+.music-intro{
+  height:100vh;height:100dvh;min-height:100%;padding:calc(18px + env(safe-area-inset-top)) 18px calc(18px + env(safe-area-inset-bottom));
+  overflow:auto;overscroll-behavior:contain;place-items:center;
+  background:radial-gradient(ellipse at 50% 24%,#183d68 0%,#101b3b 42%,#080d20 100%);
+  backdrop-filter:none;animation:none
+}
+.music-intro:before,.music-intro:after,.music-intro-stars{display:none!important;animation:none!important}
+.music-intro-content{width:min(100%,360px);max-height:100%;justify-content:center;gap:0;animation:zenoOpeningEnter .24s ease-out both}
+.music-intro-kicker{margin:0 0 15px;color:#72eadc;font-size:10px;letter-spacing:1.8px;text-shadow:none}
+.music-intro-kicker span{width:18px;background:#72eadc}
+.music-dial{position:relative;display:grid;place-items:center;width:min(74vw,270px,37vh);aspect-ratio:1/1.08;overflow:visible;transform:none;animation:none}
+.opening-card{
+  position:relative;isolation:isolate;display:flex;width:100%;height:100%;flex-direction:column;align-items:flex-start;justify-content:flex-end;overflow:hidden;
+  padding:20px;border:1px solid #6ee9dc80;border-radius:22px;
+  background:linear-gradient(145deg,#173d65 0%,#10234a 57%,#111a3b 100%);
+  box-shadow:0 14px 32px #02081766,inset 0 1px #ffffff20
+}
+.opening-card:before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(135deg,#4fe5d51f,transparent 48%),radial-gradient(circle at 86% 16%,#e8bd6c22,transparent 36%)}
+.opening-card-eyebrow,.opening-card-caption,.opening-card-foot{color:#96fff0;font:800 9px/1.3 "DM Sans",sans-serif;letter-spacing:1.5px}
+.opening-card-mark{position:absolute;top:20%;right:12%;display:grid;width:88px;height:88px;place-items:center;border:1px solid #74eadd80;border-radius:50%;color:#c6fff7;font:800 56px/1 Manrope,sans-serif;text-shadow:0 0 18px #56e4d733}
+.opening-card-rule{width:42px;height:2px;margin:17px 0 9px;background:#65e3d4}
+.opening-card-caption{color:#dfc78f}
+.opening-card-title{margin-top:5px;color:#f4f7ff;font:800 clamp(25px,7vw,34px)/1.03 Manrope,sans-serif;letter-spacing:-1.3px}
+.opening-card-foot{margin-top:14px;color:#b5c9eb;font-size:8px;letter-spacing:1.2px}
+.music-dial .music-countdown{position:absolute;z-index:3;top:20%;left:8%;display:grid;width:54px;height:54px;place-items:center;border:1px solid #f3d18d;border-radius:50%;background:#111b3af2;color:#ffe5aa;font:800 29px/1 Manrope,sans-serif;box-shadow:0 5px 15px #02081755;backdrop-filter:none}
+.music-dial .music-countdown.waiting{visibility:hidden}
+.music-countdown.tick{animation:zenoCountPop .18s ease-out both}
+.music-intro-copy{width:100%;margin-top:16px;text-align:left}
+.music-now-playing{color:#82eadd;font-size:9px;letter-spacing:1.25px}
+.music-intro-copy h1{margin:7px 0 4px;color:#fff;font-size:clamp(19px,5.5vw,25px);line-height:1.15;letter-spacing:-.5px;overflow-wrap:anywhere}
+.music-intro-copy p{margin:0;color:#b4c5e4;font-size:12px}
+.music-intro-caption{align-self:flex-start;margin-top:11px;color:#e2c681;font-size:9px;letter-spacing:1.3px}
+.music-intro-cancel{top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));width:38px;height:38px;background:#102044;border-color:#6ee9dc65;color:#d7fff9;transition:none}
+@keyframes zenoOpeningEnter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes zenoCountPop{from{transform:scale(.92);opacity:.7}to{transform:scale(1);opacity:1}}
+body.reduce-motion .music-intro-content,body.reduce-motion .music-countdown.tick{animation:none!important}
+@media(max-width:380px){.music-intro-content{width:min(100%,330px)}.music-dial{width:min(72vw,245px,34vh)}.opening-card{padding:17px}.opening-card-mark{width:72px;height:72px;font-size:46px}}
+
+#settingsScreen .settings-share-btn{
+  display:grid;grid-template-columns:40px minmax(0,1fr) auto;align-items:center;gap:12px;
+  width:min(100%,520px);min-height:66px;margin:22px auto 10px;padding:10px 15px;
+  border:1px solid #63dbc77a;border-radius:15px;background:linear-gradient(115deg,#102f4a,#17254d 70%,#20214a);
+  color:#f1f7ff;text-align:left;cursor:pointer;box-shadow:0 8px 24px #0208173d,inset 0 1px #ffffff18;
+  transition:transform .16s ease,border-color .16s ease,background .16s ease
+}
+#settingsScreen .settings-share-btn:hover{transform:translateY(-1px);border-color:#8ef6dc;background:linear-gradient(115deg,#123d50,#1a2a56 70%,#272450)}
+.settings-share-icon{display:grid;width:38px;height:38px;place-items:center;border:1px solid #6fe5d577;border-radius:12px;background:#0a1c34;color:#83f4de}
+.settings-share-icon svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#settingsScreen .settings-share-btn>span:nth-child(2){display:grid;gap:4px;min-width:0}
+#settingsScreen .settings-share-btn strong{font:800 13px/1.2 Manrope,sans-serif;letter-spacing:.1px}
+#settingsScreen .settings-share-btn small{color:#b9c9e6;font:600 10px/1.3 "DM Sans",sans-serif}
+#settingsScreen .settings-share-btn>b{color:#83f4de;font:700 20px/1 Manrope,sans-serif}
+@media(max-width:600px){#settingsScreen .settings-share-btn{width:100%;margin:16px auto 7px;min-height:60px;padding:9px 12px;gap:10px}#settingsScreen .settings-share-btn:hover{transform:none}}
+
+@media(max-width:600px){
+  body.in-game .game-category{
+    display:flex!important;align-items:center;justify-content:center;gap:5px;justify-self:stretch;
+    width:100%;min-width:0;max-width:100%!important;min-height:32px;max-height:34px;
+    padding:0 9px!important;border:1px solid #77dfd482!important;border-radius:999px!important;
+    background:linear-gradient(110deg,#102349f5,#142c4cf5)!important;color:#d8fff8!important;
+    box-shadow:inset 0 1px #ffffff16,0 3px 10px #02081745!important;
+    font-size:clamp(8px,2.5vw,10px)!important;font-weight:800;line-height:1.1;letter-spacing:.4px!important;
+    text-align:center;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;text-shadow:none!important
+  }
+  body.in-game .game-category:before{flex:none;font-size:10px;filter:none}
+}
+
+.zeno-opening .opening-mark{display:block;aspect-ratio:1;object-fit:cover;border-radius:14px;filter:drop-shadow(0 12px 20px #03061780);animation:none}
+.opening-card-mark{top:13%!important;right:9%!important;width:92px!important;height:92px!important;border-radius:14px!important;object-fit:cover;box-shadow:0 5px 18px #02081766}
 
 /* Compact voice-pair cards: keep the title readable and separate choosing from listening. */
 .reward-collection.view-list .reward-card-voice-pair{grid-template-columns:78px minmax(0,1fr);}

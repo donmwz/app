@@ -3,7 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#0b0d12" />
+  <meta name="theme-color" content="#102346" />
+  <meta name="description" content="Zeno ile 29 harfte bilginin sınırlarını zorla. Yarışmanı seç, doğru cevapları bul ve rekorunu kır." />
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/zeno-favicon-64.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/zeno-apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="msapplication-TileColor" content="#102346" />
+  <meta name="msapplication-TileImage" content="/assets/zeno-icon-192.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Zeno — Bilgi Yarışması" />
+  <meta property="og:description" content="Zeno ile 29 harfte bilginin sınırlarını zorla." />
+  <meta property="og:url" content="https://zeno-three-theta.vercel.app/" />
+  <meta property="og:image" content="https://zeno-three-theta.vercel.app/assets/zeno-logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://zeno-three-theta.vercel.app/assets/zeno-logo.png" />
   <title>Zeno — Bilgi Yarışması</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -30,18 +43,7 @@
       <div class="opening-hero">
         <div class="opening-visual" aria-hidden="true">
           <div class="opening-halo"></div>
-          <svg class="opening-mark" viewBox="0 0 360 260" focusable="false">
-            <defs>
-              <linearGradient id="openingMetal" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#fff8bb"/><stop offset=".25" stop-color="#ffe388"/><stop offset=".52" stop-color="#ffc84a"/><stop offset=".78" stop-color="#f7a12e"/><stop offset="1" stop-color="#ffda72"/></linearGradient>
-              <linearGradient id="openingEdge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd977"/><stop offset=".5" stop-color="#cb7022"/><stop offset="1" stop-color="#a7501c"/></linearGradient>
-              <linearGradient id="openingShine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".7"/><stop offset=".5" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-              <clipPath id="openingFaceClip"><path d="M72 46H272V72L141 174H276V207H70V180L201 78H72Z"/></clipPath>
-            </defs>
-            <path d="M72 46H272L284 58V84L153 186H276L288 198V219H82L70 207V180L201 78H72Z" fill="url(#openingEdge)"/>
-            <path d="M272 46L284 58V84L272 72ZM141 174H276L288 186H153ZM276 174L288 186V219L276 207ZM70 207L82 219H288L276 207Z" fill="#ba6625"/>
-            <path d="M72 46H272V72L141 174H276V207H70V180L201 78H72Z" fill="url(#openingMetal)" stroke="#fff0a0" stroke-width="1.4" stroke-linejoin="round"/>
-            <g clip-path="url(#openingFaceClip)"><path d="M42 21H315L97 220H-20Z" fill="url(#openingShine)"/><path d="M55 48H280M64 204H286" stroke="#fff" stroke-opacity=".38"/></g>
-          </svg>
+          <img class="opening-mark" src="/assets/zeno-logo.png" alt="" width="1024" height="1024" />
         </div>
         <div class="opening-copy">
           <h1 id="openingTitle">ZENO</h1>
@@ -669,10 +671,10 @@
           </div>
         </article>
       </div>
-      <button id="settingsDoneButton" class="quick-play-button zeno-gold-cta settings-done-cta" type="button">
-        <span class="quick-play-icon" aria-hidden="true">✓</span>
-        <span class="quick-play-copy"><strong>Kaydet ve Geri Dön</strong><small>Seçimlerin tüm yarışma modlarında anında geçerli olur</small></span>
-        <b>TAMAM →</b>
+      <button type="button" id="shareGameButton" class="settings-share-btn">
+        <span class="settings-share-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></span>
+        <span><strong>Bizi öner, paylaş</strong><small>Zeno’yu arkadaşlarına gönder</small></span>
+        <b aria-hidden="true">↗</b>
       </button>
       <button type="button" id="openCredits" class="credits-open">Katkıda Bulunanlar</button>
     </section>
@@ -728,30 +730,15 @@
     <div class="music-intro-stars" aria-hidden="true"></div>
     <button id="musicIntroCancel" class="music-intro-cancel" aria-label="Geri dön">✕</button>
     <div class="music-intro-content">
-      <p class="music-intro-kicker"><span></span> BU TURUN MÜZİĞİ <span></span></p>
+      <p class="music-intro-kicker"><span></span> ZENO • YARIŞMA BAŞLIYOR <span></span></p>
       <div id="musicPoster" class="music-dial" aria-hidden="true">
-        <svg id="musicDialWheel" viewBox="0 0 320 320" class="music-dial-wheel"></svg>
-        <span class="music-dial-mark">Z</span>
-        <div class="now-playing-cover">
-          <svg class="cover-art" viewBox="0 0 320 320" preserveAspectRatio="xMidYMid slice">
-            <defs>
-              <linearGradient id="coverBase" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c3024"/><stop offset=".48" stop-color="#147d52"/><stop offset="1" stop-color="#082b23"/></linearGradient>
-              <linearGradient id="coverLines" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a6ffbd"/><stop offset=".48" stop-color="#36e18a"/><stop offset="1" stop-color="#0e8355"/></linearGradient>
-              <radialGradient id="coverGlow"><stop stop-color="#9effa8" stop-opacity=".7"/><stop offset="1" stop-color="#37d777" stop-opacity="0"/></radialGradient>
-            </defs>
-            <rect width="320" height="320" fill="url(#coverBase)"/>
-            <circle cx="243" cy="77" r="140" fill="url(#coverGlow)"/>
-            <g id="coverLinesGroup" fill="none" stroke="url(#coverLines)"></g>
-          </svg>
-          <span class="cover-brand">ZENO</span>
-          <span class="cover-edition">BİLGİ YARIŞMASI</span>
-          <span class="cover-count-label">BAŞLANGICA</span>
-          <span class="cover-ready">HAZIR</span>
-        </div>
-        <div class="now-playing-progress" aria-hidden="true">
-          <svg viewBox="0 0 420 42" preserveAspectRatio="none"><g id="stageBars" class="stage-bars" fill="currentColor"></g></svg>
-          <span class="now-playing-track"><i></i></span>
-          <div class="now-playing-times"><span>YARIŞMA AÇILIŞI</span><span id="introTime">4 sn</span></div>
+        <div class="opening-card">
+          <span class="opening-card-eyebrow">ZENO • BİLGİ YARIŞMASI</span>
+          <img class="opening-card-mark" src="/assets/zeno-icon-192.png" alt="" width="192" height="192" />
+          <span class="opening-card-rule"></span>
+          <span class="opening-card-caption">YERİNİ AL</span>
+          <span class="opening-card-title">Yarışma<br>başlıyor</span>
+          <span class="opening-card-foot">29 HARF • TEK HEDEF</span>
         </div>
         <span id="musicCountdown" class="music-countdown waiting"></span>
       </div>

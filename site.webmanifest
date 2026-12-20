@@ -1,0 +1,25 @@
+{
+  "name": "Zeno — Bilgi Yarışması",
+  "short_name": "Zeno",
+  "description": "Zeno ile 29 harfte bilginin sınırlarını zorla.",
+  "lang": "tr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b0d12",
+  "theme_color": "#102346",
+  "icons": [
+    {
+      "src": "/assets/zeno-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/zeno-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

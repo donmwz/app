@@ -474,7 +474,7 @@ document.querySelectorAll('#audioStateGroup button').forEach(btn=>btn.addEventLi
 function setActiveLobbyTab(id){document.querySelectorAll('.lobby-nav button').forEach(button=>button.classList.toggle('active',button.id===id));}
 function stopMenuMusic(){if(radioPlayer.audio)closeRadioPlayer(false);state.menuMusicActive=false;if(state.menuAudio){clearMusicUnlock(state.menuAudio);state.menuAudio.pause();state.menuAudio.currentTime=0;state.menuAudio=null;}}
 function playZenoTrack(filename){
-  if(state.menuAudio&&state.menuTrack===filename&&!state.menuAudio.paused)return;
+  if(state.menuAudio&&state.menuTrack===filename){state.menuMusicActive=true;if(state.menuAudio.paused&&!state.muted)playMusicAudio(state.menuAudio);return;}
   stopMenuMusic();state.menuMusicActive=true;state.menuTrack=filename;
   const audio=new Audio(`/music/zeno/${encodeURIComponent(filename)}`),skipIntro=filename===ISTANBUL_MUSIC;
   audio.preload='auto';audio.loop=!skipIntro;audio.volume=state.muted?0:.34*musicVolume();
@@ -492,6 +492,7 @@ const ONLINE_MUSIC='Darbuka_Joyride.mp3';
 function playOnlineMusic(){state.onlineMusic=true;playZenoTrack(ONLINE_MUSIC);}
 function playZenoHomeMusic(){playZenoTrack(themeMusic('Kazanan Sensin_jenerik.mp3'));}
 function playZenoMenuMusic(){playZenoTrack('Kazanan_Sensin.mp3');}
+function playLobbyMusic(screen){screen==='rewardsScreen'||screen==='leaderboardScreen'?playZenoMenuMusic():playZenoHomeMusic();}
 const HUB_SCREENS=['storyScreen','rewardsScreen','leaderboardScreen','settingsScreen','profileScreen'];
 function showHubScreen(id){['setupScreen','selectionScreen','gameScreen','resultScreen',...HUB_SCREENS].forEach(screen=>$(screen).classList.toggle('hidden',screen!==id));window.scrollTo(0,0);}
 function closeHubScreen(){['selectionScreen',...HUB_SCREENS].forEach(screen=>$(screen).classList.add('hidden'));state.theme='general';applyTheme();$('setupScreen').classList.remove('hidden');setActiveLobbyTab('navHome');playZenoHomeMusic();window.scrollTo(0,0);}
@@ -500,28 +501,28 @@ function openSettingsScreen(){
   if(visible)state.settingsReturnScreen=visible;
   else if(!$('profileScreen').classList.contains('hidden'))state.settingsReturnScreen=state.profileReturnScreen||'setupScreen';
   updateSettingsSummary();syncRewardPerks();syncVoiceUi();syncAudioUi();syncSettingsExtras();
-  playZenoMenuMusic();showHubScreen('settingsScreen');
+  const returnScreen=state.settingsReturnScreen||'setupScreen',musicScreen=$('profileScreen').classList.contains('hidden')?returnScreen:'profileScreen';playLobbyMusic(musicScreen);showHubScreen('settingsScreen');
 }
 function closeSettingsScreen(){
   const target=state.settingsReturnScreen||'setupScreen';
   if(target==='setupScreen'){closeHubScreen();return;}
   if(target==='selectionScreen'){setActiveLobbyTab('navCategories');showHubScreen('selectionScreen');renderCategoryPicker();return;}
-  if(target==='rewardsScreen'){setActiveLobbyTab('navRewards');renderRewards();showHubScreen('rewardsScreen');return;}
-  if(target==='leaderboardScreen'){setActiveLobbyTab('navLeaderboard');renderLeaderboard();showHubScreen('leaderboardScreen');return;}
+  if(target==='rewardsScreen'){setActiveLobbyTab('navRewards');renderRewards();showHubScreen('rewardsScreen');playLobbyMusic(target);return;}
+  if(target==='leaderboardScreen'){setActiveLobbyTab('navLeaderboard');renderLeaderboard();showHubScreen('leaderboardScreen');playLobbyMusic(target);return;}
   closeHubScreen();
 }
 function openProfileScreen(){
   const visible=['setupScreen','selectionScreen','rewardsScreen','leaderboardScreen'].find(id=>!$(id).classList.contains('hidden'));
   if(visible)state.profileReturnScreen=visible;
   else if(!$('settingsScreen').classList.contains('hidden'))state.profileReturnScreen=state.settingsReturnScreen||'setupScreen';
-  applyProfile();playZenoMenuMusic();showHubScreen('profileScreen');
+  applyProfile();playZenoHomeMusic();showHubScreen('profileScreen');
 }
 function closeProfileScreen(){
   const target=state.profileReturnScreen||'setupScreen';
   if(target==='setupScreen'){closeHubScreen();return;}
   if(target==='selectionScreen'){setActiveLobbyTab('navCategories');showHubScreen(target);renderCategoryPicker();return;}
-  if(target==='rewardsScreen'){setActiveLobbyTab('navRewards');renderRewards();showHubScreen(target);return;}
-  if(target==='leaderboardScreen'){setActiveLobbyTab('navLeaderboard');renderLeaderboard();showHubScreen(target);return;}
+  if(target==='rewardsScreen'){setActiveLobbyTab('navRewards');renderRewards();showHubScreen(target);playLobbyMusic(target);return;}
+  if(target==='leaderboardScreen'){setActiveLobbyTab('navLeaderboard');renderLeaderboard();showHubScreen(target);playLobbyMusic(target);return;}
   closeHubScreen();
 }
 $('profileBack').addEventListener('click',closeProfileScreen);
@@ -531,7 +532,12 @@ document.querySelectorAll('[data-account-page]').forEach(button=>button.addEvent
 $('homeSettingsButton').addEventListener('click',openSettingsScreen);
 document.querySelectorAll('.open-settings-btn').forEach(btn=>btn.addEventListener('click',openSettingsScreen));
 $('settingsBack')?.addEventListener('click',closeSettingsScreen);
-$('settingsDoneButton')?.addEventListener('click',closeSettingsScreen);
+$('shareGameButton').addEventListener('click',async()=>{
+  const shareData={title:'Zeno — Bilgi Yarışması',text:'Zeno ile 29 harfte bilginin sınırlarını zorla. Hadi sen de yarış!',url:`${location.origin}${location.pathname}`};
+  if(navigator.share){try{await navigator.share(shareData);return;}catch(error){if(error?.name==='AbortError')return;}}
+  try{await navigator.clipboard.writeText(shareData.url);toast('Zeno bağlantısı kopyalandı, arkadaşlarınla paylaş!');}
+  catch{window.prompt('Zeno’yu paylaşmak için bağlantıyı kopyala:',shareData.url);}
+});
 $('homeMuteBtn')?.addEventListener('click',()=>toggleSound());
 $('navHome').addEventListener('click',closeHubScreen);
 $('navCategories').addEventListener('click',()=>{setActiveLobbyTab('navCategories');openCategoryPicker();});
@@ -888,8 +894,8 @@ function renderStoryResult(result){
 $('startButton').addEventListener('click',openStory);
 $('homeStatStory').addEventListener('click',openStory);
 $('storyJumpButton').addEventListener('click',()=>{const active=document.querySelector('.story-node.current')||document.querySelector('.story-node:last-of-type');active?.scrollIntoView({block:'center',behavior:'smooth'});if(active?.dataset.chapter)openStorySheet(active.dataset.chapter);});
-$('navRewards').addEventListener('click',()=>{setActiveLobbyTab('navRewards');playZenoMenuMusic();renderRewards();showHubScreen('rewardsScreen');});
-$('navLeaderboard').addEventListener('click',()=>{setActiveLobbyTab('navLeaderboard');playZenoMenuMusic();renderLeaderboard();showHubScreen('leaderboardScreen');});
+$('navRewards').addEventListener('click',()=>{setActiveLobbyTab('navRewards');renderRewards();showHubScreen('rewardsScreen');playLobbyMusic('rewardsScreen');});
+$('navLeaderboard').addEventListener('click',()=>{setActiveLobbyTab('navLeaderboard');renderLeaderboard();showHubScreen('leaderboardScreen');playLobbyMusic('leaderboardScreen');});
 $('navOnline').addEventListener('click',()=>{
   $('storySheetCard').innerHTML=`<button class="story-sheet-close" data-sheet="close" aria-label="Kapat">✕</button><div class="story-sheet-emblem">${STORY_ART.general}</div><small>ÇOK OYUNCULU MOD</small><h2 id="storySheetTitle">Çevrimiçi Oyun</h2><div class="story-sheet-meta"><span>Yakında</span><span>Gerçek zamanlı</span></div><ul class="story-goals"><li><span>⚔</span><p>Arkadaşlarınla aynı 29 harfte eş zamanlı yarış</p></li><li><span>🏆</span><p>Rakiplerinle canlı skor tablosunda kapış</p></li><li><span>🎯</span><p>Kategori ve zorluğu odadaki herkes birlikte seçsin</p></li></ul><p class="story-sheet-note">Çevrimiçi mod geliştirme aşamasında. Hazır olduğunda bu butondan doğrudan bir odaya katılabileceksin.</p><button class="story-launch" data-sheet="ok" type="button"><strong>Tamam • Lobiye Dön</strong><span>→</span></button>`;
   $('storySheetCard').querySelector('[data-sheet="close"]').addEventListener('click',closeStorySheet);
@@ -1021,7 +1027,7 @@ function renderCategoryPicker(){
   options.forEach(node=>{const button=document.createElement('button');button.type='button';button.className='category-row';button.dataset.category=node.id;button.innerHTML=`<span class="category-icon">${categoryGlyph(node.id)}</span><span class="category-copy"><strong>${escapeHtml(node.label)}</strong><small>${escapeHtml(node.description||(node.children?'Alt seçenekleri gör':'29 harf · Oyuna başla'))}</small></span><span class="category-arrow" aria-hidden="true">›</span>`;button.addEventListener('click',()=>selectCategory(node));$('selectionOptions').append(button);});
   const quick=$('quickPlayButton');quick.disabled=!options.length;
 }
-function openCategoryPicker(){endStoryRun();playZenoMenuMusic();setActiveLobbyTab('navCategories');state.selectionPath=[];state.selectionLabels=[];state.theme='general';applyTheme();showHubScreen('selectionScreen');renderCategoryPicker();window.scrollTo(0,0);}
+function openCategoryPicker(){endStoryRun();playZenoHomeMusic();setActiveLobbyTab('navCategories');state.selectionPath=[];state.selectionLabels=[];state.theme='general';applyTheme();showHubScreen('selectionScreen');renderCategoryPicker();window.scrollTo(0,0);}
 function selectCategory(node){const path=[...categoryPath(),node];if(node.children?.length){state.selectionPath=path.map(item=>item.id);state.theme=path[0].theme||THEMES[({media:'cinema',general:'general',music:'music',sport:'sport'})[path[0].id]].class;applyTheme();renderCategoryPicker();window.scrollTo(0,0);return;}startSelectedGame(path);}
 function startRandomCategory(){const path=randomLeaf(state.selectionPath.length?categoryPath().at(-1).children:CATEGORY_TREE,state.selectionPath.length?categoryPath():[]);startSelectedGame(path);}
 function validQuizChoices(letter,options,answer){
@@ -1076,35 +1082,13 @@ function applyOpeningPalette(){
   $('musicIntro').dataset.palette=palette;
   localStorage.setItem('harfharf-opening-palette',palette);
 }
-function renderMusicDial(){
-  $('coverLinesGroup').innerHTML=Array.from({length:52},(_,i)=>{
-    const y=-115+i*10;
-    return `<path d="M-45 ${y} C65 ${y+125} 99 ${y+151} 171 ${y+90} S267 ${y-20} 368 ${y+27}" stroke-width="${i%5===0?2.2:1}" opacity="${.4+(i%6)*.1}"/>`;
-  }).join('');
-  const point=(radius,angle)=>[160+radius*Math.cos(angle),160+radius*Math.sin(angle)];
-  const ticks=Array.from({length:116},(_,i)=>{
-    const angle=i*Math.PI*2/116-Math.PI/2,[x1,y1]=point(i%4===0?144:148,angle),[x2,y2]=point(152,angle);
-    return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" class="dial-tick ${i%4===0?'major':''}"/>`;
-  }).join('');
-  const letters=ALPHABET.map((letter,i)=>{
-    const angle=i*Math.PI*2/ALPHABET.length-Math.PI/2,[x,y]=point(125,angle);
-    return `<g class="dial-letter ${i===0?'active':''}"><circle cx="${x}" cy="${y}" r="10"/><text x="${x}" y="${y}" text-anchor="middle" dominant-baseline="central">${letter}</text></g>`;
-  }).join('');
-  $('musicDialWheel').innerHTML=`<circle class="dial-rim" cx="160" cy="160" r="157"/><g class="dial-ticks">${ticks}</g><circle class="dial-band" cx="160" cy="160" r="137"/><g class="dial-letters">${letters}</g><circle class="dial-inner" cx="160" cy="160" r="108"/><g transform="translate(160 160)"><g class="dial-pattern"><circle r="91"/><rect x="-60" y="-60" width="120" height="120" rx="8"/><rect x="-60" y="-60" width="120" height="120" rx="8" transform="rotate(45)"/></g></g>`;
-  $('stageBars').innerHTML=Array.from({length:42},(_,i)=>{
-    const height=8+((i*17+11)%31);
-    return `<rect x="${i*10}" y="${42-height}" width="5" height="${height}" rx="2" style="--bar-delay:${-(i%7)*.13}s;--bar-speed:${.65+(i%5)*.12}s"/>`;
-  }).join('');
-}
 function beginMusicIntro(){
   clearTimeout(state.musicIntroTimer);clearInterval(state.musicCountdownTimer);state.musicCountdownTimer=null;state.gameOpeningReady=false;state.musicIntroActive=true;state.musicCountdownStarted=false;$('selectionScreen').classList.add('hidden');
-  const stage=selectedOpening()==='stage';
-  $('musicIntro').classList.toggle('opening-stage',stage);
-  if(stage)applyOpeningPalette();
-  $('musicIntro').querySelector('.music-intro-kicker').innerHTML=stage?'<span></span> ŞİMDİ ÇALIYOR <span></span>':'<span></span> BU TURUN MÜZİĞİ <span></span>';
+  $('musicIntro').classList.remove('opening-stage');
+  $('musicIntro').querySelector('.music-intro-kicker').innerHTML='<span></span> ZENO • YARIŞMA BAŞLIYOR <span></span>';
   prepareCountdownAudio();
   const track=pickBackgroundTrack(),title=track?(TRACK_TITLES[track]||track.split('/').at(-1).replace(/\.mp3$/i,'')):'Bu oyun için müzik eklenmedi';
-  $('musicIntroTitle').textContent=title;$('musicPoster').dataset.track=track||'';renderMusicDial();const nowPlaying=document.querySelector('.music-now-playing');if(nowPlaying)nowPlaying.innerHTML=`<i></i> ${track?'SIRADAKİ PARÇA':'MÜZİK BEKLENİYOR'}`;
+  $('musicIntroTitle').textContent=title;$('musicPoster').dataset.track=track||'';const nowPlaying=document.querySelector('.music-now-playing');if(nowPlaying)nowPlaying.innerHTML=`<i></i> ${track?'SIRADAKİ PARÇA':'MÜZİK BEKLENİYOR'}`;
   const countdown=$('musicCountdown');countdown.textContent='';countdown.classList.add('waiting');$('introTime').textContent='4 sn';$('musicIntroCaption').textContent=track?'BİRAZDAN BAŞLIYOR':'MÜZİK EKLENMEMİŞ';
   $('musicIntro').classList.remove('hidden');$('musicIntro').setAttribute('aria-hidden','false');
   // Mobile browsers can retain the scroll offset of a deeply nested category.
