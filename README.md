@@ -19,3 +19,13 @@ Sunucu, `elevenlabs-voices.mjs` üzerinden ElevenLabs Multilingual v2 ile Türk�
 - Sırayla → Her soruda kadın ve erkek ses
 
 Seslendirme yalnızca ElevenLabs üzerinden oluşturulur; hizmete erişilemediğinde soru süresi yine başlar.
+
+## Arcade özellikleri
+
+Kategori ekranındaki **Özel oyunlar** bölümünden Hızlı Tur başlatılabilir. Tur 60 saniye sürer, sorular mevcut havuzlardan karıştırılır. Yanlış cevap 5 puan düşürür. Hızlı turda joker ve seslendirme kullanılmaz. Son 10 saniye finaldir.
+
+Kombo 3, 5, 8 ve 12 art arda doğru cevapta yükselir. Puanlı oyunlarda ilgili seviyeye göre her doğruya 5, 8, 12 veya 15 bonus eklenir. Yanlış cevap ve pas komboyu sıfırlar. Son üç soruda doğru cevap 20 puandır. Özel büyük final sorusu 30 puandır.
+
+Kategori ekranındaki **Günlük görevler** yerel takvim gününe göre yenilenir. İlerleme tarayıcıda saklanır ve tamamlanan her görevin ödülü bir kez alınabilir.
+
+Kontroller için `npm test` ve `npm run check:questions` komutlarını kullanın.

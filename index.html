@@ -11,17 +11,18 @@
   <meta name="msapplication-TileColor" content="#102346" />
   <meta name="msapplication-TileImage" content="/assets/zeno-icon-192.png" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Zeno — Bilgi Yarışması" />
+  <meta property="og:title" content="Zeno" />
   <meta property="og:description" content="Zeno ile 29 harfte bilginin sınırlarını zorla." />
   <meta property="og:url" content="https://zeno-three-theta.vercel.app/" />
   <meta property="og:image" content="https://zeno-three-theta.vercel.app/assets/zeno-logo.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://zeno-three-theta.vercel.app/assets/zeno-logo.png" />
-  <title>Zeno — Bilgi Yarışması</title>
+  <title>Zeno</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="/arcade.css" />
   <link id="classicStoryStyles" rel="stylesheet" href="themes/harf-yolu-zeno.css" />
   <link rel="stylesheet" href="themes/harf-yolu-istanbul.css" />
   <link rel="stylesheet" href="themes/arena-general.css" />
@@ -343,7 +344,17 @@
       <section id="specialModesSection" class="category-section">
         <div class="category-section-head"><h3>Özel oyunlar</h3></div>
         <div id="specialModes" class="special-mode-list"></div>
+          <details class="arcade-guide">
+            <summary>Kombo ve final kuralları</summary>
+            <p>Art arda 3, 5, 8 ve 12 doğru cevap kombo seviyelerini açar. Puanlı oyunlarda seviyeye göre her doğruya +5, +8, +12 veya +15 bonus eklenir. Yanlış ve pas komboyu sıfırlar.</p>
+            <p>Son 3 soru final turudur. Puanlı oyunlarda doğru cevap 20 puan getirir. Büyük final sorusu 30 puandır. Hızlı turda son 10 saniye finaldir ve joker ile seslendirme kullanılmaz.</p>
+          </details>
       </section>
+        <section id="dailyTasksSection" class="category-section daily-tasks" aria-labelledby="dailyTasksTitle">
+          <div class="category-section-head"><h3 id="dailyTasksTitle">Günlük görevler</h3><span>Her gün yenilenir</span></div>
+          <p class="daily-task-note">Tamamlanan görevlerin ödüllerini buradan alabilirsin.</p>
+          <div id="dailyTaskList" class="daily-task-list"></div>
+        </section>
       <div class="selection-settings">
         <button id="selectionSettings" type="button">⚙ Ses Ayarları</button>
       </div>
@@ -680,6 +691,10 @@
     </section>
 
     <section id="gameScreen" class="screen game-screen hidden">
+      <div id="arcadeStatus" class="arcade-status" aria-live="polite">
+        <span id="comboStatus">Kombo 0</span><span id="finalStatus" class="hidden">Final turu</span>
+        <button id="skipNarration" class="skip-narration hidden" type="button">Seslendirmeyi geç</button>
+      </div>
       <div class="game-top"><button class="back-button" id="quitButton">← <span>Oyundan çık</span></button><div class="game-category" id="gameCategory">✦ Karışık</div><div class="game-top-right"><button class="icon-button small" id="gameSoundToggle" aria-label="Sesi aç veya kapat">♫</button></div></div>
       <div class="game-layout"><aside class="ring-panel"><div class="ring-wrap"><svg class="progress-ring" viewBox="0 0 320 320" aria-label="29 harflik yarışma ilerlemesi"><circle class="ring-track" cx="160" cy="160" r="132"></circle><circle class="ring-progress" id="ringProgress" cx="160" cy="160" r="132"></circle></svg><div id="letterRing" class="letter-ring"></div><div class="ring-center"><span class="ring-kicker">ŞİMDİKİ HARF</span><strong id="activeLetter">A</strong><span class="ring-index" id="questionCount">01 <i>/</i> 29</span></div></div><div class="live-score"><span>BU YARIŞMA</span><strong id="roundScore">0 <small>PUAN</small></strong></div></aside>
         <div class="question-column"><div class="question-meta"><span id="questionCategory">GENEL KÜLTÜR</span><span id="difficultyLabel">KOLAY</span></div><div class="timer-row"><div class="timer-track"><div id="timerBar"></div></div><span id="timerText">7.0</span></div><div class="question-card"><div class="question-label"><span class="pulse-dot"></span> SORU <span id="questionNumber">01</span></div><h2 id="questionText"></h2><div id="answers" class="answers"></div><div class="answer-feedback hidden" id="answerFeedback"></div></div><div class="joker-bar" id="jokerBar" aria-label="Jokerler"></div></div>
@@ -699,6 +714,7 @@
         <div class="rs-stat pass"><span>↷</span><strong id="passCount">0</strong><small>PAS / SÜRE</small></div>
       </div>
       <div class="rs-panel"><div class="rs-panel-head"><small>HARF HARF</small><span class="rs-legend"><i class="correct"></i>Doğru <i class="wrong"></i>Yanlış <i class="pass"></i>Pas</span></div><div class="rs-letters" id="resultLetters"></div></div>
+      <p id="arcadeResult" class="arcade-result"></p>
       <div class="rs-total"><div><small>GENEL PUAN</small><strong id="resultTotal">0</strong></div><span class="rs-earned" id="resultEarned">✦ <b id="earnedText">0 puan</b> eklendi</span></div>
       <div class="result-unlock hidden" id="resultUnlock"></div>
       <div id="resultStory" class="story-result hidden"></div>
@@ -803,6 +819,7 @@
   </dialog>
   <div class="toast hidden" id="toast" role="status"></div>
   <script src="themes/zeno-aurora/theme.js"></script>
+  <script src="arcade-rules.js"></script>
   <script src="client.js"></script>
   <script src="credits.js"></script>
 </body>

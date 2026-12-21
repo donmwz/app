@@ -22,12 +22,12 @@ for(const file of fs.readdirSync(dir).filter(name=>name.endsWith('.json')&&!name
     });
   }
 }
-const source=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
+const source=fs.readFileSync(new URL('../client.js',import.meta.url),'utf8');
 const literal=source.match(/const QUESTIONS = (\[[\s\S]*?\])\.map\(/)?.[1];
-if(!literal)errors.push('app.js / yedek soru seti bulunamadı');
+if(!literal)errors.push('client.js / yedek soru seti bulunamadı');
 else {
   const rows=Function('return '+literal)();
-  rows.forEach(([letter,text,options,answer])=>check('app.js',letter,text,options,answer));
+  rows.forEach(([letter,text,options,answer])=>check('client.js',letter,text,options,answer));
 }
 if(errors.length){console.error(errors.join('\n'));process.exitCode=1;}
 else console.log(count+' soru harf, seçenek ve cevap kontrolünden geçti. Ğ için tüm seçeneklerde ğ bulunması gerekir.');
