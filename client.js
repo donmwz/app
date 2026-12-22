@@ -50,6 +50,12 @@ const CATEGORY_TREE=[
   {id:'sport',label:'Spor',icon:'🏆',description:'Spor genel kültürü',theme:'sport'},
 ];
 const $=id=>document.getElementById(id);
+function isMobileGameLayout(){
+  const agent=typeof navigator==='undefined'?'':navigator.userAgent||'';
+  return matchMedia('(max-width: 760px)').matches
+    ||matchMedia('(hover: none) and (pointer: coarse)').matches
+    ||/Android|iPhone|iPad|iPod|Mobile/i.test(agent);
+}
 const generalQuestions=fetch('/data/genel-kultur.json').then(response=>{if(!response.ok)throw new Error('Genel kültür soru dosyası yüklenemedi.');return response.json();}).catch(error=>{console.error(error);return null;});
 const sportQuestions=fetch('/data/spor.json').then(response=>{if(!response.ok)throw new Error('Spor soru dosyası yüklenemedi.');return response.json();}).catch(error=>{console.error(error);return null;});
 const loadBank=(url,label)=>fetch(url).then(response=>{if(!response.ok)throw new Error(`${label} soru dosyası yüklenemedi.`);return response.json();}).catch(error=>{console.error(error);return null;});
@@ -1291,7 +1297,7 @@ function renderQuestion(){
   if(state.mode==='fast'){drawFastClock();return;}
   if(!state.muted&&ttsEnabled()){
     [...answers.children].forEach(button=>button.disabled=true);
-    announceQuestion(question.text,{startWithNarration:matchMedia('(max-width: 760px)').matches});
+    announceQuestion(question.text,{startWithNarration:isMobileGameLayout()});
   }else startTimer();
 }
 const activeSpeed=()=>{
@@ -1469,11 +1475,11 @@ async function announceQuestion(text,{startWithNarration=false}={}){
     fallbackStarted=true;
     clearTimeout(state.narrationStartWatchdog);
     if('speechSynthesis' in window&&'SpeechSynthesisUtterance' in window){
-      if(!state.ttsNoticeShown){toast(notice?notice+' Cihazın Türkçe sesi deneniyor.':'Sunucu sesine ulaşılamadı; cihazın Türkçe sesi deneniyor.');state.ttsNoticeShown=true;}
+      if(!startWithNarration&&!state.ttsNoticeShown){toast(notice?notice+' Cihazın Türkçe sesi deneniyor.':'Sunucu sesine ulaşılamadı; cihazın Türkçe sesi deneniyor.');state.ttsNoticeShown=true;}
       state.narrationStartWatchdog=setTimeout(()=>done(true),2500);
       playBrowserNarration(text,signal,()=>done(),()=>done(true),started);return;
     }
-    if(!state.ttsNoticeShown){toast(notice||'Seslendirme açılamadı; yarışma süreyle devam ediyor.');state.ttsNoticeShown=true;}
+    if(!startWithNarration&&!state.ttsNoticeShown){toast(notice||'Seslendirme açılamadı; yarışma süreyle devam ediyor.');state.ttsNoticeShown=true;}
     done();
   };
   // Neither Web Audio nor browser speech reliably emits an end event on every device.
@@ -1481,7 +1487,7 @@ async function announceQuestion(text,{startWithNarration=false}={}){
   const watchdogMs=Math.min(25000,Math.max(10000,7000+text.length*65));
   state.narrationWatchdog=setTimeout(()=>{
     if(!active())return;
-    toast('Seslendirme tamamlanamadı; soru süresi başlatıldı.');
+    if(!startWithNarration)toast('Seslendirme tamamlanamadı; soru süresi başlatıldı.');
     done(true);
   },watchdogMs);
   const requestController=new AbortController();
