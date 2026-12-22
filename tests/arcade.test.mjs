@@ -46,16 +46,17 @@ test('arcade dosyaları yerel sunucudan ve Vercel çıktısı için sunulabilir'
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
   try {
     const base = 'http://127.0.0.1:' + server.address().port;
-    for (const path of ['/', '/arcade-rules.js', '/arcade.css', '/client.js']) {
+    for (const path of ['/', '/arcade-rules.js', '/arcade.css', '/styles.css', '/client.js']) {
       const response = await fetch(base + path);
       assert.equal(response.status, 200, path);
       assert.ok((await response.text()).length > 0);
     }
     const html = await readFile(new URL('../index.html', import.meta.url), 'utf8');
     assert.ok(html.indexOf('/arcade.css') >= 0);
+    assert.ok(html.includes('nav-notch-outline'));
     assert.ok(html.indexOf('arcade-rules.js') < html.indexOf('client.js'));
     const build = await readFile(new URL('../scripts/build-vercel.mjs', import.meta.url), 'utf8');
-    assert.ok(build.includes("'arcade-rules.js'") && build.includes("'arcade.css'"));
+    assert.ok(build.includes("'arcade-rules.js'") && build.includes("'arcade.css'") && build.includes("'styles.css'"));
   } finally {
     await new Promise(resolve => server.close(resolve));
   }

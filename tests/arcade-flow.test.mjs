@@ -4,7 +4,7 @@ import vm from 'node:vm';
 import { readFileSync } from 'node:fs';
 
 // Exercise the real game handlers with a minimal DOM and a controlled clock.
-function createGame({ fetchImpl = () => new Promise(() => {}), speech = false } = {}) {
+function createGame({ fetchImpl = () => new Promise(() => {}), speech = false, mobile = false } = {}) {
   class Element {
     constructor() {
       const classes = new Set();
@@ -47,7 +47,7 @@ function createGame({ fetchImpl = () => new Promise(() => {}), speech = false } 
   const element = id => {
     if (!elements.has(id)) {
       const node = new Element();
-      if (['storyScreen','gameScreen','selectionScreen','resultScreen'].includes(id)) node.classList.add('hidden');
+      if (['storyScreen','gameScreen','selectionScreen','resultScreen','skipNarration','narrationStatus'].includes(id)) node.classList.add('hidden');
       elements.set(id, node);
     }
     return elements.get(id);
@@ -72,7 +72,7 @@ function createGame({ fetchImpl = () => new Promise(() => {}), speech = false } 
     clearTimeout: id => timeouts.delete(id),
     setInterval: () => ++timer, clearInterval() {},
     requestAnimationFrame() {}, cancelAnimationFrame() {},
-    matchMedia: () => ({ matches: true }),
+    matchMedia: query => ({ matches: query.includes('max-width') ? mobile : true }),
     addEventListener() {}, removeEventListener() {}, scrollTo() {},
     Audio: class { play() { return Promise.resolve(); } pause() {} },
     Option: class { constructor(text, value) { this.textContent = text; this.value = value; } },
@@ -200,4 +200,29 @@ test('eski ses zaman aşımı yeni soruyu başlatmaz', () => {
   run("announceQuestion('İkinci soru');");
   oldCallback();
   assert.equal(run('state.timerActive'), undefined);
+});
+
+test('mobilde ses başlar başlamaz sayaç çalışır ve geç düğmesi gizlidir', async () => {
+  const { run, element } = createGame({
+    mobile: true,
+    fetchImpl: async () => ({ ok: true, arrayBuffer: async () => new ArrayBuffer(8) }),
+  });
+  run("state.muted=false;state.locked=false;renderQuestion();");
+  await new Promise(resolve => setImmediate(resolve));
+  assert.equal(run('state.timerActive'), true);
+  assert.equal(element('skipNarration').classList.contains('hidden'), true);
+  assert.equal(element('narrationStatus').classList.contains('hidden'), true);
+  // Sesin bitiş olayı henüz gönderilmedi.
+  assert.ok(run('state.audio'));
+});
+
+test('mobilde ses açılamazsa süre yine başlar', async () => {
+  const { run, fireTimeout } = createGame({
+    mobile: true, speech: true,
+    fetchImpl: async () => { throw new Error('offline'); },
+  });
+  run("state.muted=false;state.locked=false;renderQuestion();");
+  await new Promise(resolve => setImmediate(resolve));
+  fireTimeout(run('state.narrationStartWatchdog'));
+  assert.equal(run('state.timerActive'), true);
 });

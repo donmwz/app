@@ -1291,7 +1291,7 @@ function renderQuestion(){
   if(state.mode==='fast'){drawFastClock();return;}
   if(!state.muted&&ttsEnabled()){
     [...answers.children].forEach(button=>button.disabled=true);
-    announceQuestion(question.text);
+    announceQuestion(question.text,{startWithNarration:matchMedia('(max-width: 760px)').matches});
   }else startTimer();
 }
 const activeSpeed=()=>{
@@ -1432,13 +1432,19 @@ function playBrowserNarration(text,signal,done=()=>{},failed=()=>{},started=()=>
     window.speechSynthesis.speak(utterance);
   }catch{failed();}
 }
-async function announceQuestion(text){
+async function announceQuestion(text,{startWithNarration=false}={}){
   clearTimeout(state.narrationWatchdog);clearTimeout(state.narrationStartWatchdog);
   const token=++state.questionToken;
   state.speechController?.abort();
   const controller=new AbortController(),signal=controller.signal;
   state.speechController=controller;
-  $('skipNarration').classList.remove('hidden');
+  if(startWithNarration){
+    $('skipNarration').classList.add('hidden');
+    $('narrationStatus').classList.remove('hidden');
+  }else{
+    $('skipNarration').classList.remove('hidden');
+    $('narrationStatus').classList.add('hidden');
+  }
   prepareCountdownAudio();
   let settled=false,fallbackStarted=false;
   const active=()=>!settled&&token===state.questionToken&&!state.locked&&!signal.aborted;
@@ -1447,7 +1453,16 @@ async function announceQuestion(text){
     settled=true;clearTimeout(state.narrationWatchdog);clearTimeout(state.narrationStartWatchdog);
     state.narrationWatchdog=null;state.narrationStartWatchdog=null;
     $('skipNarration').classList.add('hidden');
+    $('narrationStatus').classList.add('hidden');
     try{if(cancelAudio)stopSpeech();}finally{beginQuestionTimer();}
+  };
+  const started=()=>{
+    if(!active())return;
+    clearTimeout(state.narrationStartWatchdog);
+    if(startWithNarration){
+      $('narrationStatus').classList.add('hidden');
+      beginQuestionTimer();
+    }
   };
   const fallback=(notice='')=>{
     if(!active()||fallbackStarted)return;
@@ -1456,7 +1471,7 @@ async function announceQuestion(text){
     if('speechSynthesis' in window&&'SpeechSynthesisUtterance' in window){
       if(!state.ttsNoticeShown){toast(notice?notice+' Cihazın Türkçe sesi deneniyor.':'Sunucu sesine ulaşılamadı; cihazın Türkçe sesi deneniyor.');state.ttsNoticeShown=true;}
       state.narrationStartWatchdog=setTimeout(()=>done(true),2500);
-      playBrowserNarration(text,signal,()=>done(),()=>done(true),()=>clearTimeout(state.narrationStartWatchdog));return;
+      playBrowserNarration(text,signal,()=>done(),()=>done(true),started);return;
     }
     if(!state.ttsNoticeShown){toast(notice||'Seslendirme açılamadı; yarışma süreyle devam ediyor.');state.ttsNoticeShown=true;}
     done();
@@ -1491,7 +1506,7 @@ async function announceQuestion(text){
   signal.addEventListener('abort',()=>playback.abort(),{once:true});
   const failed=()=>{playback.abort();fallback();};
   state.narrationStartWatchdog=setTimeout(failed,2500);
-  try{await playNarration(data,playback.signal,()=>done(),failed,()=>clearTimeout(state.narrationStartWatchdog));}
+  try{await playNarration(data,playback.signal,()=>done(),failed,started);}
   catch{failed();}
 }
 function beginQuestionTimer(duration=activeSpeed()){
@@ -1508,7 +1523,7 @@ async function speak(text,pack=selectedNarratorPack(),mood=selectedMood(),voice=
 }
 function stopSpeech(){
   clearTimeout(state.narrationWatchdog);clearTimeout(state.narrationStartWatchdog);
-  $('skipNarration').classList.add('hidden');
+  $('skipNarration').classList.add('hidden');$('narrationStatus').classList.add('hidden');
   state.narrationWatchdog=null;state.narrationStartWatchdog=null;state.questionToken++;
   state.speechController?.abort();state.speechController=null;
   if(state.narrationSource){
